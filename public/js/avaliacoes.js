@@ -10,17 +10,30 @@ import {
   serverTimestamp
 } from 'https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js';
 
-const firebaseConfig = {
-  apiKey: 'AIzaSyDzqcy_gJDZ3AJy1hlD34K_bQlEZSTC5RI',
-  authDomain: 'meu-ciclo-450c9.firebaseapp.com',
-  projectId: 'meu-ciclo-450c9',
-  storageBucket: 'meu-ciclo-450c9.firebasestorage.app',
-  messagingSenderId: '374287691374',
-  appId: '1:374287691374:web:40e4ed481696a6cd66407f'
-};
+let dbPromise = null;
 
-const app = initializeApp(firebaseConfig);
-const db = getFirestore(app);
+function getDb() {
+  if (!dbPromise) {
+    dbPromise = fetch('/__/firebase/init.json', { cache: 'no-cache' })
+      .then(res => {
+        if (!res.ok) throw new Error('Falha ao carregar configuração do Firebase Hosting');
+        return res.json();
+      })
+      .then(cfg => {
+        const app = initializeApp({
+          apiKey: cfg.apiKey,
+          authDomain: cfg.authDomain,
+          projectId: cfg.projectId,
+          storageBucket: cfg.storageBucket,
+          messagingSenderId: cfg.messagingSenderId,
+          appId: cfg.appId
+        });
+        return getFirestore(app);
+      });
+  }
+  return dbPromise;
+}
+
 const COOLDOWN_KEY = 'mc_review_last_submit_ts';
 const COOLDOWN_MS = 10 * 60 * 1000;
 
@@ -145,6 +158,7 @@ async function loadApprovedReviews() {
   if (!listEl) return;
 
   try {
+    const db = await getDb();
     const q = query(
       collection(db, 'avaliacoes'),
       where('status', '==', 'aprovado'),
@@ -279,6 +293,7 @@ function setupReviewForm() {
     }
 
     try {
+      const db = await getDb();
       await addDoc(collection(db, 'avaliacoes'), {
         nome,
         objetivo,
