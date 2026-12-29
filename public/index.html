@@ -56,55 +56,18 @@
     "description": "Aplicativo de gestão de ciclos de estudo, edital verticalizado, revisões espaçadas, controle de questões e preparação para o TAF (Teste de Aptidão Física) e musculação.",
     "inLanguage": "pt-BR",
     "offers": {
-      "@type": "AggregateOffer",
-      "lowPrice": "7.92",
-      "highPrice": "297.00",
+      "@type": "Offer",
+      "name": "Plano Mensal",
+      "price": "9.90",
       "priceCurrency": "BRL",
-      "offerCount": "3",
-      "offers": [
-        {
-          "@type": "Offer",
-          "name": "Plano Anual",
-          "price": "94.99",
-          "priceCurrency": "BRL",
-          "priceSpecification": {
-            "@type": "UnitPriceSpecification",
-            "price": "7.92",
-            "priceCurrency": "BRL",
-            "unitText": "mês (equivalente a pagamento único anual de R$ 94,99 à vista)"
-          },
-          "description": "7 dias grátis para testar sem compromisso. Cobrança única de R$ 94,99/ano com renovação automática anual iniciada após o período de teste.",
-          "url": "https://play.google.com/store/apps/details?id=com.meuciclo.app"
-        },
-        {
-          "@type": "Offer",
-          "name": "Plano Mensal",
-          "price": "14.99",
-          "priceCurrency": "BRL",
-          "priceSpecification": {
-            "@type": "UnitPriceSpecification",
-            "price": "14.99",
-            "priceCurrency": "BRL",
-            "unitText": "mês"
-          },
-          "description": "7 dias grátis para testar. Assinatura mensal com renovação automática de R$ 14,99/mês iniciada apenas após os 7 dias de teste grátis. Cancele quando quiser.",
-          "url": "https://play.google.com/store/apps/details?id=com.meuciclo.app"
-        },
-        {
-          "@type": "Offer",
-          "name": "Plano Vitalício",
-          "price": "297.00",
-          "priceCurrency": "BRL",
-          "priceSpecification": {
-            "@type": "UnitPriceSpecification",
-            "price": "297.00",
-            "priceCurrency": "BRL",
-            "unitText": "pagamento único de R$ 297,00 à vista"
-          },
-          "description": "Acesso definitivo de 10/11/2026 a 31/12/2026 sem mensalidades ou renovações. Garantia incondicional de reembolso de 7 dias (Art. 49 do CDC).",
-          "url": "https://play.google.com/store/apps/details?id=com.meuciclo.app"
-        }
-      ]
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "9.90",
+        "priceCurrency": "BRL",
+        "unitText": "mês"
+      },
+      "description": "7 dias grátis para testar. Assinatura mensal com renovação automática de R$ 9,90/mês iniciada apenas após os 7 dias de teste grátis. Cancele quando quiser.",
+      "url": "https://play.google.com/store/apps/details?id=com.meuciclo.app"
     },
     "aggregateRating": {
       "@type": "AggregateRating",
@@ -2467,15 +2430,15 @@
     }
 
     /* ==========================================================================
-       9. PREÇOS & PLANOS (NOVA ESTRUTURA COMERCIAL DE 3 PLANOS)
+       9. PREÇOS & PLANO ÚNICO MENSAL (R$ 9,90/MÊS)
        ========================================================================== */
     .pricing-matrix {
       display: grid;
       grid-template-columns: 1fr;
       gap: 1.5rem;
       align-items: stretch;
-      margin-top: 3.5rem;
-      max-width: 1080px;
+      margin-top: 3rem;
+      max-width: 500px;
       margin-left: auto;
       margin-right: auto;
     }
@@ -2484,7 +2447,7 @@
       background: var(--white);
       border: 1px solid var(--border-subtle);
       border-radius: var(--radius-xl);
-      padding: 2.25rem 1.75rem;
+      padding: 2.5rem 2rem 2.25rem 2rem;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -2493,7 +2456,7 @@
       box-shadow: var(--shadow-card);
       min-width: 0;
       width: 100%;
-      max-width: 440px;
+      max-width: 500px;
       margin: 0 auto;
       height: 100%;
       box-sizing: border-box;
@@ -2501,10 +2464,10 @@
 
     .price-tile .btn {
       width: 100%;
-      font-size: 0.82rem;
+      font-size: 0.92rem;
       letter-spacing: 0.02em;
-      padding: 0.5rem 0.75rem;
-      height: 52px;
+      padding: 0.5rem 1rem;
+      height: 54px;
       white-space: normal;
       text-align: center;
       line-height: 1.25;
@@ -2522,24 +2485,18 @@
     .price-tile-featured {
       border: 2px solid var(--gold-primary);
       background: linear-gradient(180deg, #FFFFFF 0%, #FFFDF8 100%);
-      box-shadow: 0 10px 25px -4px rgba(217, 119, 6, 0.16);
-    }
-
-    .price-tile-special {
-      border: 2px solid var(--brand-navy-700);
-      background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
-      box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.1);
+      box-shadow: 0 14px 34px -6px rgba(197, 155, 39, 0.22);
     }
 
     .plan-top-badge {
       position: absolute;
-      top: -13px;
+      top: -14px;
       left: 50%;
       transform: translateX(-50%);
       font-size: 0.75rem;
       font-weight: 900;
       letter-spacing: 0.06em;
-      padding: 0.3rem 0.9rem;
+      padding: 0.35rem 1rem;
       border-radius: var(--radius-full);
       text-transform: uppercase;
       white-space: nowrap;
@@ -2553,103 +2510,32 @@
       color: var(--brand-navy-950);
     }
 
-    .plan-top-badge-special {
-      background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
-      color: var(--gold-light);
-      border: 1px solid var(--gold-primary);
-    }
-
-    /* ==========================================================================
-       CONTADOR REGRESSIVO DA OFERTA VITALÍCIA (BLACK FRIDAY 10/11 A 31/12)
-       ========================================================================== */
-    .vitalicio-countdown-box {
-      background: linear-gradient(135deg, #0A1120 0%, #1E293B 100%);
-      border: 1.5px solid rgba(245, 158, 11, 0.45);
-      border-radius: 14px;
-      padding: 0.75rem 0.85rem;
-      margin: 0.75rem 0 1rem 0;
-      color: #FFFFFF;
-      text-align: center;
-      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.2);
-    }
-
-    .vitalicio-countdown-header {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.45rem;
-      font-size: 0.72rem;
-      font-weight: 800;
-      letter-spacing: 0.05em;
-      color: #FDE68A;
-      text-transform: uppercase;
-      margin-bottom: 0.5rem;
-    }
-
-    .countdown-pulse-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: #EF4444;
-      box-shadow: 0 0 8px #EF4444;
-      animation: pulse-dot 1.5s infinite;
-      display: inline-block;
-    }
-
-    @keyframes pulse-dot {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.4; transform: scale(0.85); }
-    }
-
-    .vitalicio-countdown-counter {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.35rem;
-    }
-
-    .countdown-seg-box {
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      border-radius: 8px;
-      padding: 0.35rem 0.4rem;
-      min-width: 44px;
+    .plan-benefits-list {
+      list-style: none;
+      margin: 1.25rem 0 1.5rem 0;
+      padding: 1.15rem 0;
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
       display: flex;
       flex-direction: column;
-      align-items: center;
+      gap: 0.7rem;
+      text-align: left;
     }
 
-    .countdown-seg-val {
-      font-size: 1.2rem;
-      font-weight: 900;
-      color: #FFFFFF;
-      line-height: 1.1;
-      font-variant-numeric: tabular-nums;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    .plan-benefits-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--slate-800);
+      line-height: 1.4;
     }
 
-    .countdown-seg-lbl {
-      font-size: 0.58rem;
-      font-weight: 800;
-      color: #94A3B8;
-      letter-spacing: 0.04em;
-      margin-top: 0.15rem;
-    }
-
-    .countdown-seg-colon {
-      font-size: 1.15rem;
-      font-weight: 800;
-      color: #FBBF24;
-      line-height: 1;
-      margin-bottom: 0.65rem;
-    }
-
-    .vitalicio-countdown-foot {
-      font-size: 0.72rem;
-      font-weight: 700;
-      color: #FCD34D;
-      margin-top: 0.45rem;
-      letter-spacing: 0.01em;
+    .plan-benefits-list li svg {
+      flex-shrink: 0;
+      margin-top: 2px;
+      color: var(--emerald-500);
     }
 
     .price-plan-name {
@@ -3173,11 +3059,11 @@
         grid-template-columns: 1.3fr 1fr 1.05fr 1.05fr;
       }
       .pricing-matrix {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        align-items: stretch;
+        grid-template-columns: 1fr;
+        max-width: 500px;
       }
       .price-tile {
-        max-width: 100%;
+        max-width: 500px;
       }
       .price-tile-featured {
         transform: none;
@@ -3460,8 +3346,36 @@
           </a>
         </div>
 
-        <!-- Simulador Interativo Real: Interface Oficial do App -->
-        <div class="sim-phone-wrapper">
+        <!-- Showcase Tempo & Meta: Tela Real v5.0 + Simulador Interativo -->
+        <div style="display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 440px; margin: 0 auto;">
+          <div class="timer-screens-nav" role="tablist" aria-label="Visualização Tempo e Meta" style="margin-bottom: 1rem;">
+            <button type="button" class="timer-screen-tab active" id="btn-tempometa-real" role="tab" aria-selected="true" onclick="switchTempoMetaView('real')">
+              📱 Tela Real do App
+            </button>
+            <button type="button" class="timer-screen-tab" id="btn-tempometa-sim" role="tab" aria-selected="false" onclick="switchTempoMetaView('sim')">
+              🎛️ Simulador Interativo (24h)
+            </button>
+          </div>
+
+          <div id="tempometa-real-panel" style="display: flex; flex-direction: column; align-items: center; width: 100%;">
+            <div style="width: 100%; max-width: 330px; background: #0A0F1D; border: 8px solid #1E293B; border-radius: 36px; box-shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.1); overflow: hidden;">
+              <img src="/images/tempo-meta-app-real.png" alt="Tela real de Tempo e Meta no aplicativo Meu Ciclo v5.0 - Gráfico de rotina diária 24h e sliders de horas líquidas" style="width: 100%; height: auto; display: block; border-radius: 28px;" loading="lazy">
+            </div>
+            <div style="display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin-top: 1rem; width: 100%;">
+              <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
+                ✓ Anel de Rotina 24h
+              </span>
+              <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
+                ✓ Categorias Editáveis
+              </span>
+              <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
+                ✓ Melhor Sequência
+              </span>
+            </div>
+          </div>
+
+          <!-- Simulador Interativo Real: Interface Oficial do App -->
+          <div class="sim-phone-wrapper" id="tempometa-sim-panel" style="display: none;">
           <!-- Top App Bar Oficial -->
           <div class="sim-phone-topbar">
             <div style="display: flex; align-items: center; gap: 0.75rem;">
@@ -3582,6 +3496,7 @@
             <span>SALVAR ROTINA</span>
           </a>
         </div>
+        </div>
       </div>
     </div>
   </section>
@@ -3624,16 +3539,16 @@
           <div class="estudo-livre-phone-mockup" style="width: 100%; max-width: 330px; background: #0A0F1D; border: 8px solid #1E293B; border-radius: 36px; box-shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.1); overflow: hidden; position: relative;">
             
             <!-- Imagem Real da Tela do App -->
-            <img src="/images/estudo-livre-real.png" alt="Tela real do Estudo Livre no aplicativo Meu Ciclo - Sessões sem vínculo a edital" style="width: 100%; height: auto; display: block; object-fit: cover; border-radius: 28px;" loading="lazy">
+            <img src="/images/estudo-livre-real.png" alt="Tela real do modo Estudo Livre integrado ao Ciclo de Estudos no aplicativo Meu Ciclo v5.0" style="width: 100%; height: auto; display: block; object-fit: cover; border-radius: 28px;" loading="lazy">
           </div>
 
           <!-- Legenda de Destaques Comerciais da Tela -->
           <div style="display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin-top: 1rem; width: 100%;">
             <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Sessões sem Vínculo
+              ✓ Integrado ao Ciclo
             </span>
             <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Timer &amp; Ofensiva
+              ✓ Ofensiva &amp; Moedas
             </span>
             <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
               ✓ Histórico de Registro
@@ -3677,163 +3592,22 @@
           </a>
         </div>
 
-        <!-- Interface Real do Aplicativo: Edital Verticalizado -->
-        <div class="edital-phone-wrapper">
-          <!-- Barra de Status Android Oficial (5:10, Câmera Central, Wifi, Sinal, Bateria) -->
-          <div class="sim-phone-statusbar" style="background: #1976D2; color: #FFFFFF; padding: 0.5rem 1.15rem 0.25rem 1.15rem; display: flex; align-items: center; justify-content: space-between; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.02em;">
-            <div style="display: flex; align-items: center; gap: 0.35rem;">
-              <span>5:10</span>
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            </div>
-            <!-- Câmera Frontal Punch-hole -->
-            <div style="width: 11px; height: 11px; border-radius: 50%; background: #0A0F1D; box-shadow: inset 0 0 2px rgba(255,255,255,0.2);"></div>
-            <!-- Ícones de Conectividade e Energia -->
-            <div style="display: flex; align-items: center; gap: 0.4rem;">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20" stroke-width="3"/></svg>
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 20h20L22 4z"/></svg>
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="6" width="18" height="12" rx="2"/><line x1="23" y1="10" x2="23" y2="14"/><rect x="3" y="8" width="12" height="8" fill="currentColor"/></svg>
-            </div>
+        <!-- Interface Real do Aplicativo: Edital Verticalizado (Print Real v5.0) -->
+        <div style="display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 420px; margin: 0 auto;">
+          <div style="width: 100%; max-width: 330px; background: #0A0F1D; border: 8px solid #1E293B; border-radius: 36px; box-shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.1); overflow: hidden;">
+            <img src="/images/edital-app-real.png" alt="Tela real do Edital Verticalizado no aplicativo Meu Ciclo v5.0 - Panorama de tópicos concluídos, busca e progresso por matéria" style="width: 100%; height: auto; display: block; border-radius: 28px;" loading="lazy">
           </div>
 
-          <!-- Top App Bar Oficial (Padrão Android do App) -->
-          <div class="sim-phone-topbar" style="background: #1976D2; color: #FFFFFF; padding: 0.75rem 1.15rem 0.95rem 1.15rem; display: flex; align-items: center; justify-content: space-between;">
-            <div style="display: flex; align-items: center; gap: 0.85rem;">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
-              <div>
-                <div style="font-weight: 800; font-size: 1.05rem; line-height: 1.2;">Edital Verticalizado</div>
-                <div style="font-size: 0.74rem; opacity: 0.92;">Conteúdo programático e avanço</div>
-              </div>
-            </div>
-            <div style="font-size: 1.25rem; font-weight: 800; line-height: 1; cursor: default;">&#8942;</div>
-          </div>
-
-          <!-- Corpo do Smartphone -->
-          <div class="sim-phone-body" style="background: #F8FAFC; padding: 1rem;">
-            <!-- Card 1: Panorama do Edital -->
-            <div class="edital-panorama-card">
-              <div style="font-weight: 800; font-size: 1.05rem; color: #0F172A; line-height: 1.2;">Panorama do Edital</div>
-              <div style="font-size: 0.76rem; color: #64748B; margin-top: 0.2rem; margin-bottom: 0.85rem;">
-                Exame de Ordem (OAB) - 48ª exame de ordem unificado FGV
-              </div>
-
-              <div style="display: flex; align-items: center; gap: 0.85rem; padding-bottom: 0.25rem;">
-                <!-- Circular Progress 0% -->
-                <div class="edital-circle-progress">
-                  <svg width="54" height="54" viewBox="0 0 44 44">
-                    <circle cx="22" cy="22" r="18" fill="none" stroke="#DBEAFE" stroke-width="3.5" />
-                    <circle cx="22" cy="22" r="18" fill="none" stroke="#1976D2" stroke-width="3.5" stroke-dasharray="113.097" stroke-dashoffset="113.097" stroke-linecap="round" transform="rotate(-90 22 22)" />
-                    <text x="22" y="24" text-anchor="middle" dominant-baseline="middle" font-size="9" font-weight="800" fill="#1976D2" font-family="'Inter', sans-serif">0%</text>
-                  </svg>
-                </div>
-                <div>
-                  <div style="font-weight: 800; font-size: 0.95rem; color: #0F172A;">0 de 1154 tópicos concluídos</div>
-                  <div style="font-size: 0.76rem; color: #64748B; margin-top: 0.2rem;">185 dias até a prova &bull; 0,0h de 528h estudadas</div>
-                </div>
-              </div>
-
-              <!-- 3 Métricas em Grid -->
-              <div class="edital-metrics-grid">
-                <div class="edital-metric-box metric-estudados">
-                  <div class="edital-metric-label">Estudados</div>
-                  <div class="edital-metric-val">0 tópicos</div>
-                </div>
-                <div class="edital-metric-box metric-restantes">
-                  <div class="edital-metric-label">Restantes</div>
-                  <div class="edital-metric-val">1154 tópicos</div>
-                </div>
-                <div class="edital-metric-box metric-total">
-                  <div class="edital-metric-label">Total Geral</div>
-                  <div class="edital-metric-val">1154 tópicos</div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Contagem de Matérias e Tópicos -->
-            <div style="font-weight: 800; font-size: 0.92rem; color: #1E293B; margin: 1rem 0 0.65rem 0.25rem;">
-              20 matérias &bull; 1154 tópicos
-            </div>
-
-            <!-- Barra de Busca Cápsula -->
-            <div class="edital-search-capsule">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#64748B" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-              <input type="text" id="edital-search-input" placeholder="Buscar tópico" aria-label="Buscar tópico">
-            </div>
-
-            <!-- Filtros em Pílulas -->
-            <div class="edital-pills-row">
-              <button type="button" class="edital-filter-pill active" data-filter="todos">Todos</button>
-              <button type="button" class="edital-filter-pill" data-filter="nao-estudados">Não estudados</button>
-              <button type="button" class="edital-filter-pill" data-filter="concluidos">Concluídos</button>
-              <button type="button" class="edital-filter-pill" data-filter="revisados">Revisados</button>
-            </div>
-
-            <!-- Lista de Matérias Reais Extraídas do App -->
-            <div class="edital-materias-list" id="edital-materias-container">
-              <div class="edital-materia-card" data-name="Direito Administrativo">
-                <div>
-                  <div class="edital-materia-name">Direito Administrativo</div>
-                  <div class="edital-materia-sub">75 tópicos</div>
-                </div>
-                <div class="edital-materia-right">
-                  <span class="edital-materia-ratio">0/75</span>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1976D2" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-                </div>
-                <div class="edital-materia-track"></div>
-              </div>
-
-              <div class="edital-materia-card" data-name="Direito Ambiental">
-                <div>
-                  <div class="edital-materia-name">Direito Ambiental</div>
-                  <div class="edital-materia-sub">32 tópicos</div>
-                </div>
-                <div class="edital-materia-right">
-                  <span class="edital-materia-ratio">0/32</span>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1976D2" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-                </div>
-                <div class="edital-materia-track"></div>
-              </div>
-
-              <div class="edital-materia-card" data-name="Direito Civil">
-                <div>
-                  <div class="edital-materia-name">Direito Civil</div>
-                  <div class="edital-materia-sub">123 tópicos</div>
-                </div>
-                <div class="edital-materia-right">
-                  <span class="edital-materia-ratio">0/123</span>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1976D2" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-                </div>
-                <div class="edital-materia-track"></div>
-              </div>
-
-              <div class="edital-materia-card" data-name="Direito Constitucional">
-                <div>
-                  <div class="edital-materia-name">Direito Constitucional</div>
-                  <div class="edital-materia-sub">63 tópicos</div>
-                </div>
-                <div class="edital-materia-right">
-                  <span class="edital-materia-ratio">0/63</span>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1976D2" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-                </div>
-                <div class="edital-materia-track"></div>
-              </div>
-
-              <div class="edital-materia-card" data-name="Direito Eleitoral">
-                <div>
-                  <div class="edital-materia-name">Direito Eleitoral</div>
-                  <div class="edital-materia-sub">36 tópicos</div>
-                </div>
-                <div class="edital-materia-right">
-                  <span class="edital-materia-ratio">0/36</span>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1976D2" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-                </div>
-                <div class="edital-materia-track"></div>
-              </div>
-            </div>
-
-            <!-- Barra inferior do celular Android -->
-            <div style="padding-top: 0.65rem; text-align: center;">
-              <div style="width: 100px; height: 4px; background: #94A3B8; border-radius: 999px; margin: 0 auto; opacity: 0.6;"></div>
-            </div>
+          <div style="display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin-top: 1rem; width: 100%;">
+            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
+              ✓ Panorama do Edital
+            </span>
+            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
+              ✓ Busca &amp; Filtros
+            </span>
+            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
+              ✓ Avanço por Matéria
+            </span>
           </div>
         </div>
       </div>
@@ -3875,54 +3649,22 @@
           </a>
         </div>
 
-        <!-- Captura da Tela: Card com os Três Botões Reais -->
-        <div class="screen-capture-box dark-theme">
-          <div class="app-screen-header">
-            <span class="app-screen-title">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--gold-light)"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-              Ciclo de Estudos &bull; Tela Ativa
+        <!-- Captura Real da Tela: Ciclo de Estudos v5.0 -->
+        <div style="display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 420px; margin: 0 auto;">
+          <div style="width: 100%; max-width: 330px; background: #0A0F1D; border: 8px solid #1E293B; border-radius: 36px; box-shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.1); overflow: hidden;">
+            <img src="/images/ciclo-app-real.png" alt="Tela real do Ciclo de Estudos no aplicativo Meu Ciclo v5.0 - Modos Edital, Trilha e Livre, sequência do dia e ofensiva" style="width: 100%; height: auto; display: block; border-radius: 28px;" loading="lazy">
+          </div>
+
+          <div style="display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin-top: 1rem; width: 100%;">
+            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
+              ✓ Edital, Trilha e Livre
             </span>
-            <span class="app-screen-pill">Local-First</span>
-          </div>
-
-          <div style="text-align: center; margin-bottom: 1.5rem;">
-            <div class="ciclo-mode-badge-wrap">
-              <span class="ciclo-mode-pill active">Pelo Edital</span>
-              <span class="ciclo-mode-pill">Pela Trilha</span>
-              <span class="ciclo-mode-pill">Estudo Livre</span>
-            </div>
-            <div style="font-size: 0.8rem; color: var(--slate-400); margin-top: 0.35rem;">
-              Modo selecionado: <em>Pela Trilha (siga o seu cursinho ou PDF)</em>
-            </div>
-          </div>
-
-          <div class="ciclo-action-card">
-            <div style="font-size: 0.75rem; text-transform: uppercase; color: var(--gold-light); font-weight: 800; letter-spacing: 0.05em;">
-              Matéria Apontada pelo Ciclo
-            </div>
-            <div style="font-size: 1.35rem; font-weight: 900; color: var(--white); margin: 0.35rem 0;">
-              Direito Administrativo
-            </div>
-            <div style="font-size: 0.88rem; color: var(--slate-300);">
-              Atos Administrativos: Requisitos, Atributos e Espécies
-            </div>
-          </div>
-
-          <!-- Captura dos Dois Botões Reais da Tela -->
-          <div class="ciclo-btn-dual">
-            <div class="btn-ciclo-timer">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-              <span>Iniciar timer</span>
-            </div>
-            <div class="btn-ciclo-record">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
-              <span>Registrar estudo</span>
-            </div>
-          </div>
-
-          <!-- Barra de Ação Full-Width do Rodapé -->
-          <div class="app-screen-actionbar">
-            🔄 SINCRONIZAR CICLO DE ESTUDOS
+            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
+              ✓ Sequência do Dia
+            </span>
+            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
+              ✓ Ofensiva &amp; Progresso
+            </span>
           </div>
         </div>
       </div>
@@ -3953,7 +3695,7 @@
             </div>
             <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--slate-800);">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)"><polyline points="20 6 9 17 4 12"/></svg>
-              Ações diretas "Concluir" e "Antecipar" para manter o ritmo sem engessamento
+              Ações diretas &ldquo;Timer&rdquo; e &ldquo;Registrar&rdquo; em cada cartão para manter o ritmo sem engessamento
             </div>
           </div>
 
@@ -3962,29 +3704,10 @@
           </a>
         </div>
 
-        <!-- Apresentação Comercial Oficial: Gravação Real do Aplicativo em Smartphone -->
-        <div class="revisoes-phone-container" style="display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 440px; margin: 0 auto;">
-          <div class="revisoes-phone-mockup" style="width: 100%; max-width: 360px; background: #0A0F1D; border: 8px solid #1E293B; border-radius: 36px; box-shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.1); overflow: hidden; position: relative;">
-            
-            <!-- Câmera Frontal Punch-hole -->
-            <div style="position: absolute; top: 8px; left: 50%; transform: translateX(-50%); width: 60px; height: 14px; background: #000000; border-radius: 10px; z-index: 10; display: flex; align-items: center; justify-content: center; gap: 6px;">
-              <div style="width: 7px; height: 7px; border-radius: 50%; background: #1E293B;"></div>
-              <div style="width: 22px; height: 3px; border-radius: 3px; background: #1E293B;"></div>
-            </div>
-
-            <!-- Badge Comercial Flutuante -->
-            <div style="position: absolute; top: 32px; left: 14px; z-index: 10; background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 999px; padding: 0.25rem 0.65rem; font-size: 0.68rem; font-weight: 700; color: #FFFFFF; display: flex; align-items: center; gap: 0.4rem; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);">
-              <span style="width: 6px; height: 6px; border-radius: 50%; background: #10B981; box-shadow: 0 0 8px #10B981;"></span>
-              Tela Real do App em Ação
-            </div>
-
-            <!-- Player de Vídeo MP4 Otimizado para Alta Performance Web -->
-            <video autoplay loop muted playsinline preload="auto" style="width: 100%; height: auto; display: block; object-fit: cover; border-radius: 28px;">
-              <source src="/videos/revisoes-comercial.mp4" type="video/mp4">
-            </video>
-
-            <!-- Barra Inferior de Navegação Android -->
-            <div style="position: absolute; bottom: 6px; left: 50%; transform: translateX(-50%); width: 80px; height: 4px; background: rgba(255, 255, 255, 0.5); border-radius: 999px; z-index: 10;"></div>
+        <!-- Apresentação Comercial Oficial: Print Real de Revisões v5.0 -->
+        <div class="revisoes-phone-container" style="display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 420px; margin: 0 auto;">
+          <div class="revisoes-phone-mockup" style="width: 100%; max-width: 330px; background: #0A0F1D; border: 8px solid #1E293B; border-radius: 36px; box-shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.1); overflow: hidden;">
+            <img src="/images/revisoes-app-real.png" alt="Tela real de Revisões Espaçadas no aplicativo Meu Ciclo v5.0 - Painel Para Hoje, Atrasadas, Futuras e Concluídas com botões Timer e Registrar" style="width: 100%; height: auto; display: block; border-radius: 28px;" loading="lazy">
           </div>
 
           <!-- Legenda de Destaques Comerciais da Tela -->
@@ -3993,10 +3716,10 @@
               ✓ Intervalos de D+1 a D+360
             </span>
             <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Timer em Foco
+              ✓ Painel Hoje &amp; Atrasadas
             </span>
             <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Registro em 1 Toque
+              ✓ Timer &amp; Registro em 1 Toque
             </span>
           </div>
         </div>
@@ -4037,42 +3760,40 @@
           </a>
         </div>
 
-        <!-- Apresentação Comercial Oficial: Gravação Real de Treino & TAF em Smartphone -->
-        <div class="treino-phone-container" style="display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 440px; margin: 0 auto;">
-          <div class="treino-phone-mockup" style="width: 100%; max-width: 360px; background: #0A0F1D; border: 8px solid #1E293B; border-radius: 36px; box-shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.1); overflow: hidden; position: relative;">
-            
-            <!-- Câmera Frontal Punch-hole -->
-            <div style="position: absolute; top: 8px; left: 50%; transform: translateX(-50%); width: 60px; height: 14px; background: #000000; border-radius: 10px; z-index: 10; display: flex; align-items: center; justify-content: center; gap: 6px;">
-              <div style="width: 7px; height: 7px; border-radius: 50%; background: #1E293B;"></div>
-              <div style="width: 22px; height: 3px; border-radius: 3px; background: #1E293B;"></div>
-            </div>
-
-            <!-- Badge Comercial Flutuante -->
-            <div style="position: absolute; top: 32px; left: 14px; z-index: 10; background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 999px; padding: 0.25rem 0.65rem; font-size: 0.68rem; font-weight: 700; color: #FFFFFF; display: flex; align-items: center; gap: 0.4rem; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);">
-              <span style="width: 6px; height: 6px; border-radius: 50%; background: #F97316; box-shadow: 0 0 8px #F97316;"></span>
-              Tela Real: TAF &amp; Musculação
-            </div>
-
-            <!-- Player de Vídeo MP4 Otimizado para Alta Performance Web -->
-            <video autoplay loop muted playsinline preload="auto" style="width: 100%; height: auto; display: block; object-fit: cover; border-radius: 28px;">
-              <source src="/videos/treino-comercial.mp4" type="video/mp4">
-            </video>
-
-            <!-- Barra Inferior de Navegação Android -->
-            <div style="position: absolute; bottom: 6px; left: 50%; transform: translateX(-50%); width: 80px; height: 4px; background: rgba(255, 255, 255, 0.5); border-radius: 999px; z-index: 10;"></div>
+        <!-- Apresentação Oficial: Telas Reais de TAF & Ficha de Musculação (v5.0) -->
+        <div class="questoes-simulados-showcase">
+          <div class="questoes-tabs-nav" role="tablist" aria-label="Telas de Treino e TAF">
+            <button type="button" class="questoes-tab-pill questoes-desktop-both active" id="tab-treino-both" onclick="switchTreinoTab('both')">
+              ⚡ Ver Ambas Lado a Lado
+            </button>
+            <button type="button" class="questoes-tab-pill" id="tab-treino-taf" onclick="switchTreinoTab('taf')">
+              🏅 Edital &amp; Metas TAF
+            </button>
+            <button type="button" class="questoes-tab-pill" id="tab-treino-ficha" onclick="switchTreinoTab('ficha')">
+              🏋️ Ficha de Treino
+            </button>
           </div>
 
-          <!-- Legenda de Destaques Comerciais da Tela -->
-          <div style="display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin-top: 1rem; width: 100%;">
-            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Índices Oficiais do TAF
-            </span>
-            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Fichas de Treino A a E
-            </span>
-            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Constância &amp; Descanso
-            </span>
+          <div class="questoes-phones-grid">
+            <!-- Telefone 1: Edital & Metas TAF -->
+            <div class="questoes-phone-col" id="col-phone-taf">
+              <div class="questoes-phone-mockup">
+                <img src="/images/taf-app-real.png" alt="Tela real de Edital e Metas do TAF no aplicativo Meu Ciclo v5.0 - Índices oficiais da Polícia Federal" loading="lazy">
+              </div>
+              <div class="questoes-phone-badge">
+                <span>✓</span> Edital &amp; Índices TAF
+              </div>
+            </div>
+
+            <!-- Telefone 2: Ficha de Treino A a E -->
+            <div class="questoes-phone-col" id="col-phone-ficha">
+              <div class="questoes-phone-mockup">
+                <img src="/images/treino-ficha-app-real.png" alt="Tela real da Ficha de Treino A a E no aplicativo Meu Ciclo v5.0 - Séries, cargas e repetições" loading="lazy">
+              </div>
+              <div class="questoes-phone-badge">
+                <span>✓</span> Ficha de Treino A a E
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -4117,7 +3838,7 @@
 
           <div style="margin-top: 0.85rem;">
             <a href="#planos" style="font-size: 0.82rem; font-weight: 700; color: var(--slate-500); text-decoration: underline; text-underline-offset: 3px; display: inline-flex; align-items: center; gap: 0.35rem; transition: color 0.2s ease;">
-              <span>Ver planos e oferta Vitalício Black Friday (10/11 a 31/12)</span>
+              <span>Ver plano mensal (R$ 9,90/mês com 7 dias grátis)</span>
               <span>&darr;</span>
             </a>
           </div>
@@ -4128,20 +3849,28 @@
           </div>
         </div>
 
-        <!-- Interface Real do Aplicativo: Timer, Configurar Método & Sons Neurais -->
+        <!-- Interface Real do Aplicativo: Timer v5.0 + Player Interativo de Sons Neurais -->
         <div class="timer-phone-wrapper">
-          <!-- Seletor de Telas do Mockup (Alternar entre as duas telas reais do app) -->
+          <!-- Seletor de Telas do Mockup -->
           <div class="timer-screens-nav" role="tablist" aria-label="Telas do Timer">
-            <button type="button" class="timer-screen-tab active" id="btn-timer-screen1" role="tab" aria-selected="true" aria-controls="accordion-metodo">
-              📖 Tela 1: Configurar Método
+            <button type="button" class="timer-screen-tab active" id="btn-timer-real" role="tab" aria-selected="true">
+              📱 Tela Real do App
             </button>
             <button type="button" class="timer-screen-tab" id="btn-timer-screen2" role="tab" aria-selected="false" aria-controls="accordion-som">
-              🎧 Tela 2: Sons para Foco
+              🎧 Ouvir 3 Sons Neurais
+            </button>
+            <button type="button" class="timer-screen-tab" id="btn-timer-screen1" role="tab" aria-selected="false" aria-controls="accordion-metodo">
+              📖 Testar Métodos
             </button>
           </div>
 
+          <!-- Print Real do Timer v5.0 -->
+          <div id="timer-real-panel" style="width: 100%; max-width: 330px; margin: 0 auto; background: #0A0F1D; border: 8px solid #1E293B; border-radius: 36px; box-shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.1); overflow: hidden;">
+            <img src="/images/timer-app-real.png" alt="Tela real do Timer de Foco no aplicativo Meu Ciclo v5.0 - Regra 52/17, Modo Foco e 40 Hz binaural" style="width: 100%; height: auto; display: block; border-radius: 28px;" loading="lazy">
+          </div>
+
           <!-- Smartphone Frame Oficial -->
-          <div class="timer-phone-frame">
+          <div class="timer-phone-frame" id="timer-interactive-panel" style="display: none;">
             <!-- Barra de Status Android Oficial (8:40, Shield, Câmera Central, Wifi, Sinal, Bateria) -->
             <div class="sim-phone-statusbar" style="background: #1976D2; color: #FFFFFF; padding: 0.5rem 1.15rem 0.25rem 1.15rem; display: flex; align-items: center; justify-content: space-between; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.02em;">
               <div style="display: flex; align-items: center; gap: 0.35rem;">
@@ -4418,15 +4147,15 @@
           <div style="display: flex; flex-direction: column; gap: 0.75rem; margin: 1.25rem 0 1.5rem 0;">
             <div style="display: flex; align-items: flex-start; gap: 0.6rem; color: var(--slate-800); line-height: 1.45; font-size: 0.95rem;">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)" style="flex-shrink: 0; margin-top: 2px;"><polyline points="20 6 9 17 4 12"/></svg>
-              <div><strong>Baterias de Questões &amp; Zona de Corte:</strong> registre resoluções com acertos e erros sem truncamento, comparando seu aproveitamento com o balde líquido da nota de corte e classificação.</div>
+              <div><strong>Precisão &amp; Zona de Corte:</strong> registre baterias com acertos e erros sem truncamento, comparando seu aproveitamento em barra segmentada direto contra a linha da nota de corte.</div>
             </div>
             <div style="display: flex; align-items: flex-start; gap: 0.6rem; color: var(--slate-800); line-height: 1.45; font-size: 0.95rem;">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)" style="flex-shrink: 0; margin-top: 2px;"><polyline points="20 6 9 17 4 12"/></svg>
-              <div><strong>Ritmo de Resolução (Minutos por Questão):</strong> acompanhe no gráfico de dispersão a sua velocidade real separada entre a <em>Zona Eficiente (meta de 2 min)</em> e a <em>Zona Lenta</em> para nunca faltar tempo na prova.</div>
+              <div><strong>Ritmo de Resolução (Minutos por Questão):</strong> acompanhe no gráfico de tendência a sua velocidade média por questão comparada à <em>Meta de 2 min</em> para nunca faltar tempo na prova.</div>
             </div>
             <div style="display: flex; align-items: flex-start; gap: 0.6rem; color: var(--slate-800); line-height: 1.45; font-size: 0.95rem;">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)" style="flex-shrink: 0; margin-top: 2px;"><polyline points="20 6 9 17 4 12"/></svg>
-              <div><strong>Raio-X de Prova &amp; Revisão Automática:</strong> monitore o histórico persistente dos seus simulados com notas líquidas e deixe o app alimentar automaticamente o cronograma de repetição espaçada a partir de cada erro.</div>
+              <div><strong>Evolução em Simulados &amp; Comparativo:</strong> monitore o histórico persistente dos seus simulados com curva evolutiva, ritmo real e comparativo automático frente ao desempenho em questões.</div>
             </div>
           </div>
 
@@ -4481,30 +4210,30 @@
   </section>
 
   <!-- ========================================================================
-       10. RELATÓRIOS (GRÁFICO DE ANEL, COLUNAS EMPILHADAS & PARETO 80/20)
+       10. DESEMPENHO & RELATÓRIOS (CURVA DE HORAS & PARETO DE ERROS 80/20)
        ======================================================================== -->
   <section id="relatorios" class="feature-section">
     <div class="container">
       <div class="feature-layout reverse">
         <div class="feature-text-block">
-          <div class="section-tag section-tag-gold">Relatórios &bull; Diagnóstico Real &bull; Métricas Analíticas</div>
-          <h2>Métricas reais do seu esforço. Do gráfico de anel ao Pareto de erros.</h2>
+          <div class="section-tag section-tag-gold">Desempenho &bull; Diagnóstico Real &bull; Pareto 80/20</div>
+          <h2>Métricas reais do seu esforço. Da curva de horas ao Pareto de erros.</h2>
           <p>
-            O Meu Ciclo não fabrica números inventados nem simula taxas irreais. Todas as análises são extraídas diretamente do seu estudo diário, transformando cada minuto registrado em inteligência estratégica por Dia, Mês e Ano.
+            O Meu Ciclo não fabrica números inventados nem simula taxas irreais. No novo painel unificado de <strong>Desempenho</strong>, todas as análises são extraídas diretamente do seu estudo diário por Dia, Mês e Ano.
           </p>
 
           <div style="display: flex; flex-direction: column; gap: 0.85rem; margin: 1.5rem 0 2rem 0;">
             <div style="display: flex; align-items: flex-start; gap: 0.6rem; color: var(--slate-800); line-height: 1.45;">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)" style="flex-shrink: 0; margin-top: 2px;"><polyline points="20 6 9 17 4 12"/></svg>
-              <div><strong>Desenvolvimento Diário no Gráfico de Anel:</strong> acompanhe suas horas líquidas contra a meta em um anel de progresso claro, com linha do tempo de 24h por blocos e pausas, além de consolidações por Dia, Mês e Ano.</div>
+              <div><strong>Curva de Horas de Estudo vs. Meta:</strong> compare em tempo real o acumulado de horas líquidas realizadas contra a linha da sua meta em recortes por Dia, Mês ou Ano com seletor de calendário.</div>
             </div>
             <div style="display: flex; align-items: flex-start; gap: 0.6rem; color: var(--slate-800); line-height: 1.45;">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)" style="flex-shrink: 0; margin-top: 2px;"><polyline points="20 6 9 17 4 12"/></svg>
-              <div><strong>Pendências de Revisões em Colunas Empilhadas:</strong> visualize em gráfico empilhado o volume de revisões realizadas versus pendentes nos ciclos científicos de 1D, 7D, 15D, 30D, 90D, 180D e 360D para não deixar o esquecimento vencer.</div>
+              <div><strong>Pareto de Erros por Disciplina (80/20):</strong> descubra quais matérias concentram 80% das suas falhas e toque em qualquer disciplina para expandir exatamente os assuntos que precisam de reforço imediato.</div>
             </div>
             <div style="display: flex; align-items: flex-start; gap: 0.6rem; color: var(--slate-800); line-height: 1.45;">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)" style="flex-shrink: 0; margin-top: 2px;"><polyline points="20 6 9 17 4 12"/></svg>
-              <div><strong>Pareto de Erros por Disciplina (80/20):</strong> descubra quais matérias concentram 80% das suas falhas e abra cada disciplina para identificar cirurgicamente os assuntos e tópicos específicos que precisam de reforço imediato.</div>
+              <div><strong>Central Unificada (Geral, Questões e Simulados):</strong> navegue pelas três abas analíticas mantendo o mesmo filtro de período e audite revisões, precisão e ritmo em um só lugar.</div>
             </div>
           </div>
 
@@ -4513,41 +4242,22 @@
           </a>
         </div>
 
-        <!-- Apresentação Comercial Oficial: Gravação Real de Relatórios em Smartphone -->
-        <div class="relatorios-phone-container" style="display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 440px; margin: 0 auto;">
-          <div class="relatorios-phone-mockup" style="width: 100%; max-width: 360px; background: #0A0F1D; border: 8px solid #1E293B; border-radius: 36px; box-shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.1); overflow: hidden; position: relative;">
-            
-            <!-- Câmera Frontal Punch-hole -->
-            <div style="position: absolute; top: 8px; left: 50%; transform: translateX(-50%); width: 60px; height: 14px; background: #000000; border-radius: 10px; z-index: 10; display: flex; align-items: center; justify-content: center; gap: 6px;">
-              <div style="width: 7px; height: 7px; border-radius: 50%; background: #1E293B;"></div>
-              <div style="width: 22px; height: 3px; border-radius: 3px; background: #1E293B;"></div>
-            </div>
-
-            <!-- Badge Comercial Flutuante -->
-            <div style="position: absolute; top: 32px; left: 14px; z-index: 10; background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 999px; padding: 0.25rem 0.65rem; font-size: 0.68rem; font-weight: 700; color: #FFFFFF; display: flex; align-items: center; gap: 0.4rem; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);">
-              <span style="width: 6px; height: 6px; border-radius: 50%; background: #10B981; box-shadow: 0 0 8px #10B981;"></span>
-              Tela Real do App em Ação
-            </div>
-
-            <!-- Player de Vídeo MP4 Otimizado para Alta Performance Web -->
-            <video autoplay loop muted playsinline preload="auto" style="width: 100%; height: auto; display: block; object-fit: cover; border-radius: 28px;">
-              <source src="/videos/relatorios-comercial.mp4" type="video/mp4">
-            </video>
-
-            <!-- Barra Inferior de Navegação Android -->
-            <div style="position: absolute; bottom: 6px; left: 50%; transform: translateX(-50%); width: 80px; height: 4px; background: rgba(255, 255, 255, 0.5); border-radius: 999px; z-index: 10;"></div>
+        <!-- Apresentação Comercial Oficial: Print Real de Desempenho Geral v5.0 -->
+        <div class="relatorios-phone-container" style="display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 420px; margin: 0 auto;">
+          <div class="relatorios-phone-mockup" style="width: 100%; max-width: 330px; background: #0A0F1D; border: 8px solid #1E293B; border-radius: 36px; box-shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.1); overflow: hidden;">
+            <img src="/images/desempenho-app-real.png" alt="Tela real de Desempenho Geral no aplicativo Meu Ciclo v5.0 - Gráfico de Horas de Estudo vs Meta e Pareto de Erros 80/20" style="width: 100%; height: auto; display: block; border-radius: 28px;" loading="lazy">
           </div>
 
           <!-- Legenda de Destaques Comerciais da Tela -->
           <div style="display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin-top: 1rem; width: 100%;">
             <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Gráfico de Anel Diário
-            </span>
-            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Colunas Empilhadas
+              ✓ Horas vs. Meta
             </span>
             <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
               ✓ Pareto de Erros 80/20
+            </span>
+            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
+              ✓ Filtro Dia, Mês e Ano
             </span>
           </div>
         </div>
@@ -4690,15 +4400,15 @@
   </section>
 
   <!-- ========================================================================
-       12. PREÇOS (TABELA COMERCIAL UNIFICADA: 3 PLANOS)
+       12. PREÇOS (PLANO ÚNICO MENSAL: R$ 9,90/MÊS)
        ======================================================================== -->
   <section id="planos" class="feature-section">
     <div class="container">
       <div style="text-align: center; max-width: 760px; margin: 0 auto;">
         <div class="section-tag section-tag-gold">Assinatura Transparente</div>
-        <h2>Escolha como você quer estudar.</h2>
+        <h2>Um único plano. Acesso completo.</h2>
         <p class="lead-text" style="margin: 0.5rem auto 0 auto;">
-          Acesso completo a todas as ferramentas. Teste grátis de 7 dias nos planos Mensal e Anual (via Google Play) ou garantia legal de 7 dias no plano Vitalício.
+          Todas as ferramentas liberadas sem pegadinhas. Teste grátis por 7 dias via Google Play e cancele quando quiser em 1 clique.
         </p>
       </div>
 
@@ -4706,123 +4416,62 @@
       <div class="pricing-anchor-banner">
         <span style="font-size: 1.15rem; line-height: 1;">💡</span>
         <span>
-          <strong>Apenas R$ 0,26 por dia no plano anual</strong> — valor inferior a uma única taxa de inscrição de concurso para organizar toda a sua aprovação.
+          <strong>Apenas R$ 0,33 por dia</strong> — valor muito inferior a uma taxa de inscrição de concurso para organizar toda a sua aprovação.
         </span>
       </div>
 
       <div class="pricing-matrix">
-        <!-- Plano 1: Mensal -->
-        <div class="price-tile">
-          <div>
-            <div class="price-plan-name">Mensal</div>
-            <div style="font-size: 0.8rem; font-weight: 800; color: transparent; user-select: none;">MENSAL</div>
-            <div class="price-value-box">
-              <span class="price-val-big">R$ 14,99</span>
-              <span class="price-val-period">/mês</span>
-            </div>
-            <div class="price-val-total" style="font-size: 0.82rem; font-weight: 600; color: var(--slate-600); min-height: 2.85rem; line-height: 1.4; display: block;">
-              Assinatura mensal com renovação automática.
-            </div>
-            <div style="height: 28px; margin: 0.65rem 0 0.85rem 0;"></div>
-            <div class="plan-desc">
-              Liberdade para estudar mês a mês e cancelar quando quiser. Cobrança de R$ 14,99/mês iniciada apenas após os 7 dias de teste grátis.
-            </div>
-          </div>
-          <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" class="btn btn-secondary btn-play" data-play-url="https://play.google.com/store/apps/details?id=com.meuciclo.app">
-            TESTAR 7 DIAS GRÁTIS NA GOOGLE PLAY
-          </a>
-        </div>
-
-        <!-- Plano 2: Anual (Destaque Principal - Mais Popular) -->
+        <!-- Plano Único: Mensal -->
         <div class="price-tile price-tile-featured">
-          <span class="plan-top-badge plan-top-badge-popular">MAIS POPULAR</span>
-          <div>
-            <div class="price-plan-name" style="color: var(--brand-navy-950);">Anual</div>
-            <div style="font-size: 0.8rem; font-weight: 800; color: var(--gold-primary); letter-spacing: 0.04em;">EQUIVALENTE A</div>
-            <div class="price-value-box">
-              <span class="price-val-big">R$ 7,92</span>
+          <span class="plan-top-badge plan-top-badge-popular">ACESSO COMPLETO &bull; 7 DIAS GRÁTIS</span>
+          <div style="text-align: center;">
+            <div class="price-plan-name" style="color: var(--brand-navy-950); margin-bottom: 0.35rem;">Plano Mensal</div>
+            <div style="font-size: 0.8rem; font-weight: 800; color: var(--gold-primary); letter-spacing: 0.05em;">ASSINATURA ÚNICA SEM FIDELIDADE</div>
+            <div class="price-value-box" style="margin-top: 0.65rem;">
+              <span class="price-val-big">R$ 9,90</span>
               <span class="price-val-period">/mês</span>
             </div>
-            <div class="price-val-total" style="font-size: 0.84rem; font-weight: 800; color: var(--brand-navy-950); min-height: 2.85rem; line-height: 1.4; display: block;">
-              Cobrado em pagamento único anual de R$ 94,99 à vista
+            <div class="price-val-total" style="font-size: 0.85rem; font-weight: 600; color: var(--slate-600); line-height: 1.4;">
+              Cobrança iniciada apenas após os 7 dias grátis na Google Play.
             </div>
-            <span class="savings-badge" style="display: inline-block; min-height: 28px; line-height: 24px; box-sizing: border-box; margin: 0.65rem 0 0.85rem 0;">Economize 47% (R$ 84,89/ano)</span>
-            <div class="plan-desc" style="font-weight: 600; color: var(--brand-navy-950);">
-              O plano favorito dos aprovados. 7 dias grátis para testar sem compromisso (cobrança única de R$ 94,99/ano com renovação automática anual iniciada apenas após o período de teste).
+
+            <ul class="plan-benefits-list">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Editais verticalizados, Trilha do cursinho e Estudo Livre</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Tempo &amp; Meta, Ciclo automático e Revisão Espaçada científica</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Timer de foco com 3 sons neurais, Desempenho, Questões e Simulados</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Fichas de Treino (musculação) e índices oficiais do TAF</span>
+              </li>
+            </ul>
+
+            <div class="plan-desc" style="margin-bottom: 1.25rem; text-align: center;">
+              Liberdade para estudar mês a mês e cancelar quando quiser. Renovação automática de R$ 9,90/mês iniciada apenas após o período gratuito de 7 dias.
             </div>
           </div>
           <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" class="btn btn-gold btn-play" data-play-url="https://play.google.com/store/apps/details?id=com.meuciclo.app">
-            COMEÇAR 7 DIAS GRÁTIS
-          </a>
-        </div>
-
-        <!-- Plano 3: Vitalício (Black Friday - Edição Especial) -->
-        <div class="price-tile price-tile-special">
-          <span class="plan-top-badge plan-top-badge-special">BLACK FRIDAY &bull; VITALÍCIO</span>
-          <div>
-            <div class="price-plan-name" style="color: var(--brand-navy-950);">Vitalício</div>
-            <div style="font-size: 0.8rem; font-weight: 800; color: var(--gold-primary); letter-spacing: 0.04em;">PAGAMENTO ÚNICO</div>
-            <div class="price-value-box">
-              <span class="price-val-big">R$ 297,00</span>
-              <span class="price-val-period" style="font-size: 0.85rem; font-weight: 700; color: var(--slate-500);">à vista</span>
-            </div>
-            <div class="price-val-total" style="font-size: 0.84rem; font-weight: 800; color: var(--brand-navy-950); min-height: 2.85rem; line-height: 1.4; display: block;">
-              Sem mensalidades, sem renovação e sem prazo de validade.
-            </div>
-            <span class="savings-badge" style="background: var(--amber-50); color: #B45309; border-color: rgba(245, 158, 11, 0.3); display: inline-block; min-height: 28px; line-height: 24px; box-sizing: border-box; margin: 0.65rem 0 0.85rem 0;">
-              Pague 1x, use até a posse
-            </span>
-
-            <!-- Contador Regressivo de Dias (Oferta Vitalícia 10/11 a 31/12) -->
-            <div class="vitalicio-countdown-box">
-              <div class="vitalicio-countdown-header">
-                <span class="countdown-pulse-dot"></span>
-                <span>OFERTA VITALÍCIA &bull; 10/11 A 31/12</span>
-              </div>
-              <div class="vitalicio-countdown-counter">
-                <div class="countdown-seg-box">
-                  <span class="countdown-seg-val" id="vitalicio-cd-days">52</span>
-                  <span class="countdown-seg-lbl">DIAS</span>
-                </div>
-                <span class="countdown-seg-colon">:</span>
-                <div class="countdown-seg-box">
-                  <span class="countdown-seg-val" id="vitalicio-cd-hours">07</span>
-                  <span class="countdown-seg-lbl">HORAS</span>
-                </div>
-                <span class="countdown-seg-colon">:</span>
-                <div class="countdown-seg-box">
-                  <span class="countdown-seg-val" id="vitalicio-cd-mins">32</span>
-                  <span class="countdown-seg-lbl">MIN</span>
-                </div>
-                <span class="countdown-seg-colon">:</span>
-                <div class="countdown-seg-box">
-                  <span class="countdown-seg-val" id="vitalicio-cd-secs">00</span>
-                  <span class="countdown-seg-lbl">SEG</span>
-                </div>
-              </div>
-              <div class="vitalicio-countdown-foot" id="vitalicio-cd-urgent-text">
-                Restam 52 dias para o encerramento da oferta
-              </div>
-            </div>
-
-            <div class="plan-desc">
-              Disponível exclusivamente de <strong>10/11/2026 a 31/12/2026</strong> (até 23h59). Acesso definitivo sem mensalidades ou renovações. Garantia incondicional de reembolso de 7 dias (Art. 49 do CDC).
-            </div>
-          </div>
-          <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" class="btn btn-primary btn-play" data-play-url="https://play.google.com/store/apps/details?id=com.meuciclo.app">
-            GARANTIR ACESSO VITALÍCIO
+            COMEÇAR 7 DIAS GRÁTIS NA GOOGLE PLAY
           </a>
         </div>
       </div>
 
       <!-- Bloco de Transparência e Conformidade Regulatória (CDC & Google Play) -->
-      <div class="pricing-compliance-block" style="max-width: 980px; margin: 2.25rem auto 0 auto; padding: 1.15rem 1.5rem; background: var(--slate-50); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); font-size: 0.82rem; line-height: 1.6; color: var(--slate-600); text-align: left; box-shadow: 0 1px 3px rgba(15, 23, 42, 0.03);">
+      <div class="pricing-compliance-block" style="max-width: 820px; margin: 2.25rem auto 0 auto; padding: 1.15rem 1.5rem; background: var(--slate-50); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); font-size: 0.82rem; line-height: 1.6; color: var(--slate-600); text-align: left; box-shadow: 0 1px 3px rgba(15, 23, 42, 0.03);">
         <p style="margin: 0;">
           <strong style="color: var(--brand-navy-950); display: inline-flex; align-items: center; gap: 0.35rem; margin-bottom: 0.25rem;">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="color: var(--emerald-600);"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
             Transparência e Conformidade:
           </strong>
-          Nos planos Mensal (R$ 14,99/mês) e Anual (pagamento único de R$ 94,99/ano), você não será cobrado se cancelar antes do término dos 7 dias de avaliação gratuita; após o teste, a assinatura renova-se automaticamente pelo valor do plano escolhido, podendo ser cancelada a qualquer momento em 1 clique na seção &ldquo;Pagamentos e assinaturas&rdquo; da Google Play, sem fidelidade ou multa. No plano Vitalício (pagamento único de R$ 297,00 à vista), não há cobranças recorrentes e é assegurado o direito de arrependimento com reembolso integral em até 7 dias corridos após a contratação (Art. 49 do CDC).
+          No plano Mensal (R$ 9,90/mês), você não será cobrado se cancelar antes do término dos 7 dias de avaliação gratuita; após o teste, a assinatura renova-se automaticamente por R$ 9,90/mês, podendo ser cancelada a qualquer momento em 1 clique na seção &ldquo;Pagamentos e assinaturas&rdquo; da Google Play, sem fidelidade ou multa.
         </p>
       </div>
     </div>
@@ -5371,28 +5020,46 @@
       // INTERATIVIDADE DO TIMER REAL (TELAS, DISPLAY DIGITAL & PLAYER DE ÁUDIO 4S)
       // ========================================================================
       (function initTimerInteractive() {
-        // --- 1. Alternador entre Tela 1 (Configurar Método) e Tela 2 (Sons) ---
+        // --- 1. Alternador entre Tela Real v5.0, Tela 1 (Configurar Método) e Tela 2 (Sons) ---
+        const tabReal = document.getElementById('btn-timer-real');
         const tabScreen1 = document.getElementById('btn-timer-screen1');
         const tabScreen2 = document.getElementById('btn-timer-screen2');
+        const timerRealPanel = document.getElementById('timer-real-panel');
+        const timerInteractivePanel = document.getElementById('timer-interactive-panel');
         const accMetodo = document.getElementById('accordion-metodo');
         const accSom = document.getElementById('accordion-som');
         const headerMetodo = document.getElementById('header-metodo');
         const headerSom = document.getElementById('header-som');
 
+        function showRealScreen() {
+          if (timerRealPanel) timerRealPanel.style.display = 'block';
+          if (timerInteractivePanel) timerInteractivePanel.style.display = 'none';
+          if (tabReal) { tabReal.classList.add('active'); tabReal.setAttribute('aria-selected', 'true'); }
+          if (tabScreen1) { tabScreen1.classList.remove('active'); tabScreen1.setAttribute('aria-selected', 'false'); }
+          if (tabScreen2) { tabScreen2.classList.remove('active'); tabScreen2.setAttribute('aria-selected', 'false'); }
+        }
+
         function showScreen1() {
+          if (timerRealPanel) timerRealPanel.style.display = 'none';
+          if (timerInteractivePanel) timerInteractivePanel.style.display = 'block';
           if (accMetodo) accMetodo.classList.add('open');
           if (accSom) accSom.classList.remove('open');
+          if (tabReal) { tabReal.classList.remove('active'); tabReal.setAttribute('aria-selected', 'false'); }
           if (tabScreen1) { tabScreen1.classList.add('active'); tabScreen1.setAttribute('aria-selected', 'true'); }
           if (tabScreen2) { tabScreen2.classList.remove('active'); tabScreen2.setAttribute('aria-selected', 'false'); }
         }
 
         function showScreen2() {
+          if (timerRealPanel) timerRealPanel.style.display = 'none';
+          if (timerInteractivePanel) timerInteractivePanel.style.display = 'block';
           if (accSom) accSom.classList.add('open');
           if (accMetodo) accMetodo.classList.remove('open');
+          if (tabReal) { tabReal.classList.remove('active'); tabReal.setAttribute('aria-selected', 'false'); }
           if (tabScreen2) { tabScreen2.classList.add('active'); tabScreen2.setAttribute('aria-selected', 'true'); }
           if (tabScreen1) { tabScreen1.classList.remove('active'); tabScreen1.setAttribute('aria-selected', 'false'); }
         }
 
+        if (tabReal) tabReal.addEventListener('click', showRealScreen);
         if (tabScreen1) tabScreen1.addEventListener('click', showScreen1);
         if (tabScreen2) tabScreen2.addEventListener('click', showScreen2);
         if (headerMetodo) headerMetodo.addEventListener('click', () => {
@@ -5736,62 +5403,76 @@
         }
         initQuestoesView();
 
+        // --- 6. Alternador Tempo & Meta (Tela Real v5.0 vs Simulador 24h) ---
+        window.switchTempoMetaView = function(mode) {
+          const realPanel = document.getElementById('tempometa-real-panel');
+          const simPanel = document.getElementById('tempometa-sim-panel');
+          const btnReal = document.getElementById('btn-tempometa-real');
+          const btnSim = document.getElementById('btn-tempometa-sim');
+          if (!realPanel || !simPanel) return;
+          if (mode === 'sim') {
+            realPanel.style.display = 'none';
+            simPanel.style.display = 'block';
+            if (btnReal) { btnReal.classList.remove('active'); btnReal.setAttribute('aria-selected', 'false'); }
+            if (btnSim) { btnSim.classList.add('active'); btnSim.setAttribute('aria-selected', 'true'); }
+          } else {
+            realPanel.style.display = 'flex';
+            simPanel.style.display = 'none';
+            if (btnReal) { btnReal.classList.add('active'); btnReal.setAttribute('aria-selected', 'true'); }
+            if (btnSim) { btnSim.classList.remove('active'); btnSim.setAttribute('aria-selected', 'false'); }
+          }
+        };
+
+        // --- 7. Tabs de Alternância Treino & TAF (Showcase Dual v5.0) ---
+        window.switchTreinoTab = function(mode) {
+          const colTaf = document.getElementById('col-phone-taf');
+          const colFicha = document.getElementById('col-phone-ficha');
+          const btnBoth = document.getElementById('tab-treino-both');
+          const btnTaf = document.getElementById('tab-treino-taf');
+          const btnFicha = document.getElementById('tab-treino-ficha');
+          if (!colTaf || !colFicha) return;
+
+          [btnBoth, btnTaf, btnFicha].forEach(b => { if (b) b.classList.remove('active'); });
+
+          if (mode === 'both') {
+            colTaf.style.display = 'flex';
+            colFicha.style.display = 'flex';
+            if (btnBoth) btnBoth.classList.add('active');
+          } else if (mode === 'taf') {
+            colTaf.style.display = 'flex';
+            colFicha.style.display = 'none';
+            if (btnTaf) btnTaf.classList.add('active');
+          } else if (mode === 'ficha') {
+            colTaf.style.display = 'none';
+            colFicha.style.display = 'flex';
+            if (btnFicha) btnFicha.classList.add('active');
+          }
+        };
+
+        function initTreinoView() {
+          if (window.innerWidth <= 960) {
+            window.switchTreinoTab('taf');
+          } else {
+            window.switchTreinoTab('both');
+          }
+        }
+        initTreinoView();
+
         window.addEventListener('resize', function () {
           const btnBoth = document.getElementById('tab-btn-both');
           if (window.innerWidth <= 960 && btnBoth && btnBoth.classList.contains('active')) {
             window.switchQuestoesTab('questoes');
           }
+          const btnTreinoBoth = document.getElementById('tab-treino-both');
+          if (window.innerWidth <= 960 && btnTreinoBoth && btnTreinoBoth.classList.contains('active')) {
+            window.switchTreinoTab('taf');
+          }
         });
       })();
 
       // ========================================================================
-      // CONTADOR REGRESSIVO DA OFERTA VITALÍCIA (BLACK FRIDAY 10/11 A 31/12)
+      // INICIALIZAÇÃO CONCLUÍDA
       // ========================================================================
-      (function initVitalicioCountdown() {
-        // Encerramento: 31 de dezembro de 2026 às 23:59:59 (GMT-3)
-        const targetDate = new Date(2026, 11, 31, 23, 59, 59).getTime();
-
-        const daysEl = document.getElementById('vitalicio-cd-days');
-        const hoursEl = document.getElementById('vitalicio-cd-hours');
-        const minsEl = document.getElementById('vitalicio-cd-mins');
-        const secsEl = document.getElementById('vitalicio-cd-secs');
-        const urgentTextEl = document.getElementById('vitalicio-cd-urgent-text');
-
-        if (!daysEl || !hoursEl || !minsEl || !secsEl) return;
-
-        function updateCountdown() {
-          const now = new Date().getTime();
-          const diff = targetDate - now;
-
-          if (diff <= 0) {
-            daysEl.textContent = '00';
-            hoursEl.textContent = '00';
-            minsEl.textContent = '00';
-            secsEl.textContent = '00';
-            if (urgentTextEl) urgentTextEl.textContent = 'Oferta de Black Friday encerrada';
-            return;
-          }
-
-          const days = Math.floor(diff / (1000 * 60 * 60 * 24));
-          const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-          const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
-          const seconds = Math.floor((diff % (1000 * 60)) / 1000);
-
-          daysEl.textContent = String(days).padStart(2, '0');
-          hoursEl.textContent = String(hours).padStart(2, '0');
-          minsEl.textContent = String(minutes).padStart(2, '0');
-          secsEl.textContent = String(seconds).padStart(2, '0');
-
-          if (urgentTextEl) {
-            urgentTextEl.textContent = days === 1 
-              ? 'Último dia para garantir o acesso vitalício!'
-              : `Restam ${days} dias para o encerramento da oferta`;
-          }
-        }
-
-        updateCountdown();
-        setInterval(updateCountdown, 1000);
-      })();
     });
   </script>
   <!-- Rastreamento de Conversão do Google Analytics / GTM (Vanilla JS) -->

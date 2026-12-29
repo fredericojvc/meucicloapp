@@ -69,17 +69,30 @@ assert.ok(
   'Seção 7 (TAF) deve conter treino/TAF'
 );
 assert.ok(
-  indexHtml.includes('id="planos"') && indexHtml.includes('R$ 14,99') && indexHtml.includes('R$ 7,92') && indexHtml.includes('R$ 94,99') && indexHtml.includes('R$ 297,00'),
-  'Seção 9 (Preço) deve conter os planos com o teste de 7 dias, novos valores e plano vitalício à vista'
+  indexHtml.includes('id="planos"') && indexHtml.includes('R$ 9,90') && indexHtml.includes('Plano Mensal'),
+  'Seção 9 (Preço) deve conter apenas o Plano Mensal de R$ 9,90 com teste grátis de 7 dias'
 );
 assert.ok(
-  !indexHtml.includes('358,80') && !indexHtml.includes('12x de R$ 29,90') && !indexHtml.includes('12× DE'),
-  'Opção de parcelamento do vitalício deve ter sido completamente removida'
+  !indexHtml.includes('R$ 14,99') && !indexHtml.includes('R$ 94,99') && !indexHtml.includes('R$ 297,00') && !indexHtml.includes('vitalicio-countdown-box') && !indexHtml.includes('Plano Vitalício') && !indexHtml.includes('Plano Anual'),
+  'Planos antigos (Anual, Vitalício, 14,99, 94,99, 297,00 e contador regressivo) devem ter sido removidos'
 );
-assert.ok(
-  indexHtml.includes('vitalicio-countdown-box') && indexHtml.includes('10/11/2026 a 31/12/2026'),
-  'Oferta vitalícia deve conter o período 10/11/2026 a 31/12/2026 e o contador regressivo'
-);
+const expectedAppScreenshots = [
+  'tempo-meta-app-real.png',
+  'estudo-livre-real.png',
+  'edital-app-real.png',
+  'ciclo-app-real.png',
+  'revisoes-app-real.png',
+  'taf-app-real.png',
+  'treino-ficha-app-real.png',
+  'timer-app-real.png',
+  'questoes-app-real.png',
+  'simulados-app-real.png',
+  'desempenho-app-real.png'
+];
+expectedAppScreenshots.forEach(img => {
+  assert.ok(fs.existsSync(`public/images/${img}`), `Screenshot real do app deve existir: public/images/${img}`);
+  assert.ok(indexHtml.includes(`/images/${img}`), `index.html deve exibir o print atualizado /images/${img}`);
+});
 assert.ok(
   indexHtml.includes('id="depoimentos"') &&
   indexHtml.includes('Tempo &amp; Meta'),
