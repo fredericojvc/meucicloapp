@@ -286,19 +286,19 @@ const publicHtmlFiles = [
 publicHtmlFiles.forEach(file => {
   const fileContent = fs.readFileSync(file, 'utf8');
   
-  // Snippet oficial completo do Google Tag Manager (<head> + <noscript> no <body>)
-  const gtmMatches = (fileContent.match(/GTM-WHLK3Q8M/g) || []).length;
-  assert.strictEqual(gtmMatches, 2, `${file} deve conter exatamente 2 referências oficiais a GTM-WHLK3Q8M (head + noscript)`);
-  assert.ok(fileContent.includes("event:'gtm.js'") && fileContent.includes("googletagmanager.com/gtm.js?id="), `${file} deve conter o snippet oficial do GTM no <head>`);
-  assert.ok(fileContent.includes('googletagmanager.com/ns.html?id=GTM-WHLK3Q8M'), `${file} deve conter o <noscript> oficial do GTM no <body>`);
-  assert.ok(!fileContent.includes("gtag('config', 'GTM-WHLK3Q8M')"), `${file} não deve conter o snippet híbrido antigo gtag('config', 'GTM-...')`);
+  // Tag oficial do Google Analytics 4 (gtag.js -> G-61Q5XTYCMX) no <head>
+  const gaMatches = (fileContent.match(/G-61Q5XTYCMX/g) || []).length;
+  assert.strictEqual(gaMatches, 2, `${file} deve conter exatamente 2 referências a G-61Q5XTYCMX (script + config)`);
+  assert.ok(fileContent.includes('googletagmanager.com/gtag/js?id=G-61Q5XTYCMX'), `${file} deve carregar o script oficial gtag.js do GA4`);
+  assert.ok(fileContent.includes("gtag('config', 'G-61Q5XTYCMX')"), `${file} deve inicializar o gtag com G-61Q5XTYCMX`);
+  assert.ok(!fileContent.includes('GTM-WHLK3Q8M'), `${file} não deve manter referências obsoletas ao GTM-WHLK3Q8M`);
   
-  // Ouvinte de rastreamento de cliques via dataLayer no <body>
-  assert.ok(fileContent.includes("'event': 'clique_cta_meuciclo'") && fileContent.includes('window.dataLayer.push'), `${file} deve enviar clique_cta_meuciclo via window.dataLayer.push`);
+  // Ouvinte de rastreamento de cliques via gtag no <body>
+  assert.ok(fileContent.includes("gtag('event', 'clique_cta_meuciclo'"), `${file} deve enviar clique_cta_meuciclo via gtag('event', ...)`);
   assert.ok(fileContent.includes("play.google.com") && fileContent.includes("SALVAR ROTINA"), `${file} deve conter as regras de captura de botões`);
 });
 
-console.log(`12. ✓ Telemetria & Analytics: Google Tag Manager oficial (GTM-WHLK3Q8M <head> + <noscript>) e dataLayer validados em todas as ${publicHtmlFiles.length} páginas.`);
+console.log(`12. ✓ Telemetria & Analytics: Google Analytics 4 oficial (G-61Q5XTYCMX) e evento clique_cta_meuciclo validados em todas as ${publicHtmlFiles.length} páginas.`);
 
 // 9. Verificação de Favicon, Ícones e Web Manifest
 const expectedIconFiles = [
