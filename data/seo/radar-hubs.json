@@ -1,0 +1,491 @@
+[
+  {
+    "slug": "policiais",
+    "nome": "Concursos Policiais",
+    "status_dados": "validado",
+    "edital_referencia": "Feed Radar 72h Oficial (/api/concursos-news)",
+    "ultima_atualizacao": "2026-12-29",
+    "seo_title": "Radar 72h — Concursos Policiais Abertos e Previstos | Meu Ciclo",
+    "seo_description": "Acompanhe notícias atualizadas a cada 72h sobre concursos policiais (PF, PRF, Polícia Civil, Militar, Penal e Bombeiros) com editais e TAF.",
+    "h1": "Radar 72h — Concursos Policiais",
+    "subtitulo": "Monitoramento automático dos principais certames de Segurança Pública (PF, PRF, PC, PM, Polícia Penal e CBM) atualizado periodicamente sem distrações.",
+    "keywords": [
+      "polícia",
+      "policia",
+      "policial",
+      "prf",
+      "pc-",
+      "pc ",
+      "pm-",
+      "pm ",
+      "pmmg",
+      "pmsp",
+      "pmesp",
+      "pmerj",
+      "pcdf",
+      "pcsp",
+      "pcmg",
+      "pcpr",
+      "pcrj",
+      "pcrs",
+      "penal",
+      "bombeiro",
+      "cbm",
+      "guarda municipal",
+      "gcm",
+      "delegado",
+      "escrivão",
+      "investigador",
+      "perito"
+    ],
+    "faqs": [
+      {
+        "q": "Com que frequência o Radar de Concursos Policiais é atualizado?",
+        "a": "O Radar do Meu Ciclo sincroniza automaticamente os principais portais de concursos públicos em ciclos de até 72 horas, filtrando editais publicados, autorizações e inscrições abertas."
+      },
+      {
+        "q": "Como acompanhar estudos e TAF ao mesmo tempo para carreiras policiais?",
+        "a": "No aplicativo Meu Ciclo você estuda pelo edital verticalizado da carreira policial desejada e acompanha os índices oficiais do TAF e a ficha de musculação no mesmo lugar."
+      }
+    ],
+    "relacionados": [
+      {
+        "titulo": "Edital Verticalizado — PF (Agente)",
+        "url": "/editais/policia-federal-agente",
+        "tag": "Edital"
+      },
+      {
+        "titulo": "Edital Verticalizado — PRF",
+        "url": "/editais/prf-policial-rodoviario-federal",
+        "tag": "Edital"
+      },
+      {
+        "titulo": "Índices Oficiais do TAF — Polícia Federal",
+        "url": "/taf/policia-federal",
+        "tag": "TAF"
+      },
+      {
+        "titulo": "Central Completa Radar 72h",
+        "url": "/concursos",
+        "tag": "Radar"
+      }
+    ]
+  },
+  {
+    "slug": "fiscais",
+    "nome": "Concursos Fiscais e Controle",
+    "status_dados": "validado",
+    "edital_referencia": "Feed Radar 72h Oficial (/api/concursos-news)",
+    "ultima_atualizacao": "2026-12-29",
+    "seo_title": "Radar 72h — Concursos Fiscais e Controle (SEFAZ, RFB, TCU, CGU) | Meu Ciclo",
+    "seo_description": "Fique por dentro das novidades de concursos fiscais e de controle (Receita Federal, SEFAZ, ISS, TCU, CGU, TCEs) no Radar 72h do Meu Ciclo.",
+    "h1": "Radar 72h — Concursos Fiscais e Controle",
+    "subtitulo": "Acompanhe movimentações de Receita Federal, Secretarias de Fazenda (SEFAZ), Fiscos Municipais (ISS), TCU, CGU e Tribunais de Contas em um painel objetivo.",
+    "keywords": [
+      "sefaz",
+      "sefa",
+      "seec",
+      "receita",
+      "fiscal",
+      "auditor",
+      "tribut",
+      "iss ",
+      "fazenda",
+      "tcu",
+      "cgu",
+      "tce",
+      "tcm",
+      "controle",
+      "cge",
+      "susep",
+      "bacen",
+      "banco central",
+      "cvm",
+      "tesouro"
+    ],
+    "faqs": [
+      {
+        "q": "Quais órgãos são monitorados no Radar de Concursos Fiscais e Controle?",
+        "a": "O filtro destaca notícias ligadas à Receita Federal, SEFAZ estaduais, Fiscos municipais (ISS), TCU, CGU, TCEs, TCMs, Controladorias estaduais e área econômica."
+      },
+      {
+        "q": "Como estudar para editais fiscais extensos sem se perder?",
+        "a": "Editais fiscais reúnem de 12 a 23 disciplinas. Usar um ciclo de estudos rotativo com controle de horas líquidas e revisões espaçadas evita abandonar matérias de base enquanto você avança em Legislação Tributária e Contabilidade."
+      }
+    ],
+    "relacionados": [
+      {
+        "titulo": "Edital Verticalizado — Receita Federal (Auditor-Fiscal)",
+        "url": "/editais/receita-federal-auditor-fiscal",
+        "tag": "Edital"
+      },
+      {
+        "titulo": "Edital Verticalizado — SEFAZ-MG (Auditor)",
+        "url": "/editais/sefaz-mg-auditor-fiscal",
+        "tag": "Edital"
+      },
+      {
+        "titulo": "Edital Verticalizado — TCU (Auditor)",
+        "url": "/editais/tcu-auditor-controle-externo",
+        "tag": "Edital"
+      },
+      {
+        "titulo": "Central Completa Radar 72h",
+        "url": "/concursos",
+        "tag": "Radar"
+      }
+    ]
+  },
+  {
+    "slug": "tribunais",
+    "nome": "Concursos de Tribunais",
+    "status_dados": "validado",
+    "edital_referencia": "Feed Radar 72h Oficial (/api/concursos-news)",
+    "ultima_atualizacao": "2026-12-29",
+    "seo_title": "Radar 72h — Concursos de Tribunais (TJ, TRT, TRF, TRE, MPU) | Meu Ciclo",
+    "seo_description": "Últimas notícias de concursos de Tribunais e Ministérios Públicos (TJ, TRT, TRF, TRE, STJ, MPU) atualizadas no Radar 72h do Meu Ciclo.",
+    "h1": "Radar 72h — Concursos de Tribunais",
+    "subtitulo": "Central filtrada de editais e autorizações para Tribunais de Justiça (TJs), TRTs, TRFs, TREs, Tribunais Superiores, Defensorias e Ministérios Públicos.",
+    "keywords": [
+      "tribunal",
+      "tj",
+      "trt",
+      "trf",
+      "tre",
+      "stj",
+      "stf",
+      "tst",
+      "cnj",
+      "mpu",
+      "mp ",
+      "mp-",
+      "mpmg",
+      "mpsp",
+      "mprj",
+      "defensoria",
+      "dpe",
+      "dpu",
+      "escrevente",
+      "judiciário",
+      "judiciario",
+      "magistratura",
+      "juiz"
+    ],
+    "faqs": [
+      {
+        "q": "Como aproveitar o mesmo ciclo de estudos para vários concursos de Tribunais?",
+        "a": "Os cargos de Técnico e Analista compartilham um núcleo forte de Português, Direito Constitucional, Direito Administrativo e Raciocínio Lógico. Com o ciclo rotativo do Meu Ciclo, você consolida esse núcleo e acopla apenas as normas locais de cada tribunal."
+      },
+      {
+        "q": "Onde encontrar a lista completa de todos os concursos do Radar?",
+        "a": "Você pode acessar a central completa em /concursos para ver todos os concursos do Brasil sem filtro de área."
+      }
+    ],
+    "relacionados": [
+      {
+        "titulo": "Edital Verticalizado — TJ-SP (Escrevente)",
+        "url": "/editais/tj-sp-escrevente",
+        "tag": "Edital"
+      },
+      {
+        "titulo": "Edital Verticalizado — MPU (Técnico)",
+        "url": "/editais/mpu-tecnico-administrativo",
+        "tag": "Edital"
+      },
+      {
+        "titulo": "Edital Verticalizado — TJ-MG (Oficial Judiciário)",
+        "url": "/editais/tj-mg-oficial-judiciario",
+        "tag": "Edital"
+      },
+      {
+        "titulo": "Central Completa Radar 72h",
+        "url": "/concursos",
+        "tag": "Radar"
+      }
+    ]
+  },
+  {
+    "slug": "militares",
+    "nome": "Carreiras e Escolas Militares",
+    "status_dados": "validado",
+    "edital_referencia": "Feed Radar 72h Oficial (/api/concursos-news)",
+    "ultima_atualizacao": "2026-12-29",
+    "seo_title": "Radar 72h — Concursos Militares (EsPCEx, ESA, EEAR, EPCAR, Marinha) | Meu Ciclo",
+    "seo_description": "Acompanhe editais e inscrições abertas das Forças Armadas (Exército, Marinha e Aeronáutica) no Radar 72h do Meu Ciclo com tabelas oficiais de TAF.",
+    "h1": "Radar 72h — Carreiras e Escolas Militares",
+    "subtitulo": "Monitoramento dos certames do Exército, Marinha e Força Aérea (EsPCEx, ESA, EEAR, EPCAR, AFA, EFOMM, Colégio Naval, Escola Naval e CFN).",
+    "keywords": [
+      "militar",
+      "exército",
+      "exercito",
+      "marinha",
+      "aeronáutica",
+      "aeronautica",
+      "fab",
+      "espcex",
+      "esa ",
+      "eear",
+      "epcar",
+      "afa ",
+      "efomm",
+      "ime ",
+      "ita ",
+      "fuzileiro",
+      "cfn",
+      "eam",
+      "colégio naval",
+      "colegio naval",
+      "escola naval",
+      "cadete",
+      "sargento",
+      "oficial"
+    ],
+    "faqs": [
+      {
+        "q": "Os concursos militares exigem preparação física desde o início?",
+        "a": "Sim. Quase todas as escolas militares têm TAF eliminatório logo após as provas escritas. No Meu Ciclo você consulta os índices oficiais de EsPCEx, ESA, EEAR, EPCAR, EFOMM, Colégio Naval e CFN junto ao seu plano de estudos."
+      },
+      {
+        "q": "Por que o radar pode mostrar menos itens militares em alguns meses?",
+        "a": "Os concursos das Forças Armadas seguem calendários anuais concentrados em janelas específicas. Quando não houver notícias recentes nas últimas 72h, use o botão abaixo para explorar o Radar completo."
+      }
+    ],
+    "relacionados": [
+      {
+        "titulo": "Índices Oficiais do TAF — EsPCEx",
+        "url": "/taf/espcex",
+        "tag": "TAF"
+      },
+      {
+        "titulo": "Índices Oficiais do TAF — ESA",
+        "url": "/taf/esa",
+        "tag": "TAF"
+      },
+      {
+        "titulo": "Índices Oficiais do TAF — EEAR",
+        "url": "/taf/eear",
+        "tag": "TAF"
+      },
+      {
+        "titulo": "Índices Oficiais do TAF — EPCAR",
+        "url": "/taf/epcar",
+        "tag": "TAF"
+      }
+    ]
+  },
+  {
+    "slug": "minas-gerais",
+    "nome": "Concursos em Minas Gerais",
+    "status_dados": "validado",
+    "edital_referencia": "Feed Radar 72h Oficial (/api/concursos-news)",
+    "ultima_atualizacao": "2026-12-29",
+    "seo_title": "Radar 72h — Concursos em Minas Gerais (MG) Abertos e Previstos | Meu Ciclo",
+    "seo_description": "Acompanhe notícias de concursos em Minas Gerais (PM-MG, PC-MG, CBM-MG, TJ-MG, SEFAZ-MG, MP-MG, prefeituras e órgãos estaduais) no Radar 72h.",
+    "h1": "Radar 72h — Concursos em Minas Gerais",
+    "subtitulo": "Painel regional focado em editais, autorizações e inscrições abertas em Minas Gerais: segurança pública mineira, judiciário, fisco e prefeituras.",
+    "keywords": [
+      "minas gerais",
+      " mg",
+      "-mg",
+      "pmmg",
+      "pcmg",
+      "cbmmg",
+      "tjmg",
+      "mpmg",
+      "sefaz-mg",
+      "sefaz mg",
+      "belo horizonte",
+      "bh ",
+      "pbh",
+      "uberlândia",
+      "uberlandia",
+      "juiz de fora",
+      "ufmg",
+      "ufjf",
+      "almg",
+      "tcemg",
+      "tce-mg",
+      "cemig",
+      "copasa"
+    ],
+    "faqs": [
+      {
+        "q": "Quais grandes concursos de Minas Gerais têm suporte direto no Meu Ciclo?",
+        "a": "Temos editais verticalizados e/ou tabelas oficiais de TAF já consolidados para PC-MG, SEFAZ-MG, PM-MG, CBM-MG, PISM UFJF, além de dezenas de outros órgãos no catálogo do app."
+      },
+      {
+        "q": "O Radar de Minas Gerais inclui concursos nacionais com prova em MG?",
+        "a": "O filtro prioriza notícias com menção direta a Minas Gerais e órgãos mineiros. Para acompanhar concursos federais com prova em todo o país, consulte também o hub Distrito Federal e Federais."
+      }
+    ],
+    "relacionados": [
+      {
+        "titulo": "Edital Verticalizado — SEFAZ-MG (Auditor)",
+        "url": "/editais/sefaz-mg-auditor-fiscal",
+        "tag": "Edital"
+      },
+      {
+        "titulo": "Edital Verticalizado — PC-MG (Investigador)",
+        "url": "/editais/pc-mg-investigador",
+        "tag": "Edital"
+      },
+      {
+        "titulo": "Índices Oficiais do TAF — PM-MG",
+        "url": "/taf/pm-mg",
+        "tag": "TAF"
+      },
+      {
+        "titulo": "Índices Oficiais do TAF — CBM-MG",
+        "url": "/taf/cbm-mg",
+        "tag": "TAF"
+      }
+    ]
+  },
+  {
+    "slug": "sao-paulo",
+    "nome": "Concursos em São Paulo",
+    "status_dados": "validado",
+    "edital_referencia": "Feed Radar 72h Oficial (/api/concursos-news)",
+    "ultima_atualizacao": "2026-12-29",
+    "seo_title": "Radar 72h — Concursos em São Paulo (SP) Abertos e Previstos | Meu Ciclo",
+    "seo_description": "Últimas notícias de concursos em São Paulo (TJ-SP, PM-SP, PC-SP, SEFAZ-SP, MP-SP, prefeituras e autarquias paulistas) no Radar 72h do Meu Ciclo.",
+    "h1": "Radar 72h — Concursos em São Paulo",
+    "subtitulo": "Monitoramento contínuo dos principais concursos paulistas — Tribunais, Segurança Pública, Fisco Estadual e municípios de São Paulo.",
+    "keywords": [
+      "são paulo",
+      "sao paulo",
+      " sp",
+      "-sp",
+      "tjsp",
+      "pmsp",
+      "pmesp",
+      "pcsp",
+      "mpsp",
+      "sefaz-sp",
+      "sefaz sp",
+      "tcesp",
+      "tce-sp",
+      "tcm-sp",
+      "tcm sp",
+      "alesp",
+      "detran-sp",
+      "campinas",
+      "guarulhos",
+      "santos",
+      "abc",
+      "usp",
+      "unesp",
+      "unicamp"
+    ],
+    "faqs": [
+      {
+        "q": "Quais grandes editais de São Paulo já estão verticalizados no Meu Ciclo?",
+        "a": "O portal e o app já contam com os editais validados de TJ-SP (Escrevente), SEFAZ-SP (Auditor Fiscal) e PM-SP (Aluno-Soldado), além da tabela oficial de TAF da PM-SP."
+      },
+      {
+        "q": "Com que periodicidade as notícias de São Paulo são atualizadas?",
+        "a": "A sincronização ocorre automaticamente em janelas de até 72 horas a partir dos principais portais de notícias de concursos."
+      }
+    ],
+    "relacionados": [
+      {
+        "titulo": "Edital Verticalizado — TJ-SP (Escrevente)",
+        "url": "/editais/tj-sp-escrevente",
+        "tag": "Edital"
+      },
+      {
+        "titulo": "Edital Verticalizado — SEFAZ-SP (Auditor)",
+        "url": "/editais/sefaz-sp-auditor-fiscal",
+        "tag": "Edital"
+      },
+      {
+        "titulo": "Edital Verticalizado — PM-SP (Soldado)",
+        "url": "/editais/pm-sp-soldado",
+        "tag": "Edital"
+      },
+      {
+        "titulo": "Índices Oficiais do TAF — PM-SP",
+        "url": "/taf/pm-sp",
+        "tag": "TAF"
+      }
+    ]
+  },
+  {
+    "slug": "distrito-federal",
+    "nome": "Concursos no Distrito Federal e Federais",
+    "status_dados": "validado",
+    "edital_referencia": "Feed Radar 72h Oficial (/api/concursos-news)",
+    "ultima_atualizacao": "2026-12-29",
+    "seo_title": "Radar 72h — Concursos no DF e Federais (PF, PRF, INSS, TCU, PC-DF) | Meu Ciclo",
+    "seo_description": "Acompanhe notícias atualizadas de concursos federais e do Distrito Federal (PF, PRF, Receita Federal, INSS, TCU, CGU, MPU, PC-DF, PM-DF) no Radar 72h.",
+    "h1": "Radar 72h — Distrito Federal e Federais",
+    "subtitulo": "Central dedicada aos concursos do Executivo, Legislativo e Judiciário Federal e aos grandes órgãos do Distrito Federal (PC-DF, PM-DF, TJDFT, SEEC-DF).",
+    "keywords": [
+      "federal",
+      " df",
+      "-df",
+      "brasília",
+      "brasilia",
+      "distrito federal",
+      "pcdf",
+      "pmdf",
+      "cbmdf",
+      "tjdft",
+      "seec-df",
+      "inss",
+      "receita",
+      "tcu",
+      "cgu",
+      "mpu",
+      "bacen",
+      "banco central",
+      "caixa",
+      "banco do brasil",
+      "ibge",
+      "correios",
+      "cnu",
+      "senado",
+      "câmara",
+      "camara",
+      "ibama",
+      "icmbio",
+      "anvisa",
+      "anatel",
+      "aneel",
+      "pf ",
+      "prf"
+    ],
+    "faqs": [
+      {
+        "q": "Quais concursos federais e do DF têm edital verticalizado disponível?",
+        "a": "Já estão validados PF (Agente, Escrivão e Administrativo), PRF, Receita Federal (Auditor e Analista), INSS, Banco do Brasil, Caixa, MPU, Banco Central, TCU, CGU e PC-DF."
+      },
+      {
+        "q": "Como acompanhar o edital sem cair na armadilha de só ler notícias?",
+        "a": "Use o Radar 72h uma vez a cada poucos dias apenas para checar marcos objetivos (autorização, banca e edital) e mantenha sua execução diária concentrada no cronômetro e ciclo do aplicativo Meu Ciclo."
+      }
+    ],
+    "relacionados": [
+      {
+        "titulo": "Edital Verticalizado — PF (Agente)",
+        "url": "/editais/policia-federal-agente",
+        "tag": "Edital"
+      },
+      {
+        "titulo": "Edital Verticalizado — INSS (Técnico)",
+        "url": "/editais/inss-tecnico-seguro-social",
+        "tag": "Edital"
+      },
+      {
+        "titulo": "Edital Verticalizado — PC-DF (Agente)",
+        "url": "/editais/pc-df-agente",
+        "tag": "Edital"
+      },
+      {
+        "titulo": "Central Completa Radar 72h",
+        "url": "/concursos",
+        "tag": "Radar"
+      }
+    ]
+  }
+]

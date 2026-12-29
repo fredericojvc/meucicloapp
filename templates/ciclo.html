@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+{{ANALYTICS_HEAD}}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{SEO_TITLE}}</title>
+  <meta name="description" content="{{SEO_DESCRIPTION}}">
+  <meta name="robots" content="{{ROBOTS}}">
+  <link rel="canonical" href="{{CANONICAL}}">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{CANONICAL}}">
+  <meta property="og:title" content="{{SEO_TITLE}}">
+  <meta property="og:description" content="{{SEO_DESCRIPTION}}">
+  <meta property="og:image" content="https://meuciclo.app.br/images/ciclo-app-real.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0B192C">
+
+  <!-- Favicon & Web Manifest -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Structured Data: BreadcrumbList + FAQPage -->
+  <script type="application/ld+json">
+{{JSON_LD}}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/seo-pages.css">
+</head>
+<body>
+{{SHARED_HEADER}}
+
+  <section class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">&larr; Início</a>
+        <span>/</span>
+        <a href="/ciclo/">Ciclos &amp; Rotinas</a>
+        <span>/</span>
+        <span class="active">{{NOME_CURTO}}</span>
+      </nav>
+      <div class="section-tag section-tag-gold">CICLO DE ESTUDOS &bull; {{CATEGORIA}}</div>
+      <h1>{{H1}}</h1>
+      <p class="lead-text">{{SUBTITULO}}</p>
+      <div class="meta-strip">
+        <span class="meta-pill {{STATUS_CLASS}}">{{STATUS_LABEL}}</span>
+        <span class="meta-pill">Referência: {{EDITAL_REFERENCIA}}</span>
+        <span class="meta-pill">Atualizado em {{ULTIMA_ATUALIZACAO_BR}}</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="main-content">
+    <div class="container content-stack">
+      {{CICLO_BODY_HTML}}
+
+      <section class="panel-card" id="ciclo-sim-root" data-default-hours="{{HORAS_DEFAULT}}" data-default-days="{{DIAS_DEFAULT}}">
+        <h2>Simulador Rápido de Blocos Semanais (52/17 ou Pomodoro 25/5)</h2>
+        <p class="panel-sub">Ajuste sua disponibilidade real para calcular quantos blocos líquidos você executa por semana sem sacrificar seus dias de descanso.</p>
+
+        <div class="sim-controls-grid">
+          <div class="sim-field">
+            <label for="sim-metodo">Método do Timer</label>
+            <select id="sim-metodo">
+              <option value="52-17">Regra 52/17 (52 min foco + 17 min pausa)</option>
+              <option value="25-5">Pomodoro (25 min foco + 5 min pausa)</option>
+            </select>
+          </div>
+          <div class="sim-field">
+            <label for="sim-horas">Horas líquidas por dia: <strong id="sim-horas-lbl">{{HORAS_DEFAULT}}h</strong></label>
+            <input type="range" id="sim-horas" min="1" max="8" step="0.5" value="{{HORAS_DEFAULT}}">
+          </div>
+          <div class="sim-field">
+            <label for="sim-dias">Dias de estudo na semana: <strong id="sim-dias-lbl">{{DIAS_DEFAULT}} dias</strong></label>
+            <input type="range" id="sim-dias" min="3" max="7" step="1" value="{{DIAS_DEFAULT}}">
+          </div>
+        </div>
+
+        <div class="sim-kpi-grid">
+          <div class="sim-kpi">
+            <div class="sim-kpi-label">Carga Semanal Líquida</div>
+            <div class="sim-kpi-val" id="kpi-horas-semana">—</div>
+            <div class="sim-kpi-sub">tempo cronometrado real</div>
+          </div>
+          <div class="sim-kpi">
+            <div class="sim-kpi-label">Blocos por Dia</div>
+            <div class="sim-kpi-val" id="kpi-blocos-dia">—</div>
+            <div class="sim-kpi-sub" id="kpi-metodo-desc">Regra 52/17</div>
+          </div>
+          <div class="sim-kpi">
+            <div class="sim-kpi-label">Blocos na Semana</div>
+            <div class="sim-kpi-val" id="kpi-blocos-semana">—</div>
+            <div class="sim-kpi-sub">sessões focadas</div>
+          </div>
+          <div class="sim-kpi">
+            <div class="sim-kpi-label">Folga Semanal</div>
+            <div class="sim-kpi-val" id="kpi-folgas">—</div>
+            <div class="sim-kpi-sub">sem quebrar ofensiva</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel-card">
+        <h2>Perguntas Frequentes — {{NOME_CURTO}}</h2>
+        <p class="panel-sub">Respostas diretas sobre como estruturar seu ciclo com consistência.</p>
+        <div class="faq-list">
+          {{FAQ_HTML}}
+        </div>
+      </section>
+
+      <section class="panel-card">
+        <h2>Páginas Relacionadas</h2>
+        <p class="panel-sub">Explore outros ciclos, editais verticalizados e artigos sobre ciência da aprendizagem.</p>
+        <div class="related-grid">
+          {{RELATED_HTML}}
+        </div>
+      </section>
+
+      <section class="conversion-cta-card">
+        <div class="section-tag section-tag-gold">ESTUDO LIVRE &bull; REVISÃO ESPAÇADA</div>
+        <h2>Execute sua rotina de {{NOME_CURTO}} com cronômetro e revisão automática.</h2>
+        <p>
+          No aplicativo Meu Ciclo você define sua rotina de 24h em Tempo &amp; Meta, escolhe entre Regra 52/17 ou Pomodoro com 3 sons neurais nativos e consolida cada sessão com revisão espaçada de D+1 a D+360.
+        </p>
+        <a href="{{PLAY_STORE_URL}}" class="btn btn-gold btn-play" data-play-url="{{PLAY_STORE_URL}}" style="height: 52px; padding: 0 2rem; font-size: 0.98rem;">
+          COMEÇAR 7 DIAS GRÁTIS NA GOOGLE PLAY
+        </a>
+        <span class="conversion-micro">Teste gratuitamente por 7 dias na Google Play &mdash; cancelamento em 1 clique.</span>
+      </section>
+    </div>
+  </main>
+
+{{SHARED_FOOTER}}
+{{SHARED_SCRIPTS}}
+  <script>
+    (function initCicloSim() {
+      const metodoEl = document.getElementById('sim-metodo');
+      const horasEl = document.getElementById('sim-horas');
+      const diasEl = document.getElementById('sim-dias');
+      if (!metodoEl || !horasEl || !diasEl) return;
+
+      function recalc() {
+        const horasDia = parseFloat(horasEl.value) || 2;
+        const dias = parseInt(diasEl.value, 10) || 5;
+        const is52 = metodoEl.value === '52-17';
+        const blocoMin = is52 ? 52 : 25;
+        const totalMinDia = horasDia * 60;
+        const blocosDia = Math.max(1, Math.round(totalMinDia / blocoMin));
+        const horasSemana = (horasDia * dias).toFixed(1).replace('.', ',');
+        const folgas = 7 - dias;
+
+        document.getElementById('sim-horas-lbl').textContent = String(horasDia).replace('.', ',') + 'h';
+        document.getElementById('sim-dias-lbl').textContent = dias + ' dias';
+        document.getElementById('kpi-horas-semana').textContent = horasSemana + 'h';
+        document.getElementById('kpi-blocos-dia').textContent = blocosDia + ' blocos';
+        document.getElementById('kpi-blocos-semana').textContent = (blocosDia * dias) + ' blocos';
+        document.getElementById('kpi-metodo-desc').textContent = is52 ? '52 min foco + 17 min pausa' : '25 min foco + 5 min pausa';
+        document.getElementById('kpi-folgas').textContent = folgas === 0 ? 'Sem folga' : folgas + (folgas === 1 ? ' dia' : ' dias');
+      }
+
+      metodoEl.addEventListener('change', recalc);
+      horasEl.addEventListener('input', recalc);
+      diasEl.addEventListener('input', recalc);
+      recalc();
+    })();
+  </script>
+{{ANALYTICS_CLICK}}
+</body>
+</html>

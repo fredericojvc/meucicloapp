@@ -252,8 +252,10 @@ expectedRoutes.forEach(route => {
 });
 
 // Validar que todas as entradas possuem a tag lastmod válida
+const locCount = (sitemapXml.match(/<loc>https:\/\/meuciclo\.app\.br\/[^<]*<\/loc>/g) || []).length;
 const lastmodCount = (sitemapXml.match(/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/g) || []).length;
-assert.strictEqual(lastmodCount, expectedRoutes.length, 'Todas as rotas devem ter <lastmod>YYYY-MM-DD</lastmod>');
+assert.strictEqual(lastmodCount, locCount, 'Todas as rotas no sitemap.xml devem ter <lastmod>YYYY-MM-DD</lastmod>');
+assert.ok(locCount >= expectedRoutes.length, 'sitemap.xml deve conter todas as rotas esperadas');
 
 assert.ok(fs.existsSync('public/robots.txt'), 'public/robots.txt deve existir na raiz pública do Firebase');
 const robotsTxt = fs.readFileSync('public/robots.txt', 'utf8');

@@ -1,0 +1,1003 @@
+[
+  {
+    "slug": "enem",
+    "titulo": "Ciclo de Estudos para o ENEM",
+    "nome_curto": "ENEM",
+    "categoria": "Vestibular Nacional",
+    "status_dados": "validado",
+    "edital_referencia": "Matriz de Referência ENEM / SiSU (catálogo oficial Meu Ciclo)",
+    "ultima_atualizacao": "2026-12-29",
+    "horas_sugeridas_dia": 3,
+    "dias_sugeridos_semana": 6,
+    "seo_title": "Ciclo de Estudos para o ENEM: Como Organizar as 4 Áreas | Meu Ciclo",
+    "seo_description": "Monte seu ciclo de estudos para o ENEM distribuindo Linguagens, Humanas, Natureza, Matemática e Redação com revisão espaçada e blocos 52/17.",
+    "h1": "Ciclo de Estudos para o ENEM",
+    "subtitulo": "Organize as quatro grandes áreas do ENEM e a prática semanal de Redação sem engessar sua semana com grades rígidas que quebram no primeiro imprevisto.",
+    "disciplinas_base": [
+      {
+        "nome": "Linguagem, Códigos e suas Tecnologias",
+        "topicos": [
+          "Estudo do texto: as sequências discursivas e os gêneros textuais no sistema de comunicação e informação - modos de organização da composição textual; atividades de produção escrita e de leitura de textos gerados nas diferentes esferas sociais - públicas e privadas",
+          "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade - performance corporal e identidades juvenis; possibilidades de vivência crítica e emancipada do lazer; mitos e verdades sobre os corpos masculino e feminino na sociedade atual; exercício físico e saúde; o corpo e a expressão artística e cultural; o corpo no mundo dos símbolos e como produção da cultura; práticas corporais e autonomia; condicionamentos e esforços físicos; o esporte;. a dança; as lutas; os jogos; as brincadeiras",
+          "Produção e recepção de textos artísticos: interpretação e representação do mundo para o fortalecimento dos processos de identidade e cidadania – Artes Visuais: estrutura morfológica, sintática, o contexto da obra artística, o contexto da comunidade",
+          "Teatro: estrutura morfológica, sintática, o contexto da obra artística, o contexto da comunidade, as fontes de criação",
+          "Música: estrutura morfológica, sintática, o contexto da obra artística, o contexto da comunidade, as fontes de criação",
+          "Dança: estrutura morfológica, sintática, o contexto da obra artística, o contexto da comunidade, as fontes de criação",
+          "Conteúdos estruturantes das linguagens artísticas (Artes Visuais, Dança, Música, Teatro), elaborados a partir de suas estruturas morfológicas e sintáticas; inclusão, diversidade e multiculturalidade: a valorização da pluralidade expressada nas produções estéticas e artísticas das minorias sociais e dos portadores de necessidades especiais educacionais",
+          "Estudo do texto literário: relações entre produção literária e processo social, concepções artísticas, procedimentos de construção e recepção de textos - produção literária e processo social; processos de formação literária e de formação nacional; produção de textos literários, sua recepção e a constituição do patrimônio literário nacional; relações entre a dialética cosmopolitismo/localismo e a produção literária nacional; elementos de continuidade e ruptura entre os diversos momentos da literatura brasileira; associações entre concepções artísticas e procedimentos de construção do texto literário em seus gêneros (épico/narrativo, lírico e dramático) e formas diversas.; articulações entre os recursos expressivos e estruturais do texto literário e o processo social relacionado ao momento de sua produção; representação literária: natureza, função, organização e estrutura do texto literário; relações entre literatura, outras artes e outros saberes",
+          "Estudo dos aspectos linguísticos em diferentes textos: recursos expressivos da língua, procedimentos de construção e recepção de textos - organização da macroestrutura semântica e a articulação entre idéias e proposições (relações lógico-semânticas)",
+          "Estudo do texto argumentativo, seus gêneros e recursos linguísticos: argumentação: tipo, gêneros e usos em língua portuguesa - formas de apresentação de diferentes pontos de vista; organização e progressão textual; papéis sociais e comunicativos dos interlocutores, relação entre usos e propósitos comunicativos, função sociocomunicativa do gênero, aspectos da dimensão espaçotemporal em que se produz o texto",
+          "Estudo dos aspectos linguísticos da língua portuguesa: usos da língua: norma culta e variação linguística - uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais; uso dos recursos linguísticos em processo de coesão textual: elementos de articulação das sequências dos textos ou à construção da micro estrutura do texto",
+          "Estudo dos gêneros digitais: tecnologia da comunicação e informação: impacto e função social - o texto literário típico da cultura de massa: o suporte textual em gêneros digitais; a caracterização dos interlocutores na comunicação tecnológica; os recursos linguísticos e os gêneros digitais; a função social das novas tecnologias"
+        ]
+      },
+      {
+        "nome": "Matemática e suas Tecnologias",
+        "topicos": [
+          "Conhecimentos numéricos: operações em conjuntos numéricos (naturais, inteiros, racionais e reais), desigualdades, divisibilidade, fatoração, razões e proporções, porcentagem e juros, relações de dependência entre grandezas, sequências e progressões, princípios de contagem",
+          "Conhecimentos geométricos: características das figuras geométricas planas e espaciais; grandezas, unidades de medida e escalas; comprimentos, áreas e volumes; ângulos; posições de retas; simetrias de figuras planas ou espaciais; congruência e semelhança de triângulos; teorema de Tales; relações métricas nos triângulos; circunferências; trigonometria do ângulo agudo",
+          "Conhecimentos de estatística e probabilidade: representação e análise de dados; medidas de tendência central (médias, moda e mediana); desvios e variância; noções de probabilidade",
+          "Conhecimentos algébricos: gráficos e funções; funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas; equações e inequações; relações no ciclo trigonométrico e funções trigonométricas",
+          "Conhecimentos algébricos/geométricos: plano cartesiano; retas; circunferências; paralelismo e perpendicularidade, sistemas de equações"
+        ]
+      },
+      {
+        "nome": "Ciências da Natureza e suas Tecnologias",
+        "topicos": [
+          "Conhecimentos básicos e fundamentais - Noções de ordem de grandeza",
+          "Notação Científica",
+          "Sistema Internacional de Unidades",
+          "Metodologia de investigação: a procura de regularidades e de sinais na interpretação física do mundo",
+          "Observações e mensurações: representação de grandezas físicas como grandezas mensuráveis",
+          "Ferramentas básicas: gráficos e vetores",
+          "Conceituação de grandezas vetoriais e escalares",
+          "Operações básicas com vetores",
+          "O movimento, o equilíbrio e a descoberta de leis físicas – Grandezas fundamentais da mecânica: tempo, espaço, velocidade e aceleração",
+          "Relação histórica entre força e movimento",
+          "Descrições do movimento e sua interpretação: quantificação do movimento e sua descrição matemática e gráfica",
+          "Casos especiais de movimentos e suas regularidades observáveis",
+          "Conceito de inércia",
+          "Noção de sistemas de referência inerciais e não inerciais",
+          "Noção dinâmica de massa e quantidade de movimento (momento linear)",
+          "Força e variação da quantidade de movimento",
+          "Leis de Newton",
+          "Centro de massa e a idéia de ponto material",
+          "Conceito de forças externas e internas",
+          "Lei da conservação da quantidade de movimento (momento linear) e teorema do impulso",
+          "Momento de uma força (torque)",
+          "Condições de equilíbrio estático de ponto material e de corpos rígidos",
+          "Força de atrito, força peso, força normal de contato e tração",
+          "Diagramas de forças",
+          "Identificação das forças que atuam nos movimentos circulares",
+          "Noção de força centrípeta e sua quantificação",
+          "A hidrostática: aspectos históricos e variáveis relevantes",
+          "Empuxo",
+          "Princípios de Pascal, Arquimedes e Stevin: condições de flutuação, relação entre diferença de nível e pressão hidrostática",
+          "Energia, trabalho e potência - Conceituação de trabalho, energia e potência",
+          "Conceito de energia potencial e de energia cinética",
+          "Conservação de energia mecânica e dissipação de energia",
+          "Trabalho da força gravitacional e energia potencial gravitacional",
+          "Forças conservativas e dissipativas",
+          "A Mecânica e o funcionamento do Universo - Força peso",
+          "Aceleração gravitacional",
+          "Lei da Gravitação Universal",
+          "Leis de Kepler",
+          "Movimentos de corpos celestes",
+          "Influência na Terra: marés e variações climáticas",
+          "Concepções históricas sobre a origem do universo e sua evolução",
+          "Fenômenos Elétricos e Magnéticos - Carga elétrica e corrente elétrica",
+          "Lei de Coulomb",
+          "Campo elétrico e potencial elétrico",
+          "Linhas de campo",
+          "Superfícies equipotenciais",
+          "Poder das pontas",
+          "Blindagem",
+          "Capacitores",
+          "Efeito Joule",
+          "Lei de Ohm",
+          "Resistência elétrica e resistividade",
+          "Relações entre grandezas elétricas: tensão, corrente, potência e energia",
+          "Circuitos elétricos simples",
+          "Correntes contínua e alternada",
+          "Medidores elétricos",
+          "Representação gráfica de circuitos",
+          "Símbolos convencionais",
+          "Potência e consumo de energia em dispositivos elétricos",
+          "Campo magnético",
+          "Imãs permanentes",
+          "Linhas de campo magnético",
+          "Campo magnético terrestre",
+          "Oscilações, ondas, óptica e radiação - Feixes e frentes de ondas",
+          "Reflexão e refração",
+          "Óptica geométrica: lentes e espelhos",
+          "Formação de imagens",
+          "Instrumentos ópticos simples",
+          "Fenômenos ondulatórios",
+          "Pulsos e ondas",
+          "Período, frequência, ciclo",
+          "Propagação: relação entre velocidade, frequência e comprimento de onda",
+          "Ondas em diferentes meios de propagação",
+          "O calor e os fenômenos térmicos - Conceitos de calor e de temperatura",
+          "Escalas termométricas",
+          "Transferência de calor e equilíbrio térmico",
+          "Capacidade calorífica e calor específico",
+          "Condução do calor",
+          "Dilatação térmica",
+          "Mudanças de estado físico e calor latente de transformação",
+          "Comportamento de Gases ideais",
+          "Máquinas térmicas",
+          "Ciclo de Carnot",
+          "Leis da Termodinâmica",
+          "Aplicações e fenômenos térmicos de uso cotidiano",
+          "Compreensão de fenômenos climáticos relacionados ao ciclo da água",
+          "Transformações Químicas - Evidências de transformações químicas",
+          "Interpretando transformações químicas",
+          "Sistemas Gasosos: Lei dos gases",
+          "Equação geral dos gases ideais, Princípio de Avogadro, conceito de molécula; massa molar, volume molar dos gases",
+          "Teoria cinética dos gases",
+          "Misturas gasosas",
+          "Modelo corpuscular da matéria",
+          "Modelo atômico de Dalton",
+          "Natureza elétrica da matéria: Modelo Atômico de Thomson, Rutherford, Rutherford-Bohr",
+          "Átomos e sua estrutura",
+          "Número atômico, número de massa, isótopos, massa atômica",
+          "Elementos químicos e Tabela Periódica",
+          "Reações químicas",
+          "Representação das transformações químicas - Fórmulas químicas",
+          "Balanceamento de equações químicas",
+          "Aspectos quantitativos das transformações químicas",
+          "Leis ponderais das reações químicas",
+          "Determinação de fórmulas químicas",
+          "Grandezas Químicas: massa, volume, mol, massa molar, constante de Avogadro",
+          "Cálculos estequiométricos",
+          "Materiais, suas propriedades e usos - Propriedades de materiais",
+          "Estados físicos de materiais",
+          "Mudanças de estado",
+          "Misturas: tipos e métodos de separação",
+          "Substâncias químicas: classificação e características gerais",
+          "Metais e Ligas metálicas",
+          "Ferro, cobre e alumínio",
+          "Ligações metálicas",
+          "Substâncias iônicas: características e propriedades",
+          "Substâncias iônicas do grupo: cloreto, carbonato, nitrato e sulfato",
+          "Ligação iônica",
+          "Substâncias moleculares: características e propriedades",
+          "Substâncias moleculares: H2, O2, N2, Cl2, NH3, H2O, HCl, CH4",
+          "Ligação Covalente",
+          "Polaridade de moléculas",
+          "Forças intermoleculares",
+          "Relação entre estruturas, propriedade e aplicação das substâncias",
+          "Água - Ocorrência e importância na vida animal e vegetal",
+          "Ligação, estrutura e propriedades",
+          "Sistemas em Solução Aquosa: Soluções verdadeiras, soluções coloidais e suspensões",
+          "Solubilidade",
+          "Concentração das soluções",
+          "Aspectos qualitativos das propriedades coligativas das soluções",
+          "Ácidos, Bases, Sais e Óxidos: definição, classificação, propriedades, formulação e nomenclatura",
+          "Conceitos de ácidos e base",
+          "Principais propriedades dos ácidos e bases: indicadores, condutibilidade elétrica, reação com metais, reação de neutralização",
+          "Transformações Químicas e Energia - Transformações químicas e energia calorífica",
+          "Calor de reação",
+          "Entalpia",
+          "Equações termoquímicas",
+          "Lei de Hess",
+          "Transformações químicas e energia elétrica",
+          "Reação de oxirredução",
+          "Potenciais padrão de redução",
+          "Pilha",
+          "Eletrólise",
+          "Leis de Faraday",
+          "Transformações nucleares",
+          "Conceitos fundamentais da radioatividade",
+          "Reações de fissão e fusão nuclear",
+          "Desintegração radioativa e radioisótopos",
+          "Dinâmica das Transformações Químicas - Transformações Químicas e velocidade",
+          "Velocidade de reação",
+          "Energia de ativação",
+          "Fatores que alteram a velocidade de reação: concentração, pressão, temperatura e catalisador",
+          "Transformação Química e Equilíbrio - Caracterização do sistema em equilíbrio",
+          "Constante de equilíbrio",
+          "Produto iônico da água, equilíbrio ácido-base e pH",
+          "Solubilidade dos sais e hidrólise",
+          "Fatores que alteram o sistema em equilíbrio",
+          "Aplicação da velocidade e do equilíbrio químico no cotidiano",
+          "Compostos de Carbono - Características gerais dos compostos orgânicos",
+          "Principais funções orgânicas",
+          "Estrutura e propriedades de Hidrocarbonetos",
+          "Estrutura e propriedades de compostos orgânicos oxigenados",
+          "Fermentação",
+          "Estrutura e propriedades de compostos orgânicos nitrogenados",
+          "Macromoléculas naturais e sintéticas",
+          "Noções básicas sobre polímeros",
+          "Amido, glicogênio e celulose",
+          "Borracha natural e sintética",
+          "Polietileno, poliestireno, PVC, Teflon, náilon",
+          "Óleos e gorduras, sabões e detergentes sintéticos",
+          "Proteínas e enzimas",
+          "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente -Química no cotidiano",
+          "Química na agricultura e na saúde",
+          "Química nos alimentos",
+          "Química e ambiente",
+          "Aspectos científico-tecnológicos, socioeconômicos e ambientais associados à obtenção ou produção de substâncias químicas",
+          "Indústria Química: obtenção e utilização do cloro, hidróxido de sódio, ácido sulfúrico, amônia e ácido nítrico",
+          "Mineração e Metalurgia",
+          "Poluição e tratamento de água",
+          "Poluição atmosférica",
+          "Contaminação e proteção do ambiente",
+          "Energias Químicas no Cotidiano - Petróleo, gás natural e carvão",
+          "Madeira e hulha",
+          "Biomassa",
+          "Biocombustíveis",
+          "Impactos ambientais de combustíveis fosseis",
+          "Energia nuclear",
+          "Lixo atômico",
+          "Vantagens e desvantagens do uso de energia nuclear",
+          "Moléculas, células e tecidos - Estrutura e fisiologia celular: membrana, citoplasma e núcleo",
+          "Divisão celular",
+          "Aspectos bioquímicos das estruturas celulares",
+          "Aspectos gerais do metabolismo celular",
+          "Metabolismo energético: fotossíntese e respiração",
+          "Codificação da informação genética",
+          "Síntese protéica",
+          "Diferenciação celular",
+          "Principais tecidos animais e vegetais",
+          "Origem e evolução das células",
+          "Noções sobre células-tronco, clonagem e tecnologia do DNA recombinante",
+          "Aplicações de biotecnologia na produção de alimentos, fármacos e componentes biológicos",
+          "Aplicações de tecnologias relacionadas ao DNA a investigações científicas, determinação da paternidade, investigação criminal e identificação de indivíduos",
+          "Aspectos éticos relacionados ao desenvolvimento biotecnológico",
+          "Biotecnologia e sustentabilidade",
+          "Hereditariedade e diversidade da vida - Princípios básicos que regem a transmissão de características hereditárias",
+          "Concepções pré-mendelianas sobre a hereditariedade",
+          "Aspectos genéticos do funcionamento do corpo humano",
+          "Antígenos e anticorpos",
+          "Grupos sanguíneos, transplantes e doenças auto-imunes",
+          "Neoplasias e a influência de fatores ambientais",
+          "Mutações gênicas e cromossômicas",
+          "Aconselhamento genético",
+          "Fundamentos genéticos da evolução",
+          "Aspectos genéticos da formação e manutenção da diversidade biológica",
+          "Identidade dos seres vivos - Níveis de organização dos seres vivos",
+          "Vírus, procariontes e eucariontes",
+          "Autótrofos e heterótrofos",
+          "Seres unicelulares e pluricelulares",
+          "Sistemática e as grandes linhas da evolução dos seres vivos",
+          "Tipos de ciclo de vida",
+          "Evolução e padrões anatômicos e fisiológicos observados nos seres vivos",
+          "Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes",
+          "Embriologia, anatomia e fisiologia humana",
+          "Evolução humana",
+          "Biotecnologia e sistemática",
+          "Ecologia e ciências ambientais - Ecossistemas",
+          "Fatores bióticos e abióticos",
+          "Habitat e nicho ecológico",
+          "A comunidade biológica: teia alimentar, sucessão e comunidade clímax",
+          "Dinâmica de populações",
+          "Interações entre os seres vivos",
+          "Ciclos biogeoquímicos",
+          "Fluxo de energia no ecossistema",
+          "Biogeografia",
+          "Biomas brasileiros",
+          "Exploração e uso de recursos naturais",
+          "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+          "Conservação e recuperação de ecossistemas",
+          "Conservação da biodiversidade",
+          "Tecnologias ambientais",
+          "Noções de saneamento básico",
+          "Noções de legislação ambiental: água, florestas, unidades de conservação; biodiversidade",
+          "Origem e evolução da vida - A biologia como ciência: história, métodos, técnicas e experimentação",
+          "Hipóteses sobre a origem do Universo, da Terra e dos seres vivos",
+          "Teorias de evolução",
+          "Explicações pré-darwinistas para a modificação das espécies",
+          "A teoria evolutiva de Charles Darwin",
+          "Teoria sintética da evolução",
+          "Seleção artificial e seu impacto sobre ambientes naturais e sobre populações humanas",
+          "Qualidade de vida das populações humanas - Aspectos biológicos da pobreza e do desenvolvimento humano",
+          "Indicadores sociais, ambientais e econômicos",
+          "Índice de desenvolvimento humano",
+          "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+          "Noções de primeiros socorros",
+          "Doenças sexualmente transmissíveis",
+          "Aspectos sociais da biologia: uso indevido de drogas; gravidez na adolescência; obesidade",
+          "Violência e segurança pública",
+          "Exercícios físicos e vida saudável",
+          "Aspectos biológicos do desenvolvimento sustentável",
+          "Legislação e cidadania"
+        ]
+      },
+      {
+        "nome": "Ciências Humanas e suas Tecnologias",
+        "topicos": [
+          "Diversidade cultural, conflitos e vida em sociedade",
+          "Cultura Material e imaterial; patrimônio e diversidade cultural no Brasil",
+          "A Conquista da América",
+          "Conflitos entre europeus e indígenas na América colonial",
+          "A escravidão e formas de resistência indígena e africana na América",
+          "História cultural dos povos africanos",
+          "A luta dos negros no Brasil e o negro na formação da sociedade brasileira",
+          "História dos povos indígenas e a formação sócio-cultural brasileira",
+          "Movimentos culturais no mundo ocidental e seus impactos na vida política e social",
+          "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+          "Cidadania e democracia na Antiguidade; Estado e direitos do cidadão a partir da Idade Moderna; democracia direta, indireta e representativa",
+          "Revoluções sociais e políticas na Europa Moderna",
+          "Formação territorial brasileira; as regiões brasileiras; políticas de reordenamento territorial",
+          "As lutas pela conquista da independência política das colônias da América",
+          "Grupos sociais em conflito no Brasil imperial e a construção da nação",
+          "O desenvolvimento do pensamento liberal na sociedade capitalista e seus críticos nos séculos XIX e XX",
+          "Políticas de colonização, migração, imigração e emigração no Brasil nos séculos XIX e XX",
+          "A atuação dos grupos sociais e os grandes processos revolucionários do século XX: Revolução Bolchevique, Revolução Chinesa, Revolução Cubana",
+          "Geopolítica e conflitos entre os séculos XIX e XX: Imperialismo, a ocupação da Ásia e da África, as Guerras Mundiais e a Guerra Fria",
+          "Os sistemas totalitários na Europa do século XX: nazi-fascista, franquismo, salazarismo e stalinismo",
+          "Ditaduras políticas na América Latina: Estado Novo no Brasil e ditaduras na América",
+          "Conflitos político-culturais pós-Guerra Fria, reorganização política internacional e os organismos multilaterais nos séculos XX e XXI",
+          "A luta pela conquista de direitos pelos cidadãos: direitos civis, humanos, políticos e sociais",
+          "Direitos sociais nas constituições brasileiras",
+          "Políticas afirmativas",
+          "Vida urbana: redes e hierarquia nas cidades, pobreza e segregação espacial",
+          "Características e transformações das estruturas produtivas",
+          "Diferentes formas de organização da produção: escravismo antigo, feudalismo, capitalismo, socialismo e suas diferentes experiências",
+          "Economia agro-exportadora brasileira: complexo açucareiro; a mineração no período colonial; a economia cafeeira; a borracha na Amazônia",
+          "Revolução Industrial: criação do sistema de fábrica na Europa e transformações no processo de produção",
+          "Formação do espaço urbano-industrial",
+          "Transformações na estrutura produtiva no século XX: o fordismo, o toyotismo, as novas técnicas de produção e seus impactos",
+          "A industrialização brasileira, a urbanização e as transformações sociais e trabalhistas",
+          "A globalização e as novas tecnologias de telecomunicação e suas consequências econômicas, políticas e sociais",
+          "Produção e transformação dos espaços agrários",
+          "Modernização da agricultura e estruturas agrárias tradicionais",
+          "O agronegócio, a agricultura familiar, os assalariados do campo e as lutas sociais no campo",
+          "A relação campo-cidade",
+          "Os domínios naturais e a relação do ser humano com o ambiente",
+          "Relação homem-natureza, a apropriação dos recursos naturais pelas sociedades ao longo do tempo",
+          "Impacto ambiental das atividades econômicas no Brasil",
+          "Recursos minerais e energéticos: exploração e impactos",
+          "Recursos hídricos; bacias hidrográficas e seus aproveitamentos",
+          "As questões ambientais contemporâneas: mudança climática, ilhas de calor, efeito estufa, chuva ácida, a destruição da camada de ozônio",
+          "A nova ordem ambiental internacional; políticas territoriais ambientais; uso e conservação dos recursos naturais, unidades de conservação, corredores ecológicos, zoneamento ecológico e econômico",
+          "Origem e evolução do conceito de sustentabilidade",
+          "Estrutura interna da terra",
+          "Estruturas do solo e do relevo; agentes internos e externos modeladores do relevo",
+          "Situação geral da atmosfera e classificação climática",
+          "As características climáticas do território brasileiro",
+          "Os grandes domínios da vegetação no Brasil e no mundo",
+          "Representação espacial",
+          "Projeções cartográficas; leitura de mapas temáticos, físicos e políticos; tecnologias modernas aplicadas à cartografia"
+        ]
+      }
+    ],
+    "pilares": [
+      "Rotação equilibrada entre Ciências da Natureza, Matemática, Linguagens e Ciências Humanas",
+      "Revisão espaçada automática (D+1, D+7, D+15, D+30) sobre cada conteúdo e erro de questão",
+      "Bloco dedicado à prática ativa de Redação e resolução cronometrada de provas anteriores"
+    ],
+    "faqs": [
+      {
+        "q": "Por que usar ciclo de estudos em vez de cronograma fixo para o ENEM?",
+        "a": "No cronograma fixo, um imprevisto na terça-feira faz você atrasar toda a semana. No ciclo de estudos, você simplesmente retoma da matéria seguinte da fila, mantendo constância e equilíbrio entre as 4 áreas do ENEM."
+      },
+      {
+        "q": "Qual método de timer funciona melhor para estudar para o ENEM?",
+        "a": "Blocos de 52 minutos de foco com 17 minutos de pausa (Regra 52/17) ou Pomodoro (25/5) evitam fadiga cognitiva e preservam a qualidade da resolução de questões."
+      }
+    ],
+    "relacionados": [
+      {
+        "titulo": "Ciclo de Estudos para o PISM (UFJF)",
+        "url": "/ciclo/pism-ufjf",
+        "tag": "Ciclo"
+      },
+      {
+        "titulo": "Ciclo de Estudos com 4h Líquidas por Dia",
+        "url": "/ciclo/rotina-4h-liquidas",
+        "tag": "Rotina"
+      },
+      {
+        "titulo": "Artigo: Por que releitura e marca-texto sabotam o estudo",
+        "url": "/artigos/releitura-marca-texto-sabotando-estudos",
+        "tag": "Artigo"
+      },
+      {
+        "titulo": "Central de Artigos & Guias Práticos",
+        "url": "/artigos/",
+        "tag": "Artigos"
+      }
+    ]
+  },
+  {
+    "slug": "fuvest",
+    "titulo": "Ciclo de Estudos para a Fuvest",
+    "nome_curto": "Fuvest (USP)",
+    "categoria": "Vestibular",
+    "status_dados": "pendente_validacao",
+    "edital_referencia": "Aguardando importação oficial",
+    "ultima_atualizacao": "2026-12-29",
+    "horas_sugeridas_dia": 4,
+    "dias_sugeridos_semana": 6,
+    "seo_title": "Ciclo de Estudos para a Fuvest: Organização e Revisão | Meu Ciclo",
+    "seo_description": "Estrutura de ciclo de estudos para a Fuvest em consolidação a partir do programa oficial. Organize suas disciplinas no modo Estudo Livre do Meu Ciclo.",
+    "h1": "Ciclo de Estudos para a Fuvest",
+    "subtitulo": "A matriz detalhada de disciplinas e obras obrigatórias da Fuvest está em consolidação oficial para publicação sem estimativas.",
+    "disciplinas_base": [],
+    "pilares": [
+      "Controle rigoroso de horas líquidas por disciplina da 1ª e 2ª fases",
+      "Registro de erros em provas anteriores alimentando revisões espaçadas",
+      "Modo Estudo Livre disponível imediatamente no app Meu Ciclo"
+    ],
+    "faqs": [
+      {
+        "q": "Posso montar meu ciclo da Fuvest no Meu Ciclo enquanto o programa oficial é consolidado?",
+        "a": "Sim. O modo Estudo Livre permite cadastrar suas matérias da Fuvest manualmente, cronometrar horas líquidas e disparar revisões espaçadas automáticas."
+      }
+    ],
+    "relacionados": [
+      {
+        "titulo": "Ciclo de Estudos para o ENEM",
+        "url": "/ciclo/enem",
+        "tag": "Ciclo"
+      },
+      {
+        "titulo": "Ciclo de Estudos para o PISM (UFJF)",
+        "url": "/ciclo/pism-ufjf",
+        "tag": "Ciclo"
+      },
+      {
+        "titulo": "Ciclo de Estudos com 4h Líquidas por Dia",
+        "url": "/ciclo/rotina-4h-liquidas",
+        "tag": "Rotina"
+      },
+      {
+        "titulo": "Artigo: O perigo de estudar baseado em palpites",
+        "url": "/artigos/perigo-estudar-baseado-em-palpites",
+        "tag": "Artigo"
+      }
+    ]
+  },
+  {
+    "slug": "pism-ufjf",
+    "titulo": "Ciclo de Estudos para o PISM (UFJF)",
+    "nome_curto": "PISM (UFJF)",
+    "categoria": "Vestibular Seriado",
+    "status_dados": "validado",
+    "edital_referencia": "Programa Oficial PISM UFJF — Módulos I, II e III (catálogo oficial Meu Ciclo)",
+    "ultima_atualizacao": "2026-12-29",
+    "horas_sugeridas_dia": 2.5,
+    "dias_sugeridos_semana": 5,
+    "seo_title": "Ciclo de Estudos para o PISM (UFJF): Módulos I, II e III | Meu Ciclo",
+    "seo_description": "Organize seu ciclo de estudos para o PISM da UFJF com as disciplinas oficiais dos Módulos I, II e III, revisão espaçada e controle de horas líquidas.",
+    "h1": "Ciclo de Estudos para o PISM (UFJF)",
+    "subtitulo": "Prepare-se ao longo do Ensino Médio com constância nos Módulos I, II e III do PISM da UFJF, integrando revisão espaçada e prática ativa sem sobrecarregar sua rotina escolar.",
+    "disciplinas_base": [
+      {
+        "nome": "Língua Portuguesa",
+        "topicos": [
+          "[HABILIDADES RELACIONADAS A TODOS OS CAMPOS DE ATUAÇÃO SOCIAL] 1 - Identificar o objetivo comunicativo dos gêneros de texto, reconhecendo seus aspectos funcional e discursivo",
+          "[HABILIDADES RELACIONADAS A TODOS OS CAMPOS DE ATUAÇÃO SOCIAL] 2 - Reconhecer, analisar e empregar recursos formais de coesão textual - lexical e referencial - em diferentes gêneros de texto",
+          "[HABILIDADES RELACIONADAS A TODOS OS CAMPOS DE ATUAÇÃO SOCIAL] 3 - Identificar tema, tese e argumentos em diferentes gêneros de texto",
+          "[HABILIDADES RELACIONADAS A TODOS OS CAMPOS DE ATUAÇÃO SOCIAL] 4 - Reconhecer, analisar e empregar diferentes recursos formais de inserção de discurso do outro, direto ou indireto: marcadores de tempo verbal, referenciação, etc",
+          "[HABILIDADES RELACIONADAS A TODOS OS CAMPOS DE ATUAÇÃO SOCIAL] 5 - Localizar informações explícitas e inferir as implícitas em diferentes gêneros de texto",
+          "[HABILIDADES RELACIONADAS A TODOS OS CAMPOS DE ATUAÇÃO SOCIAL] 6 - Relacionar o texto, tanto na produção como na leitura, com suas condições de produção e seu contexto sócio-histórico de circulação (leitor/audiência previstos, objetivos, pontos de vista e perspectivas, papel social do autor, época, gênero de texto, etc.), de forma a ampliar as possibilidades de construção de sentidos e de análise crítica e produzir textos adequados a diferentes situações",
+          "[HABILIDADES RELACIONADAS A TODOS OS CAMPOS DE ATUAÇÃO SOCIAL] 7 - Estabelecer relações entre as partes do texto, tanto na produção como na leitura, considerando a construção composicional e o estilo do gênero, usando/reconhecendo adequadamente elementos e recursos coesivos diversos que contribuam para a coerência, a continuidade do texto e sua progressão temática, e organizando informações, tendo em vista as condições de produção e as relações lógico-discursivas envolvidas",
+          "[HABILIDADES RELACIONADAS A TODOS OS CAMPOS DE ATUAÇÃO SOCIAL] 8 - Associar diferentes signos (verbais e visuais) para a construção de sentido dos textos, identificando relações de complementariedade ou especificação, por exemplo",
+          "[HABILIDADES RELACIONADAS A TODOS OS CAMPOS DE ATUAÇÃO SOCIAL] 9 - Comparar o tratamento dado pela gramática tradicional e pelas gramáticas de uso contemporâneas em relação a diferentes tópicos gramaticais, de forma a perceber as diferenças de abordagem e o fenômeno da variação linguística e analisar motivações que levam ao predomínio do ensino da norma padrão na escola",
+          "[HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “VIDA PESSOAL”] 10 - Compreender e produzir textos relatando vivências, experiências, tecendo análises críticas sobre a construção da própria identidade por meio do resgate de trajetórias, interesses, afinidades, antipatias e angústias e utilizando adequadamente recursos linguísticos mais formais ou informais, a depender do gênero de texto pretendido",
+          "[HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “VIDA PESSOAL”] 11 - Avaliar força e eficácia dos argumentos, para posicionar-se criticamente diante da questão discutida e/ou dos argumentos utilizados, recorrendo aos mecanismos linguísticos necessários",
+          "[HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “VIDA PESSOAL”] POSSIBILIDADES DE GÊNEROS DE TEXTO: relato pessoal, comentário, textos diversos com objetivo de apresentação - perfis variados de redes sociais, biodata, currículo web, entre outros",
+          "[HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “VIDA PÚBLICA”] 12 - Reconhecer e utilizar estratégias linguísticas para endossar, esclarecer ou contrapor pontos de vista, tais como referenciação, paráfrase, discurso direto e indireto",
+          "[HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “VIDA PÚBLICA”] 13 - Analisar os recursos verbais e não verbais de textos que caracterizam práticas não institucionalizadas de participação social (em especial, as vinculadas a manifestações artísticas, produções culturais, intervenções urbanas e outras formas de expressão típicas das culturas juvenis), identificando a problemática exposta e/ou a reflexão proposta, bem como os efeitos de sentido produzidos pelos recursos utilizados",
+          "[HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “VIDA PÚBLICA”] POSSIBILIDADES DE GÊNEROS DE TEXTO: debate, assembleia, fórum de discussão, propaganda política, manifesto, postagem em redes sociais, charge, meme, letra de músicas, slam, entre outros",
+          "[HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “JORNALÍSTICO-MIDIÁTICO”] 14 - Reconhecer, a partir da análise de recursos multissemióticos, bem como da estrutura organizacional do gênero em questão, o objetivo comunicativo de textos que circulam no campo jornalístico-midiático, fazendo uma leitura crítica",
+          "[HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “JORNALÍSTICO-MIDIÁTICO”] 15 - Reconhecer e avaliar, em textos noticiosos, o recorte feito e os efeitos de sentido provocados pelas escolhas linguísticas do autor, especialmente na comparação de relatos sobre um mesmo fato em diferentes fontes",
+          "[HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “JORNALÍSTICO-MIDIÁTICO”] POSSIBILIDADES DE GÊNEROS DE TEXTO: notícia, foto denúncia, fotorreportagem, reportagem multimidiática, crítica da mídia, cartaz, folheto, anúncio, propaganda em diferentes mídias, spot, jingle, entre outros",
+          "[HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “ESTUDO E PESQUISA”] 16 - Reconhecer e analisar o contexto de produção e de circulação de textos vinculados às práticas de estudo e pesquisa",
+          "[HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “ESTUDO E PESQUISA”] 17 - Reconhecer e empregar procedimentos típicos do uso de informações na produção e divulgação de pesquisa: seleção e comparação de informações e de dados, hierarquização de informações, sínteses, esquemas, entre outros",
+          "[HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “ESTUDO E PESQUISA”] POSSIBILIDADES DE GÊNEROS DE TEXTO: notícia de divulgação científica, verbete, infográfico, esquema, resumo, apresentação oral, texto didático, vlogs",
+          "[HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “ARTÍSTICO-LITERÁRIO”] 18 - Reconhecer efeitos de sentido decorrentes do uso de figuras de linguagem e outros recursos linguísticos expressivos em diferentes gêneros de texto que circulam no meio artístico-cultural",
+          "[HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “ARTÍSTICO-LITERÁRIO”] 19 - Apreciar esteticamente diversas manifestações artísticas e culturais, levando em conta não só o contexto de recepção e circulação, como também de produção dessas obras, posicionando-se criticamente diante delas",
+          "[HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “ARTÍSTICO-LITERÁRIO”] POSSIBILIDADES DE GÊNEROS DE TEXTO: charge, tirinha, poema lírico, crônica poética, crônica lírica, crônica de humor, contos realistas, minicontos, macrocontos, nanocontos, pintura, peça publicitária, canção, biografia, dentre outros"
+        ]
+      },
+      {
+        "nome": "Geografia",
+        "topicos": [
+          "[Espaço e representação] Localização, Orientação, Projeções Cartográficas, Novas Tecnologias, e suas aplicabilidades — Descritores: Utilizar as linguagens cartográfica, gráfica e iconográfica, diferentes gêneros textuais e tecnologias digitais de informação e comunicação de forma crítica, significativa, reflexiva e ética nas diversas práticas sociais, incluindo as escolares, para se comunicar, acessar e difundir informações, produzir conhecimentos, resolver problemas e exercer protagonismo e autoria na vida pessoal e coletiva",
+          "Identificar e discutir os múltiplos aspectos da representação cartográfica em diferentes circunstâncias e contextos históricos e/ou geográficos e seus efeitos, levando em consideração, as transformações técnicas, tecnológicas e informacionais",
+          "Analisar a ocupação humana e a produção do espaço em diferentes tempos, aplicando os princípios de localização, distribuição, ordem, extensão, conexão, arranjos, casualidade, entre outros que contribuem para o raciocínio geográfico",
+          "[Espaço e representação] Cartografia e política — Descritores: Comparar e avaliar cartograficamente os processos de ocupação do espaço e a formação de territórios, territorialidades e fronteiras, identificando o papel de diferentes agentes",
+          "[Natureza e tecnologias] Estrutura geológica, pedologia, formas do relevo e formas de exploração — Descritores: Identificar, analisar e comparar diferentes fontes e narrativas expressas em diversas linguagens, com vistas à compreensão de ideias filosóficas e de processos e eventos históricos, geográficos, políticos, econômicos, sociais, ambientais e culturais",
+          "Identificar e discutir as transformações nas paisagens da Terra, em tempos diversos, a partir da associação das forças naturais e ações humanas; compreender o processo de formação dos solos; identificar e analisar as atividades econômicas relacionadas aos diferentes tipos de solos",
+          "Relacionar as dinâmicas da natureza (clima, relevo, vegetação, hidrografia) e suas relações com as transformações humanas do espaço geográfico; reconhecer diferentes formas de intervenção humana no ambiente",
+          "[Natureza e tecnologias] Classificação climática e suas aplicabilidades — Descritores: Identificar, analisar e comparar diferentes fontes e narrativas expressas em diversas linguagens, com vistas à compreensão de ideias filosóficas e de processos e eventos históricos, geográficos, políticos, econômicos, sociais, ambientais e culturais",
+          "Compreender os fundamentos da climatologia geográfica considerando o clima como instrumento de investigação do espaço geográfico em escala local, regional e global; analisar os atributos climáticos e a situação geral da atmosfera, sua integração geoambiental, geoeconômica e suas modificações",
+          "[Natureza e tecnologias] Os domínios morfoclimáticos brasileiros e do mundo e o patrimônio ambiental — Descritores: Identificar, analisar e comparar diferentes fontes e narrativas expressas em diversas linguagens, com vistas à compreensão de ideias filosóficas e de processos e eventos históricos, geográficos, políticos, econômicos, sociais, ambientais e culturais",
+          "Identificar e discutir as características climáticas dos territórios brasileiro e mundial tendo em vista a interferência das relações socioespaciais na variabilidade climática e os condicionantes geoecológicos e urbanos nos estudos do clima aprimorando o conhecimento dos fenômenos meteorológicos e climáticos que ocorrem no Brasil e suas relações com os climas regionais",
+          "[Natureza e tecnologias (Continuação)] Os domínios naturais e seus recursos hídricos, em escala global, nacional e regional, e as atividades socioeconômicas — Descritores: Analisar e avaliar criticamente os impactos econômicos e socioambientais de cadeias produtivas ligadas à exploração de recursos naturais e às atividades agropecuárias em diferentes ambientes e escalas de análise, considerando o modo de vida das populações locais – entre elas as indígenas, quilombolas e demais comunidades tradicionais –, suas práticas agroextrativistas e o compromisso com a sustentabilidade Identificar, analisar e avaliar as paisagens vegetais e os recursos hídricos, no Brasil e no Mundo, a variabilidade da biodiversidade e as ações socioeconômicas nesses ambientes",
+          "Analisar os impactos socioambientais decorrentes de práticas de instituições governamentais, de empresas e de indivíduos, discutindo a origem dessas práticas e promovendo aquelas que favoreçam a consciência ética socioambiental e o consumo responsável",
+          "Analisar os recursos hídricos fronteiriços, as gestões políticas sobre eles e possíveis conflitos",
+          "[Natureza e tecnologias (Continuação)] A interpretação das representações gráficas e cartográficas dos domínios naturais e suas tecnologias em distintas escalas geográficas — Descritores: Utilizar as linguagens cartográfica, gráfica e iconográfica, diferentes gêneros textuais e tecnologias digitais de informação e comunicação de forma crítica, significativa, reflexiva e ética nas diversas práticas sociais, incluindo as escolares, para se comunicar, acessar e difundir informações, produzir conhecimentos, resolver problemas e exercer protagonismo e autoria na vida pessoal e coletiva",
+          "[Fontes de energia e a sociedade] As diferentes possibilidades de obtenção de energia e suas implicações — Descritores: Contextualizar, comparar e avaliar os impactos de diferentes modelos socioeconômicos no uso dos recursos naturais e na promoção da sustentabilidade econômica e socioambiental do planeta (como a adoção dos sistemas da agrobiodiversidade e agroflorestal por diferentes comunidades, entre outros)",
+          "Identificar, analisar e avaliar as diferentes formas de obtenção de energia para a vida no Planeta, as tradicionais, as modernas e as alternativas, contextualizando-as socioeconomicamente; comparar e avaliar os impactos dos diferentes possíveis modelos do uso dos recursos naturais para obtenção de energia, debatendo a sustentabilidade econômica e socioambiental",
+          "[Fontes de energia e a sociedade] A interpretação das representações gráficas e cartográficas dos domínios naturais e suas tecnologias em distintas escalas geográficas — Descritores: Utilizar as linguagens cartográfica, gráfica e iconográfica, diferentes gêneros textuais e tecnologias digitais de informação e comunicação de forma crítica, significativa, reflexiva e ética nas diversas práticas sociais, incluindo as escolares, para se comunicar, acessar e difundir informações, produzir conhecimentos, resolver problemas e exercer protagonismo e autoria na vida pessoal e coletiva",
+          "[Meio ambiente] A globalização dos impactos ambientais — Descritores: Contextualizar, comparar e avaliar os impactos de diferentes modelos socioeconômicos no uso dos recursos naturais e na promoção da sustentabilidade econômica e socioambiental do planeta (como a adoção dos sistemas da agrobiodiversidade e agroflorestal por diferentes comunidades, entre outros)",
+          "Relacionar as mudanças ambientais globais aos impactos ambientais locais; contextualizar, comparar e avaliar os impactos de diferentes modelos socioeconômicos no uso do patrimônio ambiental e na promoção da sustentabilidade econômica e socioambiental do planeta",
+          "Discutir o papel dos organismos e conferências internacionais no contexto do Meio Ambiente, em diferentes escalas",
+          "[Meio ambiente] Impactos ambientais – Exploração, Preservação e Desenvolvimento — Descritores: Analisar e avaliar criticamente os impactos econômicos e socioambientais de cadeias produtivas ligadas à exploração dos bens naturais e às atividades industriais e agropecuárias em diferentes ambientes e escalas de análise, considerando o modo de vida das populações locais – entre elas as indígenas, quilombolas e demais comunidades tradicionais –, suas práticas agroextrativistas e o compromisso com a sustentabilidade",
+          "[Meio ambiente] Políticas ambientais no Brasil — Descritores: Analisar e discutir as conferências globais de meio ambiente e suas repercussões no Brasil",
+          "[Meio ambiente] A interpretação das representações gráficas e cartográficas relativas à problemática ambiental em distintas escalas geográficas — Descritores: Utilizar as linguagens cartográfica, gráfica e iconográfica, diferentes gêneros textuais e tecnologias digitais de informação e comunicação de forma crítica, significativa, reflexiva e ética nas diversas práticas sociais, incluindo as escolares, para se comunicar, acessar e difundir informações, produzir conhecimentos, resolver problemas e exercer protagonismo e autoria na vida pessoal e coletiva"
+        ]
+      },
+      {
+        "nome": "Matemática",
+        "topicos": [
+          "[Álgebra] Conjuntos numéricos — Descritores: Reconhecer os conjuntos numéricos naturais, inteiros, racionais, irracionais e reais, suas propriedades e representações",
+          "Operar com diversos conjuntos numéricos e seus subconjuntos",
+          "Compreender a reta real como representação geométrica dos números reais",
+          "[Álgebra (Continuação)] Estudo geral das funções: gráfico de uma função; crescimento e decrescimento de uma função; estudo do sinal de uma função; extremos de uma função Função constante Função afim Função quadrática Função exponencial Razão e proporção — Descritores: Interpretar criticamente situações econômicas, sociais e fatos relativos às Ciências da Natureza que envolvam a variação de grandezas, pela análise dos gráficos das funções representadas e das taxas de variação",
+          "Construir modelos matemáticos empregando as funções polinomiais afim e quadrática, para resolver problemas em contextos diversos",
+          "Resolver problemas com funções exponenciais nas quais seja necessário compreender e interpretar a variação das grandezas envolvidas, em contextos como o da matemática financeira, crescimento populacional, meia vida, desenvolvimento de cultura de bactérias, curvas de aprendizagem, etc. Analisar e estabelecer relações entre as representações de funções afins, quadráticas e exponencial expressas em tabelas e em plano cartesiano, para identificar as características fundamentais (domínio, contradomínio, imagem (utilizando, se necessário, a linguagem e operações de conjuntos), crescimento, raízes, estudo do sinal, etc.) de cada função",
+          "Resolver problemas que envolvem grandezas determinadas pela razão ou pelo produto de outras (velocidade, densidade demográfica, energia elétrica etc.), destacando, conforme o caso, a noção de proporcionalidade - direta ou inversa - e as funções associadas a essas grandezas",
+          "[Álgebra (Continuação)] Estudo geral das funções: gráfico de uma função; crescimento e decrescimento de uma função; estudo do sinal de uma função; extremos de uma função Função constante Função afim Função quadrática Função exponencial Razão e proporção — Descritores: Converter representações algébricas de funções polinomiais afim em representações geométricas no plano cartesiano, distinguindo os casos nos quais o comportamento é proporcional",
+          "Converter representações algébricas de funções polinomiais quadráticas em representações geométricas no plano cartesiano, distinguindo os casos nos quais uma variável for diretamente proporcional ao quadrado da outra",
+          "Analisar funções definidas por uma ou mais sentenças (tabela do Imposto de Renda, contas de luz, água, gás etc.), em suas representações algébrica ou gráfica, identificando domínios de validade, imagem, crescimento e decrescimento",
+          "Analisar e resolver problemas envolvendo pontos de máximo ou de mínimo de funções quadráticas em contextos envolvendo superfícies, Matemática Financeira ou Cinemática, entre outros",
+          "[Geometria] Triângulos Polígonos Polígonos regulares Quadriláteros notáveis Congruência de triângulos Semelhança de triângulos Relações métricas e trigonométricas no triângulo retângulo Áreas de figuras planas — Descritores: Resolver problemas sobre ladrilhamento do plano, com o intuito de analisar os tipos ou composição de polígonos que podem ser utilizados em ladrilhamento",
+          "Aplicar as relações métricas e trigonométricas no triângulo retângulo ou as noções de congruência e semelhança, para resolver problemas que envolvem triângulos, em variados contextos",
+          "Empregar diferentes métodos para a obtenção da medida da área de uma superfície (reconfigurações, aproximação por cortes etc.) e deduzir expressões de cálculo para aplicá-las em situações reais (como o remanejamento e a distribuição de plantações, entre outros)"
+        ]
+      },
+      {
+        "nome": "Química",
+        "topicos": [
+          "[Constituição e Propriedades da Matéria] História e Filosofia da Ciência — Descritores: Reconhecer a importância da história dos modelos atômicos, das descobertas do elétron e do núcleo atômico",
+          "[Constituição e Propriedades da Matéria] Simbologia do átomo e estrutura do átomo — Descritores: Compreender e saber representar os modelos atômicos de Dalton, Thomson e Rutherford",
+          "[Constituição e Propriedades da Matéria] Tabela periódica — Descritores: Correlacionar os números atômicos e as massas atômicas aos elementos químicos a partir das informações fornecidas dos nomes e símbolos dos elementos contidos na tabela periódica",
+          "[Constituição e Propriedades da Matéria] Constituição da matéria — Descritores: Identificar as estruturas de moléculas, íons e saber representar fórmulas químicas",
+          "[Constituição e Propriedades da Matéria] Interações entre as partículas — Descritores: Compreender e saber correlacionar as estruturas dos sólidos, líquidos e gases",
+          "[Constituição e Propriedades da Matéria] Características dos compostos inorgânicos — Descritores: Reconhecer metais, ligas metálicas, ácidos, bases de Arrhenius, óxidos, sais, e compreender a importância e uso desses materiais",
+          "[Constituição e Propriedades da Matéria] Ligações químicas — Descritores: Reconhecer os conceitos de valências, cátions, ânions, fórmulas moleculares e fórmulas estruturais",
+          "[Constituição e Propriedades da Matéria] Misturas e substâncias — Descritores: Reconhecer e diferenciar misturas e substâncias por meio de fórmulas moleculares, propriedades físicas e químicas",
+          "[Constituição e Propriedades da Matéria] Transformações físicas e químicas — Descritores: Compreender os processos de transformações químicas e físicas presentes no cotidiano e saber correlacioná-las com as interações intermoleculares",
+          "[Transformações da Matéria] Reações químicas — Descritores: Representar, por meio da equação química, as reações químicas presentes nos fenômenos do cotidiano (reação de neutralização e reações presentes em fenômenos ambientais que envolvem óxidos como a formação de chuva ácida)",
+          "[Transformações da Matéria] Modelos para transformações químicas — Descritores: Utilizar o modelo de Dalton para explicar a conservação do número de átomos em uma transformação química",
+          "Explicar a conservação da massa em uma transformação química utilizando o modelo de Dalton",
+          "[Química: Ambiente, Saúde e Vida] Composição do solo, da água e do ar — Descritores: Reconhecer como as substâncias e misturas presentes no solo, na água e no ar se correlacionam com questões ambientais",
+          "[Química: Ambiente, Saúde e Vida] Ciclo da água — Descritores: Explicar as implicações da intervenção humana no ciclo da água e, consequentemente, no meio ambiente e na sobrevivência dos seres vivos",
+          "[Química: Ambiente, Saúde e Vida] Tratamento da água — Descritores: Avaliar a importância do tratamento de água para a saúde humana Identificar os objetivos de operações (gradeamento, floculação, sedimentação e filtração) e processos (coagulação, desinfecção e fluoretação) do tratamento de água"
+        ]
+      },
+      {
+        "nome": "Literaturas",
+        "topicos": [
+          "Gêneros de referência: Poema, Canção Popular, Conto, Crônica e outros gêneros em interface",
+          "A prosa contemporânea de autoria feminina",
+          "Poesia africana",
+          "Representações da negritude na poesia brasileira",
+          "Representações da pobreza na prosa brasileira",
+          "Autores/as sugeridos/as, dentre outros/as (em ordem alfabética): Ana Paula Tavares, Carolina Maria de Jesus, Geovani Martins, Castro Alves, Conceição Evaristo, Conceição Lima, Jarid Arraes, José Craveirinha, Noémia de Sousa, Paulina Chiziane"
+        ]
+      },
+      {
+        "nome": "Biologia",
+        "topicos": [
+          "[Conhecimento e Ciência] – Diferentes formas de saber: o saber popular e o saber científico; – Ciências naturais e seus impactos na sociedade",
+          "Descritores: – Identificar os diferentes saberes na constituição do conhecimento; – Compreender o conhecimento científico como uma forma de produção do conhecimento; – Problematizar as ciências naturais como possibilidade de leitura do mundo, reconhecendo seus limites, vieses e contradições",
+          "Considerar as múltiplas relações entre ciência, tecnologia, sociedade e ambiente, reconhecendo os aspectos positivos e negativos advindos do desenvolvimento científico e tecnológico; – Elaborar estratégias de seleção de fontes confiáveis de informações",
+          "[Bioquímica e Célula] – Propriedades físico- químicas da água; – Propriedades bioquímicas de carboidratos, lipídeos, proteínas e ácidos nucleicos; – Características de vitaminas — Descritores: – Compreender o significado biológico das propriedades físico-químicas da água",
+          "Caracterizar funcionalmente os diferentes tipos de carboidratos, lipídios, proteínas e ácidos nucleicos",
+          "Identificar o papel das enzimas como catalisadores biológicos",
+          "Reconhecer a importância das vitaminas para os seres humanos",
+          "Analisar e avaliar situações que envolvam a aplicação e a associação de conhecimentos dos nutrientes à alimentação humana",
+          "[Características morfofuncionais e evolutivas das células] – Tipos básicos celulares; – Células animais e vegetais; – Membrana plasmática; – Citoesqueleto; – Principais organelas citoplasmáticas — Descritores: – Reconhecer as diferenças morfofuncionais e aspectos evolutivos das células procariontes e eucariontes",
+          "Diferenciar morfofisiologicamente as células vegetais das células animais",
+          "Reconhecer a composição e a organização da membrana plasmática, relacionando sua constituição às funções básicas que exerce na célula",
+          "Compreender os processos passivo e ativo de transporte de substâncias através da membrana plasmática e os transportes por meio de bolsas membranosas",
+          "Reconhecer a composição e função do citoesqueleto e relacioná-lo com diferentes tipos de movimento celulares",
+          "Identificar as características morfofuncionais dos ribossomos e retículo endoplasmático rugoso e relacioná-los à síntese de proteína",
+          "Identificar as características morfofuncionais do retículo endoplasmático liso e relacioná-lo à síntese de lipídios e à desintoxicação celular",
+          "Identificar as características morfofuncionais dos lisossomos e relacioná-los à digestão celular",
+          "Associar as características morfofuncionais do complexo de Golgi à secreção celular e relacioná- lo aos retículos endoplasmáticos liso e rugoso e lisossomos",
+          "Compreender a origem evolutiva de mitocôndrias e plastídeos e associar as características morfofuncionais destas organelas aos processos de transformação e armazenamento de energia",
+          "[Ciclo celular] – Divisão celular; – Núcleo celular",
+          "Descritores: – Reconhecer e caracterizar o núcleo celular e suas principais estruturas",
+          "Associar a composição e as funções dos ácidos nucleicos na transmissão de informação nos processos biológicos como duplicação, transcrição e tradução",
+          "Diferenciar os processos mitóticos e meióticos quanto às estratégias reprodutivas dos seres vivos, à quantidade de células resultantes do processo de divisão e à quantidade de cromossomos",
+          "Compreender a mitose e a meiose, relacionando-as com os tipos celulares onde ocorrem",
+          "[Histologia] – Características gerais dos tecidos dos seres humanos — Descritores: – Compreender a organização e o funcionamento dos tecidos biológicos",
+          "Compreender aspectos gerais do tecido epitelial, conjuntivo, muscular e nervoso dos seres humanos",
+          "Compreender a atuação dos neurotransmissores e sua relação com os efeitos do uso das drogas"
+        ]
+      },
+      {
+        "nome": "Física",
+        "topicos": [
+          "[Movimento e equilíbrio] Grandezas escalares e vetoriais Descrição do movimento Movimento sob a ação da gravidade Forças Leis de Newton e suas aplicações Lei da gravitação Universal Leis de Kepler Momento de uma força (torque) Máquinas simples — Descritores: 1] Reconhecer e utilizar as grandezas escalares e vetoriais para descrever os movimentos dos corpos",
+          "[2] Definir e utilizar as velocidades e acelerações médias e instantâneas",
+          "[3] Interpretar dados e fazer previsões para os movimentos em uma ou duas dimensões",
+          "[4] Comparar a descrição do movimento dos corpos feita por diferentes referenciais inerciais",
+          "[5] Identificar diferentes tipos de forças",
+          "[6] Aplicar as leis de Newton para interpretar fenômenos envolvendo equilíbrio e movimento de partículas",
+          "[7] Definir o peso de uma partícula e a aceleração da gravidade (g)",
+          "[8] Utilizar as Leis de Kepler para descrever qualitativamente os movimentos de planetas e satélites",
+          "[9] Definir torque e utilizá-lo na interpretação de fenômenos mecânicos",
+          "[10] Reconhecer os diferentes tipos de máquinas simples e compreender suas aplicações em diferentes tarefas mecânicas cotidianas",
+          "[11] Analisar qualitativamente a lei da gravitação universal",
+          "[Leis de conservação da energia e do movimento linear] Trabalho e Potência Energia mecânica Conservação da energia Momento linear (quantidade de movimento) e sua conservação Colisões — Descritores: [12] Analisar e representar o trabalho de uma força constante e graficamente o trabalho de uma força variável",
+          "[13] Elaborar explicações, previsões e realizar cálculos utilizando trabalho e potência na interpretação de fenômenos mecânicos",
+          "[14] Definir a energia cinética e relacioná-la com o trabalho da força resultante",
+          "[15] Caracterizar forças conservativas e dissipativas e definir energia potencial em termos do trabalho das forças conservativas",
+          "[16] Definir energia cinética, potencial gravitacional e elástica, analisar e discutir os processos que envolvem essas energias",
+          "[17] Utilizar a Lei da conservação da energia para descrever fenômenos mecânicos",
+          "[18] Utilizar a lei da conservação do momento linear para descrever fenômenos mecânicos unidimensionais",
+          "[Oscilações] Movimento harmônico simples Ondas Fenômenos ondulatórios Ondas harmônicas numa corda Acústica — Descritores: [19] Reconhecer e interpretar os movimentos periódicos e as grandezas relacionadas",
+          "[20] Reconhecer as grandezas envolvidas no movimento harmônico simples desenvolvendo cálculos e reconhecendo aplicações práticas correlacionadas",
+          "[21] Identificar os diversos tipos de ondas e sua natureza",
+          "[22] Descrever a propagação de ondas e determinar a sua velocidade, período, frequência e amplitude",
+          "[23] Descrever a reflexão e refração das ondas e utilizar as suas leis para interpretar fenômenos",
+          "[24] Descrever qualitativamente a difração, interferência e a polarização de ondas",
+          "[25] Compreender o fenômeno da ressonância e suas aplicações",
+          "[26] Descrever o som e os fenômenos acústicos como eco, reverberação e batimento, além de analisar o funcionamento de equipamentos como o sonar, o aparelho de ultrassonografia e outras aplicações práticas",
+          "[27] Definir nível sonoro e as qualidades fisiológicas do som, além de utilizar esses conceitos para interpretar situações e fenômenos do cotidiano",
+          "[28] Analisar o efeito Doppler",
+          "[29] Identificar e analisar os conceitos e fenômenos físicos inerentes ao funcionamento de instrumentos musicais de sopro, percussão e de cordas"
+        ]
+      },
+      {
+        "nome": "História",
+        "topicos": [
+          "[Tempo e Espaço Territórios e Fronteiras Indivíduo, Natureza, Sociedade, Cultura e Ética] 1",
+          "África Antiga e Antiguidade Clássica",
+          "Primeiros hominídeos - Desenvolvimento do gênero Homo (Homo habilis, homo erectus e homo sapiens) ao longo dos períodos Paleolítico e Neolítico; - Análise e compreensão dos vestígios paleontológicos deixados pelos primeiros hominídeos",
+          "Sociedades Africanas (Kush, Axum, Bantu e Berberes) - Papel das mulheres; - Instituições e organização social",
+          "Egito Antigo - Importância do rio Nilo para a organização social e econômica do Egito Antigo; - Relações do Egito Antigo com o restante da África; - Instituições políticas e organização social",
+          "Grécia e Roma Antigas - Regime democrático ateniense",
+          "Comparação do fenômeno da escravidão na Grécia, Roma e Egito antigos; - Instituições políticas da República Romana; - Direito Romano e seu legado para a contemporaneidade; - As diferenças da definição de cidadania na Grécia e Roma antigas e sua relação com a contemporaneidade — Descritores: Analisar objetos da cultura material e imaterial como suporte de conhecimentos, valores, crenças e práticas que singularizam diferentes sociedades inseridas no tempo e no espaço Identificar, contextualizar e criticar as tipologias evolutivas (como populações nômades e sedentárias, entre outras) e as oposições dicotômicas (cidade/ campo, cultura/natureza, civilizados/bárbaros, razão/sensibilidade, material/virtual etc.), explicitando as ambiguidades e a complexidade dos conceitos e dos sujeitos envolvidos em diferentes circunstâncias e processos Caracterizar a questão da cidadania enquanto experiência e conceito político mobilizado e operacionalizado ao longo do tempo",
+          "Analisar e comparar diferentes fontes e narrativas expressas em diversas linguagens, com vistas à compreensão e à crítica de ideias filosóficas e processos e eventos históricos, geográficos, políticos, econômicos, sociais, ambientais e culturais",
+          "[Tempo e Espaço Territórios e Fronteiras Política e Trabalho] 2",
+          "Formação, consolidação e transformação do mundo medieval",
+          "Passagem do mundo antigo para o mundo medieval - A formação do mundo medieval a partir de diferentes instâncias (econômica, mental, política, cultural e racial); - Problematização dos marcadores discursivos que associam o período medieval ao período das “trevas”",
+          "Feudalismo - Dinâmicas de produção e organização econômica e social no feudalismo",
+          "Mentalidades - O papel do cristianismo e da Igreja Católica na formação cultural da Europa Medieval; - Articulações entre poder e saber no mundo medieval",
+          "O mundo islâmico - Organização cultural e religiosa do mundo islâmico e suas contribuições à sociedade ocidental; - Islamização e organização de reinos e impérios africanos (Ghana, Mali, Songhai); - Processo de expansão muçulmana no Egito, Magreb, costa oriental da África e Sudão",
+          "Descritores: Compreender e aplicar os princípios de localização, distribuição, ordem, extensão, conexão, entre outros, relacionados com o raciocínio geográfico, na análise da ocupação humana e da produção do espaço em diferentes tempos",
+          "Identificar e analisar as relações entre sujeitos, grupos e classes sociais diante das transformações técnicas, tecnológicas e informacionais e das novas formas de trabalho ao longo do tempo, em diferentes espaços e contextos",
+          "Analisar e caracterizar as dinâmicas das populações, das mercadorias e do capital nos diversos continentes, com destaque para a mobilidade e a fixação de pessoas, grupos humanos e povos, em função de eventos naturais, políticos, econômicos, sociais e culturais",
+          "Comparar e avaliar os processos de ocupação do espaço e a formação de territórios, territorialidades e fronteiras, identificando o papel de diferentes agentes (como grupos sociais e culturais, impérios, Estados Nacionais e organismos internacionais) e considerando os conflitos populacionais (internos e externos), a diversidade étnico-cultural e as características socioeconômicas, políticas e tecnológicas",
+          "[Territórios e Fronteiras / Política e Trabalho / Indivíduo, Natureza, Sociedade, Cultura e Ética] 3",
+          "A Construção do Mundo Moderno",
+          "Expansão marítima europeia: Portugal e Espanha - Problematização da expansão marítima a partir da ideia de “novas necessidades” em relação a questões comerciais, políticas e religiosas e ao novo clima cultural renascentista; - Noções de território e fronteira para europeus e americanos (Portugueses, Espanhóis, Maias, Incas, Astecas e Tupis)",
+          "Povos originários das Américas (Maias, Incas, Astecas e Tupis) - Os impactos políticos, econômicos e sociais da colonização para os povos nativos; - A chegada dos colonizadores portugueses e espanhóis sob o ponto de vista dos nativos americanos; - Extermínio e aculturação dos povos nativos das Américas",
+          "Relações Europa, Américas e África - A diáspora africana e suas consequências na composição da população latino americana; - As formas de escravidão praticadas por portugueses e espanhóis",
+          "Humanismo e Renascimento - O Humanismo e sua importância para o mundo moderno; - O Renascimento e seus desdobramentos na cultura, na economia, na política, na ciência e na religião com foco nas noções de raça, civilização e barbárie",
+          "Reforma Protestante e Contrarreforma Católica - Luteranismo, Calvinismo e Anglicanismo; - A Contrarreforma Católica como resposta à Reforma Protestante; - Construção dos hereges nas Inquisições Modernas",
+          "Formação dos Estados Nacionais Europeus: Portugal, Espanha e França - Absolutismo monárquico e suas justificativas políticas e religiosas; - Principais práticas mercantilistas; - Articulações entre Absolutismo e Mercantilismo na construção dos Estados Nacionais — Descritores: Refletir sobre os impactos econômicos, culturais, financeiros e políticos das migrações nas sociedades, bem como a construção dos alicerces dos Estados Modernos Ocidentais",
+          "Identificar e analisar as relações entre sujeitos, grupos e classes sociais diante das transformações técnicas, tecnológicas e informacionais e das novas formas de trabalho ao longo do tempo, em diferentes espaços e contextos",
+          "Analisar e caracterizar as dinâmicas das populações, das mercadorias e do capital nos diversos continentes, com destaque para a mobilidade e a fixação de pessoas, grupos humanos e povos, em função de eventos naturais, políticos, econômicos, sociais e culturais",
+          "Comparar e avaliar os processos de ocupação do espaço e a formação de territórios, territorialidades e fronteiras, identificando o papel de diferentes agentes (como grupos sociais e culturais, impérios, Estados Nacionais e organismos internacionais) e considerando os conflitos populacionais (internos e externos), a diversidade étnico-cultural e as características socioeconômicas, políticas e tecnológicas",
+          "[Tempo e Espaço / Territórios e Fronteiras / Política e Trabalho / Indivíduo, Natureza, Sociedade, Cultura e Ética] 4",
+          "Colonização das Américas",
+          "Semelhanças e diferenças entre os processos de colonização das Américas Portuguesa, Espanhola e Inglesa",
+          "Os princípios civilizatórios do colonizador a partir da compreensão dos conceitos de etnia, raça, nação, comunidade; -Reconhecimento da tensão dominação/resistência relacionada aos processos de colonização nas Américas; - Articulação entre aspectos políticos, econômicos, culturais e religiosos dos processos de colonização das Américas",
+          "América Portuguesa- Relações de trabalho, relações com a natureza e as tecnologias de grupos indígenas brasileiros (tupis, macro-jês, pataxós, aimorés); - Formas de organização político- administrativas na América Portuguesa",
+          "América Espanhola - Relações de trabalho, relações com a natureza e as tecnologias dos Astecas, Incas e Maias; - Formas de organização político- administrativas na América Espanhola",
+          "América Inglesa - Formas de organização político- administrativas na América Inglesa",
+          "Descritores: Refletir criticamente sobre a existência de sociedades e formas de governo distintas dos modelos europeus",
+          "Comparar e avaliar os processos de ocupação do espaço e a formação de territórios, territorialidades e fronteiras, bem como a atuação de diversos agentes, suas formas de resistência e convivência",
+          "Relacionar as demandas políticas, sociais e culturais de indígenas e afrodescendentes no Brasil contemporâneo aos processos históricos das Américas e ao contexto de exclusão e inclusão precária desses grupos na ordem social e econômica atual",
+          "Compreender e aplicar conceitos políticos básicos (Estado, poder, formas, sistemas e regimes de governo, soberania etc.) na análise da formação de diferentes países, povos e nações e de suas experiências políticas",
+          "Contrapor os diversos significados de território, fronteiras e vazio (espacial, temporal e cultural) em diferentes sociedades, contextualizando e relativizando visões dualistas como civilização/barbárie, nomadismo/sedentarismo e cidade/campo, entre outras",
+          "Identificar diversas formas de violência (física, simbólica, psicológica etc.), suas causas, significados e usos políticos, sociais e culturais, avaliando e propondo mecanismos para combatê-las, com base em argumentos éticos"
+        ]
+      }
+    ],
+    "modulos_extra": [
+      {
+        "nome": "Módulo I",
+        "total_disciplinas": 8
+      },
+      {
+        "nome": "Módulo II",
+        "total_disciplinas": 8
+      },
+      {
+        "nome": "Módulo III",
+        "total_disciplinas": 10
+      }
+    ],
+    "pilares": [
+      "Cobertura seriada alinhada aos conteúdos de cada ano do Ensino Médio (Módulos I, II e III)",
+      "Intercalação entre Exatas, Natureza e Humanas para elevar a retenção na memória de longo prazo",
+      "Revisões programadas para chegar em dezembro com toda a matéria do módulo ativa"
+    ],
+    "faqs": [
+      {
+        "q": "Como conciliar o colégio com o ciclo de estudos para o PISM UFJF?",
+        "a": "Use o módulo Tempo & Meta para descontar o horário das aulas, sono e deslocamento, reservando blocos realistas de 2h líquidas/dia (como 2 blocos de 52/17) sem sacrificar os dias de descanso."
+      },
+      {
+        "q": "O Meu Ciclo já traz os três módulos do PISM UFJF cadastrados?",
+        "a": "Sim. O catálogo do aplicativo inclui os programas dos Módulos I, II e III do PISM UFJF prontos para acompanhamento tópico por tópico."
+      }
+    ],
+    "relacionados": [
+      {
+        "titulo": "Ciclo de Estudos para o ENEM",
+        "url": "/ciclo/enem",
+        "tag": "Ciclo"
+      },
+      {
+        "titulo": "Ciclo de Estudos com 2h Líquidas por Dia",
+        "url": "/ciclo/rotina-2h-liquidas",
+        "tag": "Rotina"
+      },
+      {
+        "titulo": "Radar 72h — Concursos em Minas Gerais",
+        "url": "/radar/minas-gerais",
+        "tag": "Radar 72h"
+      },
+      {
+        "titulo": "Artigo: Por que releitura e marca-texto sabotam o estudo",
+        "url": "/artigos/releitura-marca-texto-sabotando-estudos",
+        "tag": "Artigo"
+      }
+    ]
+  },
+  {
+    "slug": "residencia-medica",
+    "titulo": "Ciclo de Estudos para Residência Médica",
+    "nome_curto": "Residência Médica",
+    "categoria": "Pós-Graduação / Saúde",
+    "status_dados": "pendente_validacao",
+    "edital_referencia": "Aguardando importação oficial",
+    "ultima_atualizacao": "2026-12-29",
+    "horas_sugeridas_dia": 3,
+    "dias_sugeridos_semana": 6,
+    "seo_title": "Ciclo de Estudos para Residência Médica | Meu Ciclo",
+    "seo_description": "Estrutura de ciclo de estudos para provas de Residência Médica em consolidação. Organize grandes áreas e revisões espaçadas no modo Estudo Livre.",
+    "h1": "Ciclo de Estudos para Residência Médica",
+    "subtitulo": "A matriz específica por edital de Residência Médica está em consolidação oficial. Enquanto isso, você pode usar o Estudo Livre para alternar grandes áreas e revisões.",
+    "disciplinas_base": [],
+    "pilares": [
+      "Alternância prática entre as grandes áreas médicas com registro de horas líquidas reais",
+      "Revisão espaçada automática após cada sessão e simulado",
+      "Flexibilidade total para conciliar internato, plantões e estudo diário"
+    ],
+    "faqs": [
+      {
+        "q": "Como funciona o ciclo de estudos para quem faz plantões no internato?",
+        "a": "Como o ciclo não prende cada matéria a um dia fixo da semana, dias de plantão não quebram seu planejamento — no dia seguinte você retoma exatamente do próximo bloco da fila."
+      }
+    ],
+    "relacionados": [
+      {
+        "titulo": "Ciclo de Estudos — Graduação e Faculdade",
+        "url": "/ciclo/graduacao-faculdade",
+        "tag": "Ciclo"
+      },
+      {
+        "titulo": "Ciclo de Estudos com 2h Líquidas por Dia",
+        "url": "/ciclo/rotina-2h-liquidas",
+        "tag": "Rotina"
+      },
+      {
+        "titulo": "Ciclo de Estudos com 4h Líquidas por Dia",
+        "url": "/ciclo/rotina-4h-liquidas",
+        "tag": "Rotina"
+      },
+      {
+        "titulo": "Central de Artigos & Guias Práticos",
+        "url": "/artigos/",
+        "tag": "Artigos"
+      }
+    ]
+  },
+  {
+    "slug": "graduacao-faculdade",
+    "titulo": "Ciclo de Estudos para Graduação e Faculdade",
+    "nome_curto": "Graduação e Faculdade",
+    "categoria": "Estudo Livre / Ensino Superior",
+    "status_dados": "validado",
+    "edital_referencia": "Metodologia Estudo Livre — Meu Ciclo (sem dependência de edital)",
+    "ultima_atualizacao": "2026-12-29",
+    "horas_sugeridas_dia": 2,
+    "dias_sugeridos_semana": 5,
+    "seo_title": "Ciclo de Estudos para Graduação e Faculdade (Estudo Livre) | Meu Ciclo",
+    "seo_description": "Abandone as maratonas de véspera de prova na faculdade. Monte um ciclo de estudos universitário com Estudo Livre, blocos 52/17 e revisão espaçada.",
+    "h1": "Ciclo de Estudos para Graduação e Faculdade",
+    "subtitulo": "Substitua o estudo de véspera por uma rotina sustentável ao longo do semestre. Cadastre suas disciplinas da faculdade no modo Estudo Livre e consolide o conteúdo até as provas finais.",
+    "disciplinas_base": [],
+    "pilares": [
+      "Cadastro livre das disciplinas do semestre sem depender de edital de concurso",
+      "Revisões espaçadas (D+1, D+7, D+15, D+30) que evitam o esquecimento antes da P1 e P2",
+      "Timer nativo com 3 sons neurais (40 Hz binaural, Ruído Branco e Ruído Marrom) para leitura densa"
+    ],
+    "faqs": [
+      {
+        "q": "Preciso estar estudando para concurso para usar o Meu Ciclo na faculdade?",
+        "a": "Não. O módulo Estudo Livre foi criado justamente para universitários, estudantes do ensino médio e quem organiza disciplinas avulsas sem vínculo a edital."
+      },
+      {
+        "q": "Como organizar várias matérias do semestre no ciclo de estudos?",
+        "a": "Cadastre as disciplinas em curso e distribua blocos de 25 ou 52 minutos intercalando matérias teóricas e práticas. Ao registrar cada sessão, o app agenda suas revisões automaticamente."
+      }
+    ],
+    "relacionados": [
+      {
+        "titulo": "Ciclo de Estudos com 2h Líquidas por Dia",
+        "url": "/ciclo/rotina-2h-liquidas",
+        "tag": "Rotina"
+      },
+      {
+        "titulo": "Ciclo de Estudos — Certificações Financeiras",
+        "url": "/ciclo/certificacoes-financeiras",
+        "tag": "Ciclo"
+      },
+      {
+        "titulo": "Artigo: O perigo de terceirizar a mente para a IA",
+        "url": "/artigos/terceirizar-mente-inteligencia-artificial",
+        "tag": "Artigo"
+      },
+      {
+        "titulo": "Artigo: O perigo de estudar baseado em palpites",
+        "url": "/artigos/perigo-estudar-baseado-em-palpites",
+        "tag": "Artigo"
+      }
+    ]
+  },
+  {
+    "slug": "certificacoes-financeiras",
+    "titulo": "Ciclo de Estudos para Certificações Financeiras",
+    "nome_curto": "Certificações Financeiras",
+    "categoria": "Estudo Livre / Mercado Financeiro",
+    "status_dados": "validado",
+    "edital_referencia": "Metodologia Estudo Livre — Meu Ciclo (preparação por módulos e prática ativa)",
+    "ultima_atualizacao": "2026-12-29",
+    "horas_sugeridas_dia": 2,
+    "dias_sugeridos_semana": 5,
+    "seo_title": "Ciclo de Estudos para Certificações Financeiras | Meu Ciclo",
+    "seo_description": "Organize seu ciclo de estudos para certificações do mercado financeiro conciliando trabalho e prática ativa de questões com revisão espaçada.",
+    "h1": "Ciclo de Estudos para Certificações Financeiras",
+    "subtitulo": "Estruture sua preparação para certificações do mercado financeiro com metas líquidas realistas para quem trabalha em horário comercial e precisa de retenção prática.",
+    "disciplinas_base": [],
+    "pilares": [
+      "Rotina desenhada para quem trabalha 8h/dia usando o orçamento realista de 24h (Tempo & Meta)",
+      "Intercalação entre teoria regulatória, produtos financeiros e baterias cronometradas de questões",
+      "Diagnóstico de Pareto 80/20 para atacar os módulos onde você concentra mais erros"
+    ],
+    "faqs": [
+      {
+        "q": "Quantas horas por dia preciso para conciliar trabalho e certificação financeira?",
+        "a": "Com 1,5h a 2h líquidas bem executadas (5 dias por semana), você soma de 7,5h a 10h líquidas semanais consistentes — muito superior a estudar apenas na véspera."
+      },
+      {
+        "q": "Como acompanhar meu desempenho em simulados de certificação?",
+        "a": "Você resolve as questões na sua plataforma de preferência e registra os resultados no Meu Ciclo para visualizar taxa de acertos, linha de corte e ritmo em minutos por questão."
+      }
+    ],
+    "relacionados": [
+      {
+        "titulo": "Edital Verticalizado — Banco do Brasil (Escriturário)",
+        "url": "/editais/banco-do-brasil-escriturario",
+        "tag": "Edital"
+      },
+      {
+        "titulo": "Edital Verticalizado — Caixa (Técnico Bancário)",
+        "url": "/editais/caixa-economica-tecnico-bancario",
+        "tag": "Edital"
+      },
+      {
+        "titulo": "Edital Verticalizado — Banco Central (Analista)",
+        "url": "/editais/bacen-analista",
+        "tag": "Edital"
+      },
+      {
+        "titulo": "Ciclo de Estudos com 2h Líquidas por Dia",
+        "url": "/ciclo/rotina-2h-liquidas",
+        "tag": "Rotina"
+      }
+    ]
+  },
+  {
+    "slug": "rotina-2h-liquidas",
+    "titulo": "Ciclo de Estudos com 2h Líquidas por Dia",
+    "nome_curto": "Rotina de 2h Líquidas/Dia",
+    "categoria": "Rotina & Produtividade",
+    "status_dados": "validado",
+    "edital_referencia": "Engenharia de Rotina 24h — Metodologia Meu Ciclo",
+    "ultima_atualizacao": "2026-12-29",
+    "horas_sugeridas_dia": 2,
+    "dias_sugeridos_semana": 5,
+    "seo_title": "Ciclo de Estudos com 2h Líquidas por Dia: Como Render Mais | Meu Ciclo",
+    "seo_description": "Descubra como montar um ciclo de estudos de alta performance com 2 horas líquidas por dia para quem trabalha e precisa de constância sem burnout.",
+    "h1": "Ciclo de Estudos com 2h Líquidas por Dia",
+    "subtitulo": "Trabalha em tempo integral ou tem rotina apertada? Veja como transformar 2 horas líquidas diárias (10h a 14h/semana) em progresso contínuo com blocos cronometrados e revisão espaçada.",
+    "disciplinas_base": [],
+    "pilares": [
+      "2 blocos de 52/17 (1h44 líquidas + revisão curta) ou 4 blocos Pomodoro de 25/5 (1h40 líquidas + questões)",
+      "Dias de repouso configuráveis (sábado/domingo) sem zerar sua ofensiva de constância",
+      "Foco cirúrgico nos tópicos pendentes do edital e no Pareto 80/20 de erros"
+    ],
+    "faqs": [
+      {
+        "q": "É possível ser aprovado estudando apenas 2 horas líquidas por dia?",
+        "a": "Sim, desde que sejam 2 horas verdadeiramente líquidas (cronometradas, sem celular e com prática de resgate), mantidas com constância semanal. Em 1 ano, 10h líquidas/semana representam mais de 500 horas reais de estudo."
+      },
+      {
+        "q": "Quantas matérias devo colocar em uma sessão de 2 horas líquidas?",
+        "a": "O ideal é intercalar 2 disciplinas por dia (cerca de 50 a 60 minutos cada), evitando a fadiga da repetição concentrada e fortalecendo a recuperação ativa na memória."
+      }
+    ],
+    "relacionados": [
+      {
+        "titulo": "Ciclo de Estudos com 4h Líquidas por Dia",
+        "url": "/ciclo/rotina-4h-liquidas",
+        "tag": "Rotina"
+      },
+      {
+        "titulo": "Ciclo de Estudos — Graduação e Faculdade",
+        "url": "/ciclo/graduacao-faculdade",
+        "tag": "Ciclo"
+      },
+      {
+        "titulo": "Edital Verticalizado — INSS (Técnico)",
+        "url": "/editais/inss-tecnico-seguro-social",
+        "tag": "Edital"
+      },
+      {
+        "titulo": "Artigo: O perigo de estudar baseado em palpites",
+        "url": "/artigos/perigo-estudar-baseado-em-palpites",
+        "tag": "Artigo"
+      }
+    ]
+  },
+  {
+    "slug": "rotina-4h-liquidas",
+    "titulo": "Ciclo de Estudos com 4h Líquidas por Dia",
+    "nome_curto": "Rotina de 4h Líquidas/Dia",
+    "categoria": "Rotina & Alta Performance",
+    "status_dados": "validado",
+    "edital_referencia": "Engenharia de Rotina 24h — Metodologia Meu Ciclo",
+    "ultima_atualizacao": "2026-12-29",
+    "horas_sugeridas_dia": 4,
+    "dias_sugeridos_semana": 6,
+    "seo_title": "Ciclo de Estudos com 4h Líquidas por Dia: Estrutura Completa | Meu Ciclo",
+    "seo_description": "Aprenda a distribuir 4 horas líquidas por dia em um ciclo de estudos equilibrado com blocos 52/17, questões cronometradas e revisão espaçada.",
+    "h1": "Ciclo de Estudos com 4h Líquidas por Dia",
+    "subtitulo": "Com 4 horas líquidas diárias (20h a 24h/semana), você acelera a cobertura de editais extensos mantendo pausas estratégicas e revisões em dia para não acumular pendências.",
+    "disciplinas_base": [],
+    "pilares": [
+      "4 blocos de 52 minutos com pausas de 17 minutos (3h28 líquidas) + 30 min de revisões diárias",
+      "Intercalação de 3 a 4 disciplinas diferentes por dia para maximizar a consolidação neural",
+      "Reserva semanal obrigatória para simulados e auditoria do ritmo (meta de 2 min por questão)"
+    ],
+    "faqs": [
+      {
+        "q": "Como dividir 4 horas líquidas entre teoria, revisão e questões?",
+        "a": "Uma distribuição equilibrada inicia o dia com 30 a 45 minutos de revisões agendadas (D+1/D+7/D+15), segue com 2 a 3 blocos de avanço em teoria/edital e finaliza cada bloco com baterias de questões para prática de resgate."
+      },
+      {
+        "q": "Estudar 4 horas líquidas exige ficar 4 horas direto sem parar?",
+        "a": "Não. Horas líquidas medem apenas o tempo real focado no cronômetro. Usando a Regra 52/17, 4 blocos de foco com pausas restauradoras ocupam cerca de 4h30 a 5h de relógio com retenção muito maior."
+      }
+    ],
+    "relacionados": [
+      {
+        "titulo": "Ciclo de Estudos com 2h Líquidas por Dia",
+        "url": "/ciclo/rotina-2h-liquidas",
+        "tag": "Rotina"
+      },
+      {
+        "titulo": "Edital Verticalizado — PF (Agente)",
+        "url": "/editais/policia-federal-agente",
+        "tag": "Edital"
+      },
+      {
+        "titulo": "Edital Verticalizado — Receita Federal (Auditor-Fiscal)",
+        "url": "/editais/receita-federal-auditor-fiscal",
+        "tag": "Edital"
+      },
+      {
+        "titulo": "Artigo: Por que releitura e marca-texto sabotam o estudo",
+        "url": "/artigos/releitura-marca-texto-sabotando-estudos",
+        "tag": "Artigo"
+      }
+    ]
+  }
+]

@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-61Q5XTYCMX"></script>
+  <script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-61Q5XTYCMX');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ciclo de Estudos para o PISM (UFJF): Módulos I, II e III | Meu Ciclo</title>
+  <meta name="description" content="Organize seu ciclo de estudos para o PISM da UFJF com as disciplinas oficiais dos Módulos I, II e III, revisão espaçada e controle de horas líquidas.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://meuciclo.app.br/ciclo/pism-ufjf">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://meuciclo.app.br/ciclo/pism-ufjf">
+  <meta property="og:title" content="Ciclo de Estudos para o PISM (UFJF): Módulos I, II e III | Meu Ciclo">
+  <meta property="og:description" content="Organize seu ciclo de estudos para o PISM da UFJF com as disciplinas oficiais dos Módulos I, II e III, revisão espaçada e controle de horas líquidas.">
+  <meta property="og:image" content="https://meuciclo.app.br/images/ciclo-app-real.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0B192C">
+
+  <!-- Favicon & Web Manifest -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Structured Data: BreadcrumbList + FAQPage -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://meuciclo.app.br/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ciclos & Rotinas",
+          "item": "https://meuciclo.app.br/ciclo/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "PISM (UFJF)",
+          "item": "https://meuciclo.app.br/ciclo/pism-ufjf"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Como conciliar o colégio com o ciclo de estudos para o PISM UFJF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use o módulo Tempo & Meta para descontar o horário das aulas, sono e deslocamento, reservando blocos realistas de 2h líquidas/dia (como 2 blocos de 52/17) sem sacrificar os dias de descanso."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O Meu Ciclo já traz os três módulos do PISM UFJF cadastrados?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. O catálogo do aplicativo inclui os programas dos Módulos I, II e III do PISM UFJF prontos para acompanhamento tópico por tópico."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/seo-pages.css">
+</head>
+<body>
+  <!-- Header Nav -->
+  <header class="header-nav">
+    <div class="nav-container">
+      <a href="/" class="brand-logo" aria-label="Página inicial Meu Ciclo">
+        <svg class="brand-icon-svg" viewBox="0 0 100 100" fill="none">
+          <rect width="100" height="100" rx="20" fill="#0E213D"/>
+          <path d="M 50 16 A 34 34 0 1 1 20 62" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+          <polygon points="50,4 66,22 44,28" fill="#FFFFFF"/>
+          <rect x="42" y="38" width="16" height="24" fill="#FFFFFF"/>
+          <path d="M 42 56 L 50 50 L 58 56 L 58 64 L 50 58 L 42 64 Z" fill="#C59B27"/>
+        </svg>
+        <span>Meu Ciclo</span>
+      </a>
+
+      <nav aria-label="Navegação Principal">
+        <ul class="nav-menu">
+          <li class="nav-dropdown" id="nav-dropdown-func">
+            <button type="button" class="nav-link nav-dropdown-btn" id="btn-dropdown-func" aria-expanded="false" aria-haspopup="true" aria-controls="dropdown-func-menu">
+              <span>Funcionalidades</span>
+              <svg class="dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <ul class="dropdown-menu" id="dropdown-func-menu" role="menu" aria-labelledby="btn-dropdown-func">
+              <li role="none"><a href="/#tempo-meta" class="dropdown-item" role="menuitem">Tempo &amp; Meta</a></li>
+              <li role="none"><a href="/editais/" class="dropdown-item" role="menuitem">Editais Verticalizados</a></li>
+              <li role="none"><a href="/ciclo/" class="dropdown-item" role="menuitem">Ciclo &amp; Rotinas</a></li>
+              <li role="none"><a href="/taf/" class="dropdown-item" role="menuitem">Treino &amp; Índices TAF</a></li>
+              <li role="none"><a href="/#questoes" class="dropdown-item" role="menuitem">Questões &amp; Simulados</a></li>
+            </ul>
+          </li>
+          <li><a href="/#planos" class="nav-link">Planos</a></li>
+          <li><a href="/artigos/" class="nav-link">Artigos</a></li>
+          <li>
+            <a href="/concursos" class="nav-link" title="Hub Radar de Concursos e Provas (72h)">
+              <span>Radar 72h</span>
+              <span class="nav-pill-radar">NOVO</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="nav-divider"></div>
+
+      <div class="nav-actions">
+        <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" class="btn btn-gold btn-play" data-play-url="https://play.google.com/store/apps/details?id=com.meuciclo.app">
+          Começar 7 Dias Grátis
+        </a>
+        <button id="apple-menu-toggle" class="apple-menu-btn" aria-label="Abrir Menu de Navegação" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-menu-overlay" class="mobile-menu-overlay" aria-hidden="true">
+    <ul class="mobile-nav-list">
+      <li class="mobile-accordion-item" id="mobile-accordion-item">
+        <button type="button" class="mobile-accordion-btn" id="mobile-accordion-func" aria-expanded="false" aria-controls="mobile-func-submenu">
+          <span>Funcionalidades &amp; Guias</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <ul class="mobile-submenu" id="mobile-func-submenu">
+          <li><a href="/#tempo-meta" class="mobile-menu-link mobile-sublink">Tempo &amp; Meta</a></li>
+          <li><a href="/editais/" class="mobile-menu-link mobile-sublink">Editais Verticalizados</a></li>
+          <li><a href="/ciclo/" class="mobile-menu-link mobile-sublink">Ciclo &amp; Rotinas</a></li>
+          <li><a href="/taf/" class="mobile-menu-link mobile-sublink">Treino &amp; Índices TAF</a></li>
+          <li><a href="/#questoes" class="mobile-menu-link mobile-sublink">Questões &amp; Simulados</a></li>
+        </ul>
+      </li>
+      <li><a href="/#planos" class="mobile-menu-link">Planos</a></li>
+      <li><a href="/artigos/" class="mobile-menu-link">Artigos</a></li>
+      <li><a href="/concursos" class="mobile-menu-link">Radar Concursos &amp; Provas (72h)</a></li>
+    </ul>
+    <div style="margin-top: auto; padding-top: 1.25rem; text-align: center;">
+      <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" class="btn btn-gold btn-play" data-play-url="https://play.google.com/store/apps/details?id=com.meuciclo.app" style="width: 100%; height: 50px;">
+        COMEÇAR 7 DIAS GRÁTIS
+      </a>
+    </div>
+  </div>
+
+  <section class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">&larr; Início</a>
+        <span>/</span>
+        <a href="/ciclo/">Ciclos &amp; Rotinas</a>
+        <span>/</span>
+        <span class="active">PISM (UFJF)</span>
+      </nav>
+      <div class="section-tag section-tag-gold">CICLO DE ESTUDOS &bull; Vestibular Seriado</div>
+      <h1>Ciclo de Estudos para o PISM (UFJF)</h1>
+      <p class="lead-text">Prepare-se ao longo do Ensino Médio com constância nos Módulos I, II e III do PISM da UFJF, integrando revisão espaçada e prática ativa sem sobrecarregar sua rotina escolar.</p>
+      <div class="meta-strip">
+        <span class="meta-pill validado">Metodologia & Dados Validados</span>
+        <span class="meta-pill">Referência: Programa Oficial PISM UFJF — Módulos I, II e III (catálogo oficial Meu Ciclo)</span>
+        <span class="meta-pill">Atualizado em 29/12/2026</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="main-content">
+    <div class="container content-stack">
+      
+      <section class="panel-card">
+        <h2>Pilares do Ciclo — PISM (UFJF)</h2>
+        <p class="panel-sub">Princípios práticos baseados em ciência da aprendizagem, intercalação e memória ativa.</p>
+        <ul class="pilares-list">
+          <li>Cobertura seriada alinhada aos conteúdos de cada ano do Ensino Médio (Módulos I, II e III)</li>
+          <li>Intercalação entre Exatas, Natureza e Humanas para elevar a retenção na memória de longo prazo</li>
+          <li>Revisões programadas para chegar em dezembro com toda a matéria do módulo ativa</li>
+        </ul>
+      </section>
+      
+      <section class="panel-card">
+        <h2>Áreas e Disciplinas de Referência</h2>
+        <p class="panel-sub">Estrutura consolidada a partir de Programa Oficial PISM UFJF — Módulos I, II e III (catálogo oficial Meu Ciclo).</p>
+        
+          <details class="disc-accordion" open>
+            <summary><span>Língua Portuguesa</span><span class="disc-badge">24 tópicos</span></summary>
+            <ul class="topic-list"><li class="topic-item"><span>• [HABILIDADES RELACIONADAS A TODOS OS CAMPOS DE ATUAÇÃO SOCIAL] 1 - Identificar o objetivo comunicativo dos gêneros de texto, reconhecendo seus aspectos funcional e discursivo</span></li><li class="topic-item"><span>• [HABILIDADES RELACIONADAS A TODOS OS CAMPOS DE ATUAÇÃO SOCIAL] 2 - Reconhecer, analisar e empregar recursos formais de coesão textual - lexical e referencial - em diferentes gêneros de texto</span></li><li class="topic-item"><span>• [HABILIDADES RELACIONADAS A TODOS OS CAMPOS DE ATUAÇÃO SOCIAL] 3 - Identificar tema, tese e argumentos em diferentes gêneros de texto</span></li><li class="topic-item"><span>• [HABILIDADES RELACIONADAS A TODOS OS CAMPOS DE ATUAÇÃO SOCIAL] 4 - Reconhecer, analisar e empregar diferentes recursos formais de inserção de discurso do outro, direto ou indireto: marcadores de tempo verbal, referenciação, etc</span></li><li class="topic-item"><span>• [HABILIDADES RELACIONADAS A TODOS OS CAMPOS DE ATUAÇÃO SOCIAL] 5 - Localizar informações explícitas e inferir as implícitas em diferentes gêneros de texto</span></li><li class="topic-item"><span>• [HABILIDADES RELACIONADAS A TODOS OS CAMPOS DE ATUAÇÃO SOCIAL] 6 - Relacionar o texto, tanto na produção como na leitura, com suas condições de produção e seu contexto sócio-histórico de circulação (leitor/audiência previstos, objetivos, pontos de vista e perspectivas, papel social do autor, época, gênero de texto, etc.), de forma a ampliar as possibilidades de construção de sentidos e de análise crítica e produzir textos adequados a diferentes situações</span></li><li class="topic-item"><span>• [HABILIDADES RELACIONADAS A TODOS OS CAMPOS DE ATUAÇÃO SOCIAL] 7 - Estabelecer relações entre as partes do texto, tanto na produção como na leitura, considerando a construção composicional e o estilo do gênero, usando/reconhecendo adequadamente elementos e recursos coesivos diversos que contribuam para a coerência, a continuidade do texto e sua progressão temática, e organizando informações, tendo em vista as condições de produção e as relações lógico-discursivas envolvidas</span></li><li class="topic-item"><span>• [HABILIDADES RELACIONADAS A TODOS OS CAMPOS DE ATUAÇÃO SOCIAL] 8 - Associar diferentes signos (verbais e visuais) para a construção de sentido dos textos, identificando relações de complementariedade ou especificação, por exemplo</span></li><li class="topic-item"><span>• [HABILIDADES RELACIONADAS A TODOS OS CAMPOS DE ATUAÇÃO SOCIAL] 9 - Comparar o tratamento dado pela gramática tradicional e pelas gramáticas de uso contemporâneas em relação a diferentes tópicos gramaticais, de forma a perceber as diferenças de abordagem e o fenômeno da variação linguística e analisar motivações que levam ao predomínio do ensino da norma padrão na escola</span></li><li class="topic-item"><span>• [HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “VIDA PESSOAL”] 10 - Compreender e produzir textos relatando vivências, experiências, tecendo análises críticas sobre a construção da própria identidade por meio do resgate de trajetórias, interesses, afinidades, antipatias e angústias e utilizando adequadamente recursos linguísticos mais formais ou informais, a depender do gênero de texto pretendido</span></li><li class="topic-item"><span>• [HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “VIDA PESSOAL”] 11 - Avaliar força e eficácia dos argumentos, para posicionar-se criticamente diante da questão discutida e/ou dos argumentos utilizados, recorrendo aos mecanismos linguísticos necessários</span></li><li class="topic-item"><span>• [HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “VIDA PESSOAL”] POSSIBILIDADES DE GÊNEROS DE TEXTO: relato pessoal, comentário, textos diversos com objetivo de apresentação - perfis variados de redes sociais, biodata, currículo web, entre outros</span></li><li class="topic-item"><span>• [HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “VIDA PÚBLICA”] 12 - Reconhecer e utilizar estratégias linguísticas para endossar, esclarecer ou contrapor pontos de vista, tais como referenciação, paráfrase, discurso direto e indireto</span></li><li class="topic-item"><span>• [HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “VIDA PÚBLICA”] 13 - Analisar os recursos verbais e não verbais de textos que caracterizam práticas não institucionalizadas de participação social (em especial, as vinculadas a manifestações artísticas, produções culturais, intervenções urbanas e outras formas de expressão típicas das culturas juvenis), identificando a problemática exposta e/ou a reflexão proposta, bem como os efeitos de sentido produzidos pelos recursos utilizados</span></li><li class="topic-item"><span>• [HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “VIDA PÚBLICA”] POSSIBILIDADES DE GÊNEROS DE TEXTO: debate, assembleia, fórum de discussão, propaganda política, manifesto, postagem em redes sociais, charge, meme, letra de músicas, slam, entre outros</span></li><li class="topic-item"><span>• [HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “JORNALÍSTICO-MIDIÁTICO”] 14 - Reconhecer, a partir da análise de recursos multissemióticos, bem como da estrutura organizacional do gênero em questão, o objetivo comunicativo de textos que circulam no campo jornalístico-midiático, fazendo uma leitura crítica</span></li><li class="topic-item"><span>• [HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “JORNALÍSTICO-MIDIÁTICO”] 15 - Reconhecer e avaliar, em textos noticiosos, o recorte feito e os efeitos de sentido provocados pelas escolhas linguísticas do autor, especialmente na comparação de relatos sobre um mesmo fato em diferentes fontes</span></li><li class="topic-item"><span>• [HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “JORNALÍSTICO-MIDIÁTICO”] POSSIBILIDADES DE GÊNEROS DE TEXTO: notícia, foto denúncia, fotorreportagem, reportagem multimidiática, crítica da mídia, cartaz, folheto, anúncio, propaganda em diferentes mídias, spot, jingle, entre outros</span></li><li class="topic-item"><span>• [HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “ESTUDO E PESQUISA”] 16 - Reconhecer e analisar o contexto de produção e de circulação de textos vinculados às práticas de estudo e pesquisa</span></li><li class="topic-item"><span>• [HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “ESTUDO E PESQUISA”] 17 - Reconhecer e empregar procedimentos típicos do uso de informações na produção e divulgação de pesquisa: seleção e comparação de informações e de dados, hierarquização de informações, sínteses, esquemas, entre outros</span></li><li class="topic-item"><span>• [HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “ESTUDO E PESQUISA”] POSSIBILIDADES DE GÊNEROS DE TEXTO: notícia de divulgação científica, verbete, infográfico, esquema, resumo, apresentação oral, texto didático, vlogs</span></li><li class="topic-item"><span>• [HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “ARTÍSTICO-LITERÁRIO”] 18 - Reconhecer efeitos de sentido decorrentes do uso de figuras de linguagem e outros recursos linguísticos expressivos em diferentes gêneros de texto que circulam no meio artístico-cultural</span></li><li class="topic-item"><span>• [HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “ARTÍSTICO-LITERÁRIO”] 19 - Apreciar esteticamente diversas manifestações artísticas e culturais, levando em conta não só o contexto de recepção e circulação, como também de produção dessas obras, posicionando-se criticamente diante delas</span></li><li class="topic-item"><span>• [HABILIDADES ESPECÍFICAS - CAMPOS DE ATUAÇÃO SOCIAL “ARTÍSTICO-LITERÁRIO”] POSSIBILIDADES DE GÊNEROS DE TEXTO: charge, tirinha, poema lírico, crônica poética, crônica lírica, crônica de humor, contos realistas, minicontos, macrocontos, nanocontos, pintura, peça publicitária, canção, biografia, dentre outros</span></li></ul>
+          </details>
+          <details class="disc-accordion">
+            <summary><span>Geografia</span><span class="disc-badge">24 tópicos</span></summary>
+            <ul class="topic-list"><li class="topic-item"><span>• [Espaço e representação] Localização, Orientação, Projeções Cartográficas, Novas Tecnologias, e suas aplicabilidades — Descritores: Utilizar as linguagens cartográfica, gráfica e iconográfica, diferentes gêneros textuais e tecnologias digitais de informação e comunicação de forma crítica, significativa, reflexiva e ética nas diversas práticas sociais, incluindo as escolares, para se comunicar, acessar e difundir informações, produzir conhecimentos, resolver problemas e exercer protagonismo e autoria na vida pessoal e coletiva</span></li><li class="topic-item"><span>• Identificar e discutir os múltiplos aspectos da representação cartográfica em diferentes circunstâncias e contextos históricos e/ou geográficos e seus efeitos, levando em consideração, as transformações técnicas, tecnológicas e informacionais</span></li><li class="topic-item"><span>• Analisar a ocupação humana e a produção do espaço em diferentes tempos, aplicando os princípios de localização, distribuição, ordem, extensão, conexão, arranjos, casualidade, entre outros que contribuem para o raciocínio geográfico</span></li><li class="topic-item"><span>• [Espaço e representação] Cartografia e política — Descritores: Comparar e avaliar cartograficamente os processos de ocupação do espaço e a formação de territórios, territorialidades e fronteiras, identificando o papel de diferentes agentes</span></li><li class="topic-item"><span>• [Natureza e tecnologias] Estrutura geológica, pedologia, formas do relevo e formas de exploração — Descritores: Identificar, analisar e comparar diferentes fontes e narrativas expressas em diversas linguagens, com vistas à compreensão de ideias filosóficas e de processos e eventos históricos, geográficos, políticos, econômicos, sociais, ambientais e culturais</span></li><li class="topic-item"><span>• Identificar e discutir as transformações nas paisagens da Terra, em tempos diversos, a partir da associação das forças naturais e ações humanas; compreender o processo de formação dos solos; identificar e analisar as atividades econômicas relacionadas aos diferentes tipos de solos</span></li><li class="topic-item"><span>• Relacionar as dinâmicas da natureza (clima, relevo, vegetação, hidrografia) e suas relações com as transformações humanas do espaço geográfico; reconhecer diferentes formas de intervenção humana no ambiente</span></li><li class="topic-item"><span>• [Natureza e tecnologias] Classificação climática e suas aplicabilidades — Descritores: Identificar, analisar e comparar diferentes fontes e narrativas expressas em diversas linguagens, com vistas à compreensão de ideias filosóficas e de processos e eventos históricos, geográficos, políticos, econômicos, sociais, ambientais e culturais</span></li><li class="topic-item"><span>• Compreender os fundamentos da climatologia geográfica considerando o clima como instrumento de investigação do espaço geográfico em escala local, regional e global; analisar os atributos climáticos e a situação geral da atmosfera, sua integração geoambiental, geoeconômica e suas modificações</span></li><li class="topic-item"><span>• [Natureza e tecnologias] Os domínios morfoclimáticos brasileiros e do mundo e o patrimônio ambiental — Descritores: Identificar, analisar e comparar diferentes fontes e narrativas expressas em diversas linguagens, com vistas à compreensão de ideias filosóficas e de processos e eventos históricos, geográficos, políticos, econômicos, sociais, ambientais e culturais</span></li><li class="topic-item"><span>• Identificar e discutir as características climáticas dos territórios brasileiro e mundial tendo em vista a interferência das relações socioespaciais na variabilidade climática e os condicionantes geoecológicos e urbanos nos estudos do clima aprimorando o conhecimento dos fenômenos meteorológicos e climáticos que ocorrem no Brasil e suas relações com os climas regionais</span></li><li class="topic-item"><span>• [Natureza e tecnologias (Continuação)] Os domínios naturais e seus recursos hídricos, em escala global, nacional e regional, e as atividades socioeconômicas — Descritores: Analisar e avaliar criticamente os impactos econômicos e socioambientais de cadeias produtivas ligadas à exploração de recursos naturais e às atividades agropecuárias em diferentes ambientes e escalas de análise, considerando o modo de vida das populações locais – entre elas as indígenas, quilombolas e demais comunidades tradicionais –, suas práticas agroextrativistas e o compromisso com a sustentabilidade Identificar, analisar e avaliar as paisagens vegetais e os recursos hídricos, no Brasil e no Mundo, a variabilidade da biodiversidade e as ações socioeconômicas nesses ambientes</span></li><li class="topic-item"><span>• Analisar os impactos socioambientais decorrentes de práticas de instituições governamentais, de empresas e de indivíduos, discutindo a origem dessas práticas e promovendo aquelas que favoreçam a consciência ética socioambiental e o consumo responsável</span></li><li class="topic-item"><span>• Analisar os recursos hídricos fronteiriços, as gestões políticas sobre eles e possíveis conflitos</span></li><li class="topic-item"><span>• [Natureza e tecnologias (Continuação)] A interpretação das representações gráficas e cartográficas dos domínios naturais e suas tecnologias em distintas escalas geográficas — Descritores: Utilizar as linguagens cartográfica, gráfica e iconográfica, diferentes gêneros textuais e tecnologias digitais de informação e comunicação de forma crítica, significativa, reflexiva e ética nas diversas práticas sociais, incluindo as escolares, para se comunicar, acessar e difundir informações, produzir conhecimentos, resolver problemas e exercer protagonismo e autoria na vida pessoal e coletiva</span></li><li class="topic-item"><span>• [Fontes de energia e a sociedade] As diferentes possibilidades de obtenção de energia e suas implicações — Descritores: Contextualizar, comparar e avaliar os impactos de diferentes modelos socioeconômicos no uso dos recursos naturais e na promoção da sustentabilidade econômica e socioambiental do planeta (como a adoção dos sistemas da agrobiodiversidade e agroflorestal por diferentes comunidades, entre outros)</span></li><li class="topic-item"><span>• Identificar, analisar e avaliar as diferentes formas de obtenção de energia para a vida no Planeta, as tradicionais, as modernas e as alternativas, contextualizando-as socioeconomicamente; comparar e avaliar os impactos dos diferentes possíveis modelos do uso dos recursos naturais para obtenção de energia, debatendo a sustentabilidade econômica e socioambiental</span></li><li class="topic-item"><span>• [Fontes de energia e a sociedade] A interpretação das representações gráficas e cartográficas dos domínios naturais e suas tecnologias em distintas escalas geográficas — Descritores: Utilizar as linguagens cartográfica, gráfica e iconográfica, diferentes gêneros textuais e tecnologias digitais de informação e comunicação de forma crítica, significativa, reflexiva e ética nas diversas práticas sociais, incluindo as escolares, para se comunicar, acessar e difundir informações, produzir conhecimentos, resolver problemas e exercer protagonismo e autoria na vida pessoal e coletiva</span></li><li class="topic-item"><span>• [Meio ambiente] A globalização dos impactos ambientais — Descritores: Contextualizar, comparar e avaliar os impactos de diferentes modelos socioeconômicos no uso dos recursos naturais e na promoção da sustentabilidade econômica e socioambiental do planeta (como a adoção dos sistemas da agrobiodiversidade e agroflorestal por diferentes comunidades, entre outros)</span></li><li class="topic-item"><span>• Relacionar as mudanças ambientais globais aos impactos ambientais locais; contextualizar, comparar e avaliar os impactos de diferentes modelos socioeconômicos no uso do patrimônio ambiental e na promoção da sustentabilidade econômica e socioambiental do planeta</span></li><li class="topic-item"><span>• Discutir o papel dos organismos e conferências internacionais no contexto do Meio Ambiente, em diferentes escalas</span></li><li class="topic-item"><span>• [Meio ambiente] Impactos ambientais – Exploração, Preservação e Desenvolvimento — Descritores: Analisar e avaliar criticamente os impactos econômicos e socioambientais de cadeias produtivas ligadas à exploração dos bens naturais e às atividades industriais e agropecuárias em diferentes ambientes e escalas de análise, considerando o modo de vida das populações locais – entre elas as indígenas, quilombolas e demais comunidades tradicionais –, suas práticas agroextrativistas e o compromisso com a sustentabilidade</span></li><li class="topic-item"><span>• [Meio ambiente] Políticas ambientais no Brasil — Descritores: Analisar e discutir as conferências globais de meio ambiente e suas repercussões no Brasil</span></li><li class="topic-item"><span>• [Meio ambiente] A interpretação das representações gráficas e cartográficas relativas à problemática ambiental em distintas escalas geográficas — Descritores: Utilizar as linguagens cartográfica, gráfica e iconográfica, diferentes gêneros textuais e tecnologias digitais de informação e comunicação de forma crítica, significativa, reflexiva e ética nas diversas práticas sociais, incluindo as escolares, para se comunicar, acessar e difundir informações, produzir conhecimentos, resolver problemas e exercer protagonismo e autoria na vida pessoal e coletiva</span></li></ul>
+          </details>
+          <details class="disc-accordion">
+            <summary><span>Matemática</span><span class="disc-badge">14 tópicos</span></summary>
+            <ul class="topic-list"><li class="topic-item"><span>• [Álgebra] Conjuntos numéricos — Descritores: Reconhecer os conjuntos numéricos naturais, inteiros, racionais, irracionais e reais, suas propriedades e representações</span></li><li class="topic-item"><span>• Operar com diversos conjuntos numéricos e seus subconjuntos</span></li><li class="topic-item"><span>• Compreender a reta real como representação geométrica dos números reais</span></li><li class="topic-item"><span>• [Álgebra (Continuação)] Estudo geral das funções: gráfico de uma função; crescimento e decrescimento de uma função; estudo do sinal de uma função; extremos de uma função Função constante Função afim Função quadrática Função exponencial Razão e proporção — Descritores: Interpretar criticamente situações econômicas, sociais e fatos relativos às Ciências da Natureza que envolvam a variação de grandezas, pela análise dos gráficos das funções representadas e das taxas de variação</span></li><li class="topic-item"><span>• Construir modelos matemáticos empregando as funções polinomiais afim e quadrática, para resolver problemas em contextos diversos</span></li><li class="topic-item"><span>• Resolver problemas com funções exponenciais nas quais seja necessário compreender e interpretar a variação das grandezas envolvidas, em contextos como o da matemática financeira, crescimento populacional, meia vida, desenvolvimento de cultura de bactérias, curvas de aprendizagem, etc. Analisar e estabelecer relações entre as representações de funções afins, quadráticas e exponencial expressas em tabelas e em plano cartesiano, para identificar as características fundamentais (domínio, contradomínio, imagem (utilizando, se necessário, a linguagem e operações de conjuntos), crescimento, raízes, estudo do sinal, etc.) de cada função</span></li><li class="topic-item"><span>• Resolver problemas que envolvem grandezas determinadas pela razão ou pelo produto de outras (velocidade, densidade demográfica, energia elétrica etc.), destacando, conforme o caso, a noção de proporcionalidade - direta ou inversa - e as funções associadas a essas grandezas</span></li><li class="topic-item"><span>• [Álgebra (Continuação)] Estudo geral das funções: gráfico de uma função; crescimento e decrescimento de uma função; estudo do sinal de uma função; extremos de uma função Função constante Função afim Função quadrática Função exponencial Razão e proporção — Descritores: Converter representações algébricas de funções polinomiais afim em representações geométricas no plano cartesiano, distinguindo os casos nos quais o comportamento é proporcional</span></li><li class="topic-item"><span>• Converter representações algébricas de funções polinomiais quadráticas em representações geométricas no plano cartesiano, distinguindo os casos nos quais uma variável for diretamente proporcional ao quadrado da outra</span></li><li class="topic-item"><span>• Analisar funções definidas por uma ou mais sentenças (tabela do Imposto de Renda, contas de luz, água, gás etc.), em suas representações algébrica ou gráfica, identificando domínios de validade, imagem, crescimento e decrescimento</span></li><li class="topic-item"><span>• Analisar e resolver problemas envolvendo pontos de máximo ou de mínimo de funções quadráticas em contextos envolvendo superfícies, Matemática Financeira ou Cinemática, entre outros</span></li><li class="topic-item"><span>• [Geometria] Triângulos Polígonos Polígonos regulares Quadriláteros notáveis Congruência de triângulos Semelhança de triângulos Relações métricas e trigonométricas no triângulo retângulo Áreas de figuras planas — Descritores: Resolver problemas sobre ladrilhamento do plano, com o intuito de analisar os tipos ou composição de polígonos que podem ser utilizados em ladrilhamento</span></li><li class="topic-item"><span>• Aplicar as relações métricas e trigonométricas no triângulo retângulo ou as noções de congruência e semelhança, para resolver problemas que envolvem triângulos, em variados contextos</span></li><li class="topic-item"><span>• Empregar diferentes métodos para a obtenção da medida da área de uma superfície (reconfigurações, aproximação por cortes etc.) e deduzir expressões de cálculo para aplicá-las em situações reais (como o remanejamento e a distribuição de plantações, entre outros)</span></li></ul>
+          </details>
+          <details class="disc-accordion">
+            <summary><span>Química</span><span class="disc-badge">15 tópicos</span></summary>
+            <ul class="topic-list"><li class="topic-item"><span>• [Constituição e Propriedades da Matéria] História e Filosofia da Ciência — Descritores: Reconhecer a importância da história dos modelos atômicos, das descobertas do elétron e do núcleo atômico</span></li><li class="topic-item"><span>• [Constituição e Propriedades da Matéria] Simbologia do átomo e estrutura do átomo — Descritores: Compreender e saber representar os modelos atômicos de Dalton, Thomson e Rutherford</span></li><li class="topic-item"><span>• [Constituição e Propriedades da Matéria] Tabela periódica — Descritores: Correlacionar os números atômicos e as massas atômicas aos elementos químicos a partir das informações fornecidas dos nomes e símbolos dos elementos contidos na tabela periódica</span></li><li class="topic-item"><span>• [Constituição e Propriedades da Matéria] Constituição da matéria — Descritores: Identificar as estruturas de moléculas, íons e saber representar fórmulas químicas</span></li><li class="topic-item"><span>• [Constituição e Propriedades da Matéria] Interações entre as partículas — Descritores: Compreender e saber correlacionar as estruturas dos sólidos, líquidos e gases</span></li><li class="topic-item"><span>• [Constituição e Propriedades da Matéria] Características dos compostos inorgânicos — Descritores: Reconhecer metais, ligas metálicas, ácidos, bases de Arrhenius, óxidos, sais, e compreender a importância e uso desses materiais</span></li><li class="topic-item"><span>• [Constituição e Propriedades da Matéria] Ligações químicas — Descritores: Reconhecer os conceitos de valências, cátions, ânions, fórmulas moleculares e fórmulas estruturais</span></li><li class="topic-item"><span>• [Constituição e Propriedades da Matéria] Misturas e substâncias — Descritores: Reconhecer e diferenciar misturas e substâncias por meio de fórmulas moleculares, propriedades físicas e químicas</span></li><li class="topic-item"><span>• [Constituição e Propriedades da Matéria] Transformações físicas e químicas — Descritores: Compreender os processos de transformações químicas e físicas presentes no cotidiano e saber correlacioná-las com as interações intermoleculares</span></li><li class="topic-item"><span>• [Transformações da Matéria] Reações químicas — Descritores: Representar, por meio da equação química, as reações químicas presentes nos fenômenos do cotidiano (reação de neutralização e reações presentes em fenômenos ambientais que envolvem óxidos como a formação de chuva ácida)</span></li><li class="topic-item"><span>• [Transformações da Matéria] Modelos para transformações químicas — Descritores: Utilizar o modelo de Dalton para explicar a conservação do número de átomos em uma transformação química</span></li><li class="topic-item"><span>• Explicar a conservação da massa em uma transformação química utilizando o modelo de Dalton</span></li><li class="topic-item"><span>• [Química: Ambiente, Saúde e Vida] Composição do solo, da água e do ar — Descritores: Reconhecer como as substâncias e misturas presentes no solo, na água e no ar se correlacionam com questões ambientais</span></li><li class="topic-item"><span>• [Química: Ambiente, Saúde e Vida] Ciclo da água — Descritores: Explicar as implicações da intervenção humana no ciclo da água e, consequentemente, no meio ambiente e na sobrevivência dos seres vivos</span></li><li class="topic-item"><span>• [Química: Ambiente, Saúde e Vida] Tratamento da água — Descritores: Avaliar a importância do tratamento de água para a saúde humana Identificar os objetivos de operações (gradeamento, floculação, sedimentação e filtração) e processos (coagulação, desinfecção e fluoretação) do tratamento de água</span></li></ul>
+          </details>
+          <details class="disc-accordion">
+            <summary><span>Literaturas</span><span class="disc-badge">6 tópicos</span></summary>
+            <ul class="topic-list"><li class="topic-item"><span>• Gêneros de referência: Poema, Canção Popular, Conto, Crônica e outros gêneros em interface</span></li><li class="topic-item"><span>• A prosa contemporânea de autoria feminina</span></li><li class="topic-item"><span>• Poesia africana</span></li><li class="topic-item"><span>• Representações da negritude na poesia brasileira</span></li><li class="topic-item"><span>• Representações da pobreza na prosa brasileira</span></li><li class="topic-item"><span>• Autores/as sugeridos/as, dentre outros/as (em ordem alfabética): Ana Paula Tavares, Carolina Maria de Jesus, Geovani Martins, Castro Alves, Conceição Evaristo, Conceição Lima, Jarid Arraes, José Craveirinha, Noémia de Sousa, Paulina Chiziane</span></li></ul>
+          </details>
+          <details class="disc-accordion">
+            <summary><span>Biologia</span><span class="disc-badge">26 tópicos</span></summary>
+            <ul class="topic-list"><li class="topic-item"><span>• [Conhecimento e Ciência] – Diferentes formas de saber: o saber popular e o saber científico; – Ciências naturais e seus impactos na sociedade</span></li><li class="topic-item"><span>• Descritores: – Identificar os diferentes saberes na constituição do conhecimento; – Compreender o conhecimento científico como uma forma de produção do conhecimento; – Problematizar as ciências naturais como possibilidade de leitura do mundo, reconhecendo seus limites, vieses e contradições</span></li><li class="topic-item"><span>• Considerar as múltiplas relações entre ciência, tecnologia, sociedade e ambiente, reconhecendo os aspectos positivos e negativos advindos do desenvolvimento científico e tecnológico; – Elaborar estratégias de seleção de fontes confiáveis de informações</span></li><li class="topic-item"><span>• [Bioquímica e Célula] – Propriedades físico- químicas da água; – Propriedades bioquímicas de carboidratos, lipídeos, proteínas e ácidos nucleicos; – Características de vitaminas — Descritores: – Compreender o significado biológico das propriedades físico-químicas da água</span></li><li class="topic-item"><span>• Caracterizar funcionalmente os diferentes tipos de carboidratos, lipídios, proteínas e ácidos nucleicos</span></li><li class="topic-item"><span>• Identificar o papel das enzimas como catalisadores biológicos</span></li><li class="topic-item"><span>• Reconhecer a importância das vitaminas para os seres humanos</span></li><li class="topic-item"><span>• Analisar e avaliar situações que envolvam a aplicação e a associação de conhecimentos dos nutrientes à alimentação humana</span></li><li class="topic-item"><span>• [Características morfofuncionais e evolutivas das células] – Tipos básicos celulares; – Células animais e vegetais; – Membrana plasmática; – Citoesqueleto; – Principais organelas citoplasmáticas — Descritores: – Reconhecer as diferenças morfofuncionais e aspectos evolutivos das células procariontes e eucariontes</span></li><li class="topic-item"><span>• Diferenciar morfofisiologicamente as células vegetais das células animais</span></li><li class="topic-item"><span>• Reconhecer a composição e a organização da membrana plasmática, relacionando sua constituição às funções básicas que exerce na célula</span></li><li class="topic-item"><span>• Compreender os processos passivo e ativo de transporte de substâncias através da membrana plasmática e os transportes por meio de bolsas membranosas</span></li><li class="topic-item"><span>• Reconhecer a composição e função do citoesqueleto e relacioná-lo com diferentes tipos de movimento celulares</span></li><li class="topic-item"><span>• Identificar as características morfofuncionais dos ribossomos e retículo endoplasmático rugoso e relacioná-los à síntese de proteína</span></li><li class="topic-item"><span>• Identificar as características morfofuncionais do retículo endoplasmático liso e relacioná-lo à síntese de lipídios e à desintoxicação celular</span></li><li class="topic-item"><span>• Identificar as características morfofuncionais dos lisossomos e relacioná-los à digestão celular</span></li><li class="topic-item"><span>• Associar as características morfofuncionais do complexo de Golgi à secreção celular e relacioná- lo aos retículos endoplasmáticos liso e rugoso e lisossomos</span></li><li class="topic-item"><span>• Compreender a origem evolutiva de mitocôndrias e plastídeos e associar as características morfofuncionais destas organelas aos processos de transformação e armazenamento de energia</span></li><li class="topic-item"><span>• [Ciclo celular] – Divisão celular; – Núcleo celular</span></li><li class="topic-item"><span>• Descritores: – Reconhecer e caracterizar o núcleo celular e suas principais estruturas</span></li><li class="topic-item"><span>• Associar a composição e as funções dos ácidos nucleicos na transmissão de informação nos processos biológicos como duplicação, transcrição e tradução</span></li><li class="topic-item"><span>• Diferenciar os processos mitóticos e meióticos quanto às estratégias reprodutivas dos seres vivos, à quantidade de células resultantes do processo de divisão e à quantidade de cromossomos</span></li><li class="topic-item"><span>• Compreender a mitose e a meiose, relacionando-as com os tipos celulares onde ocorrem</span></li><li class="topic-item"><span>• [Histologia] – Características gerais dos tecidos dos seres humanos — Descritores: – Compreender a organização e o funcionamento dos tecidos biológicos</span></li><li class="topic-item"><span>• Compreender aspectos gerais do tecido epitelial, conjuntivo, muscular e nervoso dos seres humanos</span></li><li class="topic-item"><span>• Compreender a atuação dos neurotransmissores e sua relação com os efeitos do uso das drogas</span></li></ul>
+          </details>
+          <details class="disc-accordion">
+            <summary><span>Física</span><span class="disc-badge">29 tópicos</span></summary>
+            <ul class="topic-list"><li class="topic-item"><span>• [Movimento e equilíbrio] Grandezas escalares e vetoriais Descrição do movimento Movimento sob a ação da gravidade Forças Leis de Newton e suas aplicações Lei da gravitação Universal Leis de Kepler Momento de uma força (torque) Máquinas simples — Descritores: 1] Reconhecer e utilizar as grandezas escalares e vetoriais para descrever os movimentos dos corpos</span></li><li class="topic-item"><span>• [2] Definir e utilizar as velocidades e acelerações médias e instantâneas</span></li><li class="topic-item"><span>• [3] Interpretar dados e fazer previsões para os movimentos em uma ou duas dimensões</span></li><li class="topic-item"><span>• [4] Comparar a descrição do movimento dos corpos feita por diferentes referenciais inerciais</span></li><li class="topic-item"><span>• [5] Identificar diferentes tipos de forças</span></li><li class="topic-item"><span>• [6] Aplicar as leis de Newton para interpretar fenômenos envolvendo equilíbrio e movimento de partículas</span></li><li class="topic-item"><span>• [7] Definir o peso de uma partícula e a aceleração da gravidade (g)</span></li><li class="topic-item"><span>• [8] Utilizar as Leis de Kepler para descrever qualitativamente os movimentos de planetas e satélites</span></li><li class="topic-item"><span>• [9] Definir torque e utilizá-lo na interpretação de fenômenos mecânicos</span></li><li class="topic-item"><span>• [10] Reconhecer os diferentes tipos de máquinas simples e compreender suas aplicações em diferentes tarefas mecânicas cotidianas</span></li><li class="topic-item"><span>• [11] Analisar qualitativamente a lei da gravitação universal</span></li><li class="topic-item"><span>• [Leis de conservação da energia e do movimento linear] Trabalho e Potência Energia mecânica Conservação da energia Momento linear (quantidade de movimento) e sua conservação Colisões — Descritores: [12] Analisar e representar o trabalho de uma força constante e graficamente o trabalho de uma força variável</span></li><li class="topic-item"><span>• [13] Elaborar explicações, previsões e realizar cálculos utilizando trabalho e potência na interpretação de fenômenos mecânicos</span></li><li class="topic-item"><span>• [14] Definir a energia cinética e relacioná-la com o trabalho da força resultante</span></li><li class="topic-item"><span>• [15] Caracterizar forças conservativas e dissipativas e definir energia potencial em termos do trabalho das forças conservativas</span></li><li class="topic-item"><span>• [16] Definir energia cinética, potencial gravitacional e elástica, analisar e discutir os processos que envolvem essas energias</span></li><li class="topic-item"><span>• [17] Utilizar a Lei da conservação da energia para descrever fenômenos mecânicos</span></li><li class="topic-item"><span>• [18] Utilizar a lei da conservação do momento linear para descrever fenômenos mecânicos unidimensionais</span></li><li class="topic-item"><span>• [Oscilações] Movimento harmônico simples Ondas Fenômenos ondulatórios Ondas harmônicas numa corda Acústica — Descritores: [19] Reconhecer e interpretar os movimentos periódicos e as grandezas relacionadas</span></li><li class="topic-item"><span>• [20] Reconhecer as grandezas envolvidas no movimento harmônico simples desenvolvendo cálculos e reconhecendo aplicações práticas correlacionadas</span></li><li class="topic-item"><span>• [21] Identificar os diversos tipos de ondas e sua natureza</span></li><li class="topic-item"><span>• [22] Descrever a propagação de ondas e determinar a sua velocidade, período, frequência e amplitude</span></li><li class="topic-item"><span>• [23] Descrever a reflexão e refração das ondas e utilizar as suas leis para interpretar fenômenos</span></li><li class="topic-item"><span>• [24] Descrever qualitativamente a difração, interferência e a polarização de ondas</span></li><li class="topic-item"><span>• [25] Compreender o fenômeno da ressonância e suas aplicações</span></li><li class="topic-item"><span>• [26] Descrever o som e os fenômenos acústicos como eco, reverberação e batimento, além de analisar o funcionamento de equipamentos como o sonar, o aparelho de ultrassonografia e outras aplicações práticas</span></li><li class="topic-item"><span>• [27] Definir nível sonoro e as qualidades fisiológicas do som, além de utilizar esses conceitos para interpretar situações e fenômenos do cotidiano</span></li><li class="topic-item"><span>• [28] Analisar o efeito Doppler</span></li><li class="topic-item"><span>• [29] Identificar e analisar os conceitos e fenômenos físicos inerentes ao funcionamento de instrumentos musicais de sopro, percussão e de cordas</span></li></ul>
+          </details>
+          <details class="disc-accordion">
+            <summary><span>História</span><span class="disc-badge">42 tópicos</span></summary>
+            <ul class="topic-list"><li class="topic-item"><span>• [Tempo e Espaço Territórios e Fronteiras Indivíduo, Natureza, Sociedade, Cultura e Ética] 1</span></li><li class="topic-item"><span>• África Antiga e Antiguidade Clássica</span></li><li class="topic-item"><span>• Primeiros hominídeos - Desenvolvimento do gênero Homo (Homo habilis, homo erectus e homo sapiens) ao longo dos períodos Paleolítico e Neolítico; - Análise e compreensão dos vestígios paleontológicos deixados pelos primeiros hominídeos</span></li><li class="topic-item"><span>• Sociedades Africanas (Kush, Axum, Bantu e Berberes) - Papel das mulheres; - Instituições e organização social</span></li><li class="topic-item"><span>• Egito Antigo - Importância do rio Nilo para a organização social e econômica do Egito Antigo; - Relações do Egito Antigo com o restante da África; - Instituições políticas e organização social</span></li><li class="topic-item"><span>• Grécia e Roma Antigas - Regime democrático ateniense</span></li><li class="topic-item"><span>• Comparação do fenômeno da escravidão na Grécia, Roma e Egito antigos; - Instituições políticas da República Romana; - Direito Romano e seu legado para a contemporaneidade; - As diferenças da definição de cidadania na Grécia e Roma antigas e sua relação com a contemporaneidade — Descritores: Analisar objetos da cultura material e imaterial como suporte de conhecimentos, valores, crenças e práticas que singularizam diferentes sociedades inseridas no tempo e no espaço Identificar, contextualizar e criticar as tipologias evolutivas (como populações nômades e sedentárias, entre outras) e as oposições dicotômicas (cidade/ campo, cultura/natureza, civilizados/bárbaros, razão/sensibilidade, material/virtual etc.), explicitando as ambiguidades e a complexidade dos conceitos e dos sujeitos envolvidos em diferentes circunstâncias e processos Caracterizar a questão da cidadania enquanto experiência e conceito político mobilizado e operacionalizado ao longo do tempo</span></li><li class="topic-item"><span>• Analisar e comparar diferentes fontes e narrativas expressas em diversas linguagens, com vistas à compreensão e à crítica de ideias filosóficas e processos e eventos históricos, geográficos, políticos, econômicos, sociais, ambientais e culturais</span></li><li class="topic-item"><span>• [Tempo e Espaço Territórios e Fronteiras Política e Trabalho] 2</span></li><li class="topic-item"><span>• Formação, consolidação e transformação do mundo medieval</span></li><li class="topic-item"><span>• Passagem do mundo antigo para o mundo medieval - A formação do mundo medieval a partir de diferentes instâncias (econômica, mental, política, cultural e racial); - Problematização dos marcadores discursivos que associam o período medieval ao período das “trevas”</span></li><li class="topic-item"><span>• Feudalismo - Dinâmicas de produção e organização econômica e social no feudalismo</span></li><li class="topic-item"><span>• Mentalidades - O papel do cristianismo e da Igreja Católica na formação cultural da Europa Medieval; - Articulações entre poder e saber no mundo medieval</span></li><li class="topic-item"><span>• O mundo islâmico - Organização cultural e religiosa do mundo islâmico e suas contribuições à sociedade ocidental; - Islamização e organização de reinos e impérios africanos (Ghana, Mali, Songhai); - Processo de expansão muçulmana no Egito, Magreb, costa oriental da África e Sudão</span></li><li class="topic-item"><span>• Descritores: Compreender e aplicar os princípios de localização, distribuição, ordem, extensão, conexão, entre outros, relacionados com o raciocínio geográfico, na análise da ocupação humana e da produção do espaço em diferentes tempos</span></li><li class="topic-item"><span>• Identificar e analisar as relações entre sujeitos, grupos e classes sociais diante das transformações técnicas, tecnológicas e informacionais e das novas formas de trabalho ao longo do tempo, em diferentes espaços e contextos</span></li><li class="topic-item"><span>• Analisar e caracterizar as dinâmicas das populações, das mercadorias e do capital nos diversos continentes, com destaque para a mobilidade e a fixação de pessoas, grupos humanos e povos, em função de eventos naturais, políticos, econômicos, sociais e culturais</span></li><li class="topic-item"><span>• Comparar e avaliar os processos de ocupação do espaço e a formação de territórios, territorialidades e fronteiras, identificando o papel de diferentes agentes (como grupos sociais e culturais, impérios, Estados Nacionais e organismos internacionais) e considerando os conflitos populacionais (internos e externos), a diversidade étnico-cultural e as características socioeconômicas, políticas e tecnológicas</span></li><li class="topic-item"><span>• [Territórios e Fronteiras / Política e Trabalho / Indivíduo, Natureza, Sociedade, Cultura e Ética] 3</span></li><li class="topic-item"><span>• A Construção do Mundo Moderno</span></li><li class="topic-item"><span>• Expansão marítima europeia: Portugal e Espanha - Problematização da expansão marítima a partir da ideia de “novas necessidades” em relação a questões comerciais, políticas e religiosas e ao novo clima cultural renascentista; - Noções de território e fronteira para europeus e americanos (Portugueses, Espanhóis, Maias, Incas, Astecas e Tupis)</span></li><li class="topic-item"><span>• Povos originários das Américas (Maias, Incas, Astecas e Tupis) - Os impactos políticos, econômicos e sociais da colonização para os povos nativos; - A chegada dos colonizadores portugueses e espanhóis sob o ponto de vista dos nativos americanos; - Extermínio e aculturação dos povos nativos das Américas</span></li><li class="topic-item"><span>• Relações Europa, Américas e África - A diáspora africana e suas consequências na composição da população latino americana; - As formas de escravidão praticadas por portugueses e espanhóis</span></li><li class="topic-item"><span>• Humanismo e Renascimento - O Humanismo e sua importância para o mundo moderno; - O Renascimento e seus desdobramentos na cultura, na economia, na política, na ciência e na religião com foco nas noções de raça, civilização e barbárie</span></li><li class="topic-item"><span>• Reforma Protestante e Contrarreforma Católica - Luteranismo, Calvinismo e Anglicanismo; - A Contrarreforma Católica como resposta à Reforma Protestante; - Construção dos hereges nas Inquisições Modernas</span></li><li class="topic-item"><span>• Formação dos Estados Nacionais Europeus: Portugal, Espanha e França - Absolutismo monárquico e suas justificativas políticas e religiosas; - Principais práticas mercantilistas; - Articulações entre Absolutismo e Mercantilismo na construção dos Estados Nacionais — Descritores: Refletir sobre os impactos econômicos, culturais, financeiros e políticos das migrações nas sociedades, bem como a construção dos alicerces dos Estados Modernos Ocidentais</span></li><li class="topic-item"><span>• Identificar e analisar as relações entre sujeitos, grupos e classes sociais diante das transformações técnicas, tecnológicas e informacionais e das novas formas de trabalho ao longo do tempo, em diferentes espaços e contextos</span></li><li class="topic-item"><span>• Analisar e caracterizar as dinâmicas das populações, das mercadorias e do capital nos diversos continentes, com destaque para a mobilidade e a fixação de pessoas, grupos humanos e povos, em função de eventos naturais, políticos, econômicos, sociais e culturais</span></li><li class="topic-item"><span>• Comparar e avaliar os processos de ocupação do espaço e a formação de territórios, territorialidades e fronteiras, identificando o papel de diferentes agentes (como grupos sociais e culturais, impérios, Estados Nacionais e organismos internacionais) e considerando os conflitos populacionais (internos e externos), a diversidade étnico-cultural e as características socioeconômicas, políticas e tecnológicas</span></li><li class="topic-item"><span>• [Tempo e Espaço / Territórios e Fronteiras / Política e Trabalho / Indivíduo, Natureza, Sociedade, Cultura e Ética] 4</span></li><li class="topic-item"><span>• Colonização das Américas</span></li><li class="topic-item"><span>• Semelhanças e diferenças entre os processos de colonização das Américas Portuguesa, Espanhola e Inglesa</span></li><li class="topic-item"><span>• Os princípios civilizatórios do colonizador a partir da compreensão dos conceitos de etnia, raça, nação, comunidade; -Reconhecimento da tensão dominação/resistência relacionada aos processos de colonização nas Américas; - Articulação entre aspectos políticos, econômicos, culturais e religiosos dos processos de colonização das Américas</span></li><li class="topic-item"><span>• América Portuguesa- Relações de trabalho, relações com a natureza e as tecnologias de grupos indígenas brasileiros (tupis, macro-jês, pataxós, aimorés); - Formas de organização político- administrativas na América Portuguesa</span></li><li class="topic-item"><span>• América Espanhola - Relações de trabalho, relações com a natureza e as tecnologias dos Astecas, Incas e Maias; - Formas de organização político- administrativas na América Espanhola</span></li><li class="topic-item"><span>• América Inglesa - Formas de organização político- administrativas na América Inglesa</span></li><li class="topic-item"><span>• Descritores: Refletir criticamente sobre a existência de sociedades e formas de governo distintas dos modelos europeus</span></li><li class="topic-item"><span>• Comparar e avaliar os processos de ocupação do espaço e a formação de territórios, territorialidades e fronteiras, bem como a atuação de diversos agentes, suas formas de resistência e convivência</span></li><li class="topic-item"><span>• Relacionar as demandas políticas, sociais e culturais de indígenas e afrodescendentes no Brasil contemporâneo aos processos históricos das Américas e ao contexto de exclusão e inclusão precária desses grupos na ordem social e econômica atual</span></li><li class="topic-item"><span>• Compreender e aplicar conceitos políticos básicos (Estado, poder, formas, sistemas e regimes de governo, soberania etc.) na análise da formação de diferentes países, povos e nações e de suas experiências políticas</span></li><li class="topic-item"><span>• Contrapor os diversos significados de território, fronteiras e vazio (espacial, temporal e cultural) em diferentes sociedades, contextualizando e relativizando visões dualistas como civilização/barbárie, nomadismo/sedentarismo e cidade/campo, entre outras</span></li><li class="topic-item"><span>• Identificar diversas formas de violência (física, simbólica, psicológica etc.), suas causas, significados e usos políticos, sociais e culturais, avaliando e propondo mecanismos para combatê-las, com base em argumentos éticos</span></li></ul>
+          </details>
+      </section>
+
+      <section class="panel-card" id="ciclo-sim-root" data-default-hours="2.5" data-default-days="5">
+        <h2>Simulador Rápido de Blocos Semanais (52/17 ou Pomodoro 25/5)</h2>
+        <p class="panel-sub">Ajuste sua disponibilidade real para calcular quantos blocos líquidos você executa por semana sem sacrificar seus dias de descanso.</p>
+
+        <div class="sim-controls-grid">
+          <div class="sim-field">
+            <label for="sim-metodo">Método do Timer</label>
+            <select id="sim-metodo">
+              <option value="52-17">Regra 52/17 (52 min foco + 17 min pausa)</option>
+              <option value="25-5">Pomodoro (25 min foco + 5 min pausa)</option>
+            </select>
+          </div>
+          <div class="sim-field">
+            <label for="sim-horas">Horas líquidas por dia: <strong id="sim-horas-lbl">2.5h</strong></label>
+            <input type="range" id="sim-horas" min="1" max="8" step="0.5" value="2.5">
+          </div>
+          <div class="sim-field">
+            <label for="sim-dias">Dias de estudo na semana: <strong id="sim-dias-lbl">5 dias</strong></label>
+            <input type="range" id="sim-dias" min="3" max="7" step="1" value="5">
+          </div>
+        </div>
+
+        <div class="sim-kpi-grid">
+          <div class="sim-kpi">
+            <div class="sim-kpi-label">Carga Semanal Líquida</div>
+            <div class="sim-kpi-val" id="kpi-horas-semana">—</div>
+            <div class="sim-kpi-sub">tempo cronometrado real</div>
+          </div>
+          <div class="sim-kpi">
+            <div class="sim-kpi-label">Blocos por Dia</div>
+            <div class="sim-kpi-val" id="kpi-blocos-dia">—</div>
+            <div class="sim-kpi-sub" id="kpi-metodo-desc">Regra 52/17</div>
+          </div>
+          <div class="sim-kpi">
+            <div class="sim-kpi-label">Blocos na Semana</div>
+            <div class="sim-kpi-val" id="kpi-blocos-semana">—</div>
+            <div class="sim-kpi-sub">sessões focadas</div>
+          </div>
+          <div class="sim-kpi">
+            <div class="sim-kpi-label">Folga Semanal</div>
+            <div class="sim-kpi-val" id="kpi-folgas">—</div>
+            <div class="sim-kpi-sub">sem quebrar ofensiva</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel-card">
+        <h2>Perguntas Frequentes — PISM (UFJF)</h2>
+        <p class="panel-sub">Respostas diretas sobre como estruturar seu ciclo com consistência.</p>
+        <div class="faq-list">
+          
+          <details class="faq-item" open>
+            <summary>Como conciliar o colégio com o ciclo de estudos para o PISM UFJF?</summary>
+            <p>Use o módulo Tempo &amp; Meta para descontar o horário das aulas, sono e deslocamento, reservando blocos realistas de 2h líquidas/dia (como 2 blocos de 52/17) sem sacrificar os dias de descanso.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>O Meu Ciclo já traz os três módulos do PISM UFJF cadastrados?</summary>
+            <p>Sim. O catálogo do aplicativo inclui os programas dos Módulos I, II e III do PISM UFJF prontos para acompanhamento tópico por tópico.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="panel-card">
+        <h2>Páginas Relacionadas</h2>
+        <p class="panel-sub">Explore outros ciclos, editais verticalizados e artigos sobre ciência da aprendizagem.</p>
+        <div class="related-grid">
+          
+          <a href="/ciclo/enem" class="related-card">
+            <span class="related-tag">Ciclo</span>
+            <span class="related-title">Ciclo de Estudos para o ENEM</span>
+          </a>
+
+          <a href="/ciclo/rotina-2h-liquidas" class="related-card">
+            <span class="related-tag">Rotina</span>
+            <span class="related-title">Ciclo de Estudos com 2h Líquidas por Dia</span>
+          </a>
+
+          <a href="/radar/minas-gerais" class="related-card">
+            <span class="related-tag">Radar 72h</span>
+            <span class="related-title">Radar 72h — Concursos em Minas Gerais</span>
+          </a>
+
+          <a href="/artigos/releitura-marca-texto-sabotando-estudos" class="related-card">
+            <span class="related-tag">Artigo</span>
+            <span class="related-title">Artigo: Por que releitura e marca-texto sabotam o estudo</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="conversion-cta-card">
+        <div class="section-tag section-tag-gold">ESTUDO LIVRE &bull; REVISÃO ESPAÇADA</div>
+        <h2>Execute sua rotina de PISM (UFJF) com cronômetro e revisão automática.</h2>
+        <p>
+          No aplicativo Meu Ciclo você define sua rotina de 24h em Tempo &amp; Meta, escolhe entre Regra 52/17 ou Pomodoro com 3 sons neurais nativos e consolida cada sessão com revisão espaçada de D+1 a D+360.
+        </p>
+        <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" class="btn btn-gold btn-play" data-play-url="https://play.google.com/store/apps/details?id=com.meuciclo.app" style="height: 52px; padding: 0 2rem; font-size: 0.98rem;">
+          COMEÇAR 7 DIAS GRÁTIS NA GOOGLE PLAY
+        </a>
+        <span class="conversion-micro">Teste gratuitamente por 7 dias na Google Play &mdash; cancelamento em 1 clique.</span>
+      </section>
+    </div>
+  </main>
+
+  <!-- Rodapé Institucional -->
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <div class="footer-col" style="max-width: 320px;">
+        <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.75rem;">
+          <svg class="brand-icon-svg" style="width: 24px; height: 24px;" viewBox="0 0 100 100" fill="none">
+            <rect width="100" height="100" rx="20" fill="#142E54"/>
+            <path d="M 50 16 A 34 34 0 1 1 20 62" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+            <polygon points="50,4 66,22 44,28" fill="#FFFFFF"/>
+            <rect x="42" y="38" width="16" height="24" fill="#FFFFFF"/>
+            <path d="M 42 56 L 50 50 L 58 56 L 58 64 L 50 58 L 42 64 Z" fill="#C59B27"/>
+          </svg>
+          <span style="font-weight: 800; color: var(--white); font-size: 1.1rem;">Meu Ciclo</span>
+        </div>
+        <p style="font-size: 0.85rem; color: var(--slate-400); line-height: 1.5;">
+          A engenharia da sua preparação. Desenvolvido para pessoas de alta performance.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h5>Canais &amp; Recursos</h5>
+        <div style="display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.88rem;">
+          <div>Radar: <a href="/concursos" style="color: var(--gold-light); font-weight: 600;">Concursos &amp; Provas (72h)</a></div>
+          <div>Guias: <a href="/editais/" style="color: var(--gold-light); font-weight: 600;">Editais</a> &bull; <a href="/taf/" style="color: var(--gold-light); font-weight: 600;">TAF</a> &bull; <a href="/ciclo/" style="color: var(--gold-light); font-weight: 600;">Ciclos</a></div>
+          <div>Artigos: <a href="/artigos/" style="color: var(--gold-light); font-weight: 600;">Artigos &amp; Guias</a></div>
+          <div>Contato: <a href="mailto:contato@meuciclo.app.br">contato@meuciclo.app.br</a></div>
+          <div>Suporte: <a href="mailto:suporte@meuciclo.app.br">suporte@meuciclo.app.br</a></div>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h5>Exclusão de Dados</h5>
+        <p style="font-size: 0.85rem; color: var(--slate-400); line-height: 1.5;">
+          Eliminação total e revogação de conta.<br>
+          Arquitetura Local-First (SQLite/Room no aparelho).<br>
+          <a href="/exclusao-de-dados" style="color: var(--gold-light); font-weight: 600;">Exclusão de Conta &amp; Dados</a>
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h5>Privacidade &amp; Tecnologia</h5>
+        <p style="font-size: 0.85rem; color: var(--slate-400); line-height: 1.5;">
+          Sem anúncios intrusivos. Google Play Billing.<br>
+          <a href="/politica-de-privacidade" style="color: var(--gold-light); font-weight: 600;">Declaração de Privacidade</a><br>
+          <a href="/termos-de-uso" style="color: var(--gold-light); font-weight: 600;">Termos de Uso</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="container footer-meta-bar">
+      <div class="footer-meta-copy">&copy; 2026 Meu Ciclo. Todos os direitos reservados.</div>
+      <div class="footer-meta-links">
+        <a href="/politica-de-privacidade">Política de Privacidade</a>
+        <span class="meta-sep">|</span>
+        <a href="/termos-de-uso">Termos de Uso</a>
+        <span class="meta-sep">|</span>
+        <a href="/exclusao-de-dados">Exclusão de Dados</a>
+        <span class="meta-sep">|</span>
+        <a href="mailto:contato@meuciclo.app.br">Fale Conosco</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal QR Code Desktop -->
+  <div id="qr-modal" class="qr-modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="qr-modal-title">
+    <div class="qr-modal-card">
+      <button id="qr-modal-close-btn" class="qr-modal-close" aria-label="Fechar modal">&times;</button>
+      <div class="section-tag section-tag-gold" style="margin-bottom: 0.5rem;">Instale no Smartphone</div>
+      <h3 id="qr-modal-title" style="font-size: 1.25rem; color: var(--brand-navy-950); margin-bottom: 0.4rem; font-weight: 800;">
+        Abra o Meu Ciclo no seu celular
+      </h3>
+      <p style="font-size: 0.86rem; color: var(--slate-600); line-height: 1.45;">
+        Aponte a câmera do seu Android para o QR Code abaixo e comece seus <strong>7 dias grátis</strong> na Google Play.
+      </p>
+      <div class="qr-modal-frame">
+        <img src="/qrcode-play.svg" alt="QR Code para download do app Meu Ciclo na Google Play Store" width="170" height="170">
+      </div>
+      <div>
+        <a id="qr-browser-direct-link" href="https://play.google.com/store/apps/details?id=com.meuciclo.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width: 100%;">
+          Abrir página na Google Play &rarr;
+        </a>
+      </div>
+    </div>
+  </div>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const PLAY_URL = "https://play.google.com/store/apps/details?id=com.meuciclo.app";
+      const qrModal = document.getElementById('qr-modal');
+      const qrClose = document.getElementById('qr-modal-close-btn');
+      const qrLink = document.getElementById('qr-browser-direct-link');
+
+      function closeQr() {
+        if (!qrModal) return;
+        qrModal.classList.remove('active');
+        qrModal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      }
+
+      if (qrClose) qrClose.addEventListener('click', closeQr);
+      if (qrModal) qrModal.addEventListener('click', e => { if (e.target === qrModal) closeQr(); });
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') closeQr(); });
+
+      document.querySelectorAll('.btn-play').forEach(btn => {
+        btn.addEventListener('click', function (e) {
+          if (window.innerWidth > 992 && qrModal) {
+            e.preventDefault();
+            if (qrLink) qrLink.href = this.getAttribute('data-play-url') || PLAY_URL;
+            qrModal.classList.add('active');
+            qrModal.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden';
+          }
+        });
+      });
+
+      const navDrop = document.getElementById('nav-dropdown-func');
+      const btnDrop = document.getElementById('btn-dropdown-func');
+      if (navDrop && btnDrop) {
+        btnDrop.addEventListener('click', e => {
+          e.stopPropagation();
+          const open = navDrop.classList.toggle('open');
+          btnDrop.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        document.addEventListener('click', e => {
+          if (!navDrop.contains(e.target)) {
+            navDrop.classList.remove('open');
+            btnDrop.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      const menuBtn = document.getElementById('apple-menu-toggle');
+      const mobileOverlay = document.getElementById('mobile-menu-overlay');
+      if (menuBtn && mobileOverlay) {
+        menuBtn.addEventListener('click', () => {
+          const open = menuBtn.classList.toggle('active');
+          mobileOverlay.classList.toggle('open', open);
+          menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          mobileOverlay.setAttribute('aria-hidden', open ? 'false' : 'true');
+        });
+      }
+
+      const mobAccBtn = document.getElementById('mobile-accordion-func');
+      const mobAccItem = document.getElementById('mobile-accordion-item');
+      if (mobAccBtn && mobAccItem) {
+        mobAccBtn.addEventListener('click', () => {
+          const open = mobAccItem.classList.toggle('open');
+          mobAccBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+      }
+    });
+  </script>
+  <script>
+    (function initCicloSim() {
+      const metodoEl = document.getElementById('sim-metodo');
+      const horasEl = document.getElementById('sim-horas');
+      const diasEl = document.getElementById('sim-dias');
+      if (!metodoEl || !horasEl || !diasEl) return;
+
+      function recalc() {
+        const horasDia = parseFloat(horasEl.value) || 2;
+        const dias = parseInt(diasEl.value, 10) || 5;
+        const is52 = metodoEl.value === '52-17';
+        const blocoMin = is52 ? 52 : 25;
+        const totalMinDia = horasDia * 60;
+        const blocosDia = Math.max(1, Math.round(totalMinDia / blocoMin));
+        const horasSemana = (horasDia * dias).toFixed(1).replace('.', ',');
+        const folgas = 7 - dias;
+
+        document.getElementById('sim-horas-lbl').textContent = String(horasDia).replace('.', ',') + 'h';
+        document.getElementById('sim-dias-lbl').textContent = dias + ' dias';
+        document.getElementById('kpi-horas-semana').textContent = horasSemana + 'h';
+        document.getElementById('kpi-blocos-dia').textContent = blocosDia + ' blocos';
+        document.getElementById('kpi-blocos-semana').textContent = (blocosDia * dias) + ' blocos';
+        document.getElementById('kpi-metodo-desc').textContent = is52 ? '52 min foco + 17 min pausa' : '25 min foco + 5 min pausa';
+        document.getElementById('kpi-folgas').textContent = folgas === 0 ? 'Sem folga' : folgas + (folgas === 1 ? ' dia' : ' dias');
+      }
+
+      metodoEl.addEventListener('change', recalc);
+      horasEl.addEventListener('input', recalc);
+      diasEl.addEventListener('input', recalc);
+      recalc();
+    })();
+  </script>
+  <!-- Rastreamento de Conversão do Google Analytics 4 (gtag.js) -->
+  <script>
+    document.addEventListener('click', function(e) {
+      const target = e.target.closest('a, button');
+      if (!target) return;
+      const href = target.getAttribute('href') || '';
+      const text = target.innerText.trim().replace(/\s+/g, ' ');
+      if (href.includes('play.google.com') || text.toUpperCase().includes('GRÁTIS') || text.includes('SALVAR ROTINA')) {
+        if (typeof gtag === 'function') {
+          gtag('event', 'clique_cta_meuciclo', {
+            'texto_botao': text,
+            'destino_url': href,
+            'pagina_atual': window.location.pathname
+          });
+        }
+      }
+    });
+  </script>
+</body>
+</html>

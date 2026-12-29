@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+{{ANALYTICS_HEAD}}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{SEO_TITLE}}</title>
+  <meta name="description" content="{{SEO_DESCRIPTION}}">
+  <meta name="robots" content="{{ROBOTS}}">
+  <link rel="canonical" href="{{CANONICAL}}">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{CANONICAL}}">
+  <meta property="og:title" content="{{SEO_TITLE}}">
+  <meta property="og:description" content="{{SEO_DESCRIPTION}}">
+  <meta property="og:image" content="https://meuciclo.app.br/images/taf-app-real.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0B192C">
+
+  <!-- Favicon & Web Manifest -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Structured Data: BreadcrumbList + FAQPage -->
+  <script type="application/ld+json">
+{{JSON_LD}}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/seo-pages.css">
+</head>
+<body>
+{{SHARED_HEADER}}
+
+  <section class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">&larr; Início</a>
+        <span>/</span>
+        <a href="/taf/">Índices Oficiais de TAF</a>
+        <span>/</span>
+        <span class="active">{{NOME}}</span>
+      </nav>
+      <div class="section-tag section-tag-taf">TREINO &amp; TAF &bull; {{CARREIRA}}</div>
+      <h1>{{H1}}</h1>
+      <p class="lead-text">{{SUBTITULO}}</p>
+      <div class="meta-strip">
+        <span class="meta-pill {{STATUS_CLASS}}">{{STATUS_LABEL}}</span>
+        <span class="meta-pill">Referência: {{EDITAL_REFERENCIA}}</span>
+        <span class="meta-pill">Atualizado em {{ULTIMA_ATUALIZACAO_BR}}</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="main-content">
+    <div class="container content-stack">
+      {{TAF_BODY_HTML}}
+
+      <section class="panel-card">
+        <h2>Perguntas Frequentes — TAF {{NOME}}</h2>
+        <p class="panel-sub">Esclarecimentos diretos sobre as provas físicas e preparação integrada.</p>
+        <div class="faq-list">
+          {{FAQ_HTML}}
+        </div>
+      </section>
+
+      <section class="panel-card">
+        <h2>Páginas Relacionadas</h2>
+        <p class="panel-sub">Explore os editais verticalizados, outros TAFs e o monitoramento de provas da carreira.</p>
+        <div class="related-grid">
+          {{RELATED_HTML}}
+        </div>
+      </section>
+
+      <section class="conversion-cta-card">
+        <div class="section-tag section-tag-gold">TREINO, TAF &amp; ESTUDOS NO MESMO APP</div>
+        <h2>Acompanhe o TAF {{NOME}} e sua ficha de musculação junto ao ciclo de estudos.</h2>
+        <p>
+          No aplicativo Meu Ciclo você registra simulados do TAF com barras de corte em tempo real, organiza fichas de treino A a E com descanso regressivo e integra o preparo físico ao seu cronograma de horas líquidas.
+        </p>
+        <a href="{{PLAY_STORE_URL}}" class="btn btn-gold btn-play" data-play-url="{{PLAY_STORE_URL}}" style="height: 52px; padding: 0 2rem; font-size: 0.98rem;">
+          COMEÇAR 7 DIAS GRÁTIS NA GOOGLE PLAY
+        </a>
+        <span class="conversion-micro">Teste gratuitamente por 7 dias na Google Play &mdash; cancelamento em 1 clique.</span>
+      </section>
+    </div>
+  </main>
+
+{{SHARED_FOOTER}}
+{{SHARED_SCRIPTS}}
+  <script>
+    (function initTafSimulator() {
+      const root = document.getElementById('taf-sim-root');
+      if (!root) return;
+      const dataEl = document.getElementById('taf-data-json');
+      if (!dataEl) return;
+      const tafData = JSON.parse(dataEl.textContent || '{}');
+      const sexBtns = Array.from(root.querySelectorAll('.taf-sex-btn'));
+      const grid = document.getElementById('taf-sim-grid');
+      let currentSex = 'M';
+
+      function parseNum(raw) {
+        if (!raw) return NaN;
+        const clean = String(raw).trim().replace(',', '.');
+        return Number(clean);
+      }
+
+      function renderInputs() {
+        const list = currentSex === 'F' ? (tafData.feminino || []) : (tafData.masculino || []);
+        if (!grid) return;
+        grid.innerHTML = list.map((t, idx) => `
+          <div class="taf-sim-card">
+            <label for="taf-inp-${idx}">${t.nome}</label>
+            <div class="taf-sim-meta">Corte oficial: <strong>${t.indice_formatado}</strong>${t.tempo_prova ? ' &bull; ' + t.tempo_prova : ''}</div>
+            <input type="text" inputmode="decimal" id="taf-inp-${idx}" class="taf-sim-input" data-idx="${idx}" placeholder="Sua marca atual (${t.unidade || 'valor'})">
+            <div id="taf-st-${idx}" class="taf-sim-status idle">Digite sua marca para comparar</div>
+          </div>
+        `).join('');
+
+        grid.querySelectorAll('.taf-sim-input').forEach(inp => {
+          inp.addEventListener('input', () => {
+            const idx = Number(inp.getAttribute('data-idx'));
+            const t = list[idx];
+            const st = document.getElementById('taf-st-' + idx);
+            if (!t || !st) return;
+            const val = parseNum(inp.value);
+            if (isNaN(val) || inp.value.trim() === '') {
+              st.className = 'taf-sim-status idle';
+              st.textContent = 'Digite sua marca para comparar';
+              return;
+            }
+            const isMax = t.operador === '≤' || t.operador === '<=' || t.operador === '<';
+            const passed = isMax ? val <= t.valor_minimo : val >= t.valor_minimo;
+            const diff = Math.abs(val - t.valor_minimo);
+            const diffFmt = Number.isInteger(diff) ? String(diff) : diff.toFixed(2).replace('.', ',');
+            if (passed) {
+              st.className = 'taf-sim-status ok';
+              st.textContent = '✓ Apto frente ao corte oficial (' + t.indice_formatado + ')';
+            } else {
+              st.className = 'taf-sim-status miss';
+              st.textContent = isMax
+                ? '✕ Abaixo do corte: reduza ' + diffFmt + ' ' + (t.unidade || '')
+                : '✕ Abaixo do corte: faltam ' + diffFmt + ' ' + (t.unidade || '');
+            }
+          });
+        });
+      }
+
+      sexBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          sexBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          currentSex = btn.getAttribute('data-sex') || 'M';
+          renderInputs();
+        });
+      });
+
+      renderInputs();
+    })();
+  </script>
+{{ANALYTICS_CLICK}}
+</body>
+</html>

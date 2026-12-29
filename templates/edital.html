@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+{{ANALYTICS_HEAD}}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{SEO_TITLE}}</title>
+  <meta name="description" content="{{SEO_DESCRIPTION}}">
+  <meta name="robots" content="{{ROBOTS}}">
+  <link rel="canonical" href="{{CANONICAL}}">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{CANONICAL}}">
+  <meta property="og:title" content="{{SEO_TITLE}}">
+  <meta property="og:description" content="{{SEO_DESCRIPTION}}">
+  <meta property="og:image" content="https://meuciclo.app.br/images/edital-app-real.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0B192C">
+
+  <!-- Favicon & Web Manifest -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Structured Data: BreadcrumbList + FAQPage -->
+  <script type="application/ld+json">
+{{JSON_LD}}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/seo-pages.css">
+</head>
+<body>
+{{SHARED_HEADER}}
+
+  <section class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">&larr; Início</a>
+        <span>/</span>
+        <a href="/editais/">Editais Verticalizados</a>
+        <span>/</span>
+        <span class="active">{{NOME_CURTO}}</span>
+      </nav>
+      <div class="section-tag section-tag-gold">EDITAL VERTICALIZADO &bull; {{AREA}}</div>
+      <h1>{{H1}}</h1>
+      <p class="lead-text">{{SUBTITULO}}</p>
+      <div class="meta-strip">
+        <span class="meta-pill {{STATUS_CLASS}}">{{STATUS_LABEL}}</span>
+        <span class="meta-pill">Referência: {{EDITAL_REFERENCIA}}</span>
+        <span class="meta-pill">Atualizado em {{ULTIMA_ATUALIZACAO_BR}}</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="main-content">
+    <div class="container content-stack">
+      {{EDITAL_BODY_HTML}}
+
+      <section class="panel-card">
+        <h2>Perguntas Frequentes — {{NOME_CURTO}}</h2>
+        <p class="panel-sub">Dúvidas objetivas sobre a estrutura do edital e a organização da rotina de estudos.</p>
+        <div class="faq-list">
+          {{FAQ_HTML}}
+        </div>
+      </section>
+
+      <section class="panel-card">
+        <h2>Páginas Relacionadas</h2>
+        <p class="panel-sub">Continue explorando editais, índices de TAF, rotinas e alertas oficiais da área.</p>
+        <div class="related-grid">
+          {{RELATED_HTML}}
+        </div>
+      </section>
+
+      <section class="conversion-cta-card">
+        <div class="section-tag section-tag-gold">MEU CICLO &bull; ANDROID LOCAL-FIRST</div>
+        <h2>Transforme o edital de {{NOME_CURTO}} em um ciclo real de aprovação.</h2>
+        <p>
+          No aplicativo Meu Ciclo você acompanha o edital verticalizado offline, cronometra suas horas líquidas com sons neurais e gera revisões espaçadas automáticas (D+1 a D+360) a cada tópico estudado.
+        </p>
+        <a href="{{PLAY_STORE_URL}}" class="btn btn-gold btn-play" data-play-url="{{PLAY_STORE_URL}}" style="height: 52px; padding: 0 2rem; font-size: 0.98rem;">
+          COMEÇAR 7 DIAS GRÁTIS NA GOOGLE PLAY
+        </a>
+        <span class="conversion-micro">Teste gratuitamente por 7 dias na Google Play &mdash; cancelamento em 1 clique.</span>
+      </section>
+    </div>
+  </main>
+
+{{SHARED_FOOTER}}
+{{SHARED_SCRIPTS}}
+  <script>
+    (function initEditalFilter() {
+      const root = document.getElementById('edital-interactive-root');
+      if (!root) return;
+      const slug = root.getAttribute('data-slug') || 'edital';
+      const storageKey = 'meuciclo_edital_web_' + slug;
+      let checkedSet = new Set();
+      try {
+        const saved = JSON.parse(localStorage.getItem(storageKey) || '[]');
+        if (Array.isArray(saved)) checkedSet = new Set(saved);
+      } catch (e) {}
+
+      const checkboxes = Array.from(root.querySelectorAll('.edital-topic-cb'));
+      const filterBtns = Array.from(root.querySelectorAll('.filter-pill'));
+      const searchInput = document.getElementById('edital-search-box');
+      const progressText = document.getElementById('edital-progress-text');
+      const progressBar = document.getElementById('edital-progress-fill');
+      let currentFilter = 'all';
+
+      function persist() {
+        try { localStorage.setItem(storageKey, JSON.stringify(Array.from(checkedSet))); } catch (e) {}
+      }
+
+      function updateProgress() {
+        const total = checkboxes.length;
+        const done = checkedSet.size;
+        const pct = total > 0 ? Math.round((done / total) * 100) : 0;
+        if (progressText) progressText.textContent = done + ' de ' + total + ' tópicos marcados (' + pct + '%)';
+        if (progressBar) progressBar.style.width = pct + '%';
+      }
+
+      function applyFilters() {
+        const q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+        root.querySelectorAll('.disc-accordion').forEach(acc => {
+          let visibleCount = 0;
+          acc.querySelectorAll('.topic-item').forEach(li => {
+            const cb = li.querySelector('.edital-topic-cb');
+            const isDone = cb ? cb.checked : false;
+            const txt = (li.textContent || '').toLowerCase();
+            const matchFilter = currentFilter === 'all' || (currentFilter === 'done' && isDone) || (currentFilter === 'pending' && !isDone);
+            const matchSearch = !q || txt.includes(q);
+            const show = matchFilter && matchSearch;
+            li.style.display = show ? 'flex' : 'none';
+            if (show) visibleCount++;
+          });
+          acc.style.display = visibleCount > 0 ? 'block' : 'none';
+          if (q && visibleCount > 0) acc.open = true;
+        });
+      }
+
+      checkboxes.forEach(cb => {
+        const tid = cb.getAttribute('data-tid');
+        if (checkedSet.has(tid)) {
+          cb.checked = true;
+          cb.closest('.topic-item')?.classList.add('done');
+        }
+        cb.addEventListener('change', () => {
+          if (cb.checked) {
+            checkedSet.add(tid);
+            cb.closest('.topic-item')?.classList.add('done');
+          } else {
+            checkedSet.delete(tid);
+            cb.closest('.topic-item')?.classList.remove('done');
+          }
+          persist();
+          updateProgress();
+          applyFilters();
+        });
+      });
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          currentFilter = btn.getAttribute('data-filter') || 'all';
+          applyFilters();
+        });
+      });
+
+      if (searchInput) searchInput.addEventListener('input', applyFilters);
+      updateProgress();
+    })();
+  </script>
+{{ANALYTICS_CLICK}}
+</body>
+</html>

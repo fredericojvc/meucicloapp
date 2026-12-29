@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+{{ANALYTICS_HEAD}}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{SEO_TITLE}}</title>
+  <meta name="description" content="{{SEO_DESCRIPTION}}">
+  <meta name="robots" content="{{ROBOTS}}">
+  <link rel="canonical" href="{{CANONICAL}}">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{CANONICAL}}">
+  <meta property="og:title" content="{{SEO_TITLE}}">
+  <meta property="og:description" content="{{SEO_DESCRIPTION}}">
+  <meta property="og:image" content="https://meuciclo.app.br/images/ciclo-app-real.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0B192C">
+
+  <!-- Favicon & Web Manifest -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Structured Data: BreadcrumbList + FAQPage -->
+  <script type="application/ld+json">
+{{JSON_LD}}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/seo-pages.css">
+</head>
+<body>
+{{SHARED_HEADER}}
+
+  <section class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">&larr; Início</a>
+        <span>/</span>
+        <a href="/concursos">Radar 72h</a>
+        <span>/</span>
+        <span class="active">{{NOME}}</span>
+      </nav>
+      <div class="section-tag section-tag-gold">RADAR 72H &bull; MONITORAMENTO FILTRADO</div>
+      <h1>{{H1}}</h1>
+      <p class="lead-text">{{SUBTITULO}}</p>
+      <div class="meta-strip">
+        <span class="meta-pill validado">Feed Ativo (Radar 72h)</span>
+        <span class="meta-pill" id="radar-hub-sync">Sincronização automática a cada 72h</span>
+        <span class="meta-pill"><a href="/concursos" style="text-decoration: underline;">Ver Radar Completo &rarr;</a></span>
+      </div>
+    </div>
+  </section>
+
+  <main class="main-content">
+    <div class="container content-stack">
+      <section class="panel-card">
+        <div class="edital-toolbar">
+          <div>
+            <h2>Últimas Movimentações — {{NOME}}</h2>
+            <p class="panel-sub" style="margin-bottom: 0;">Notícias filtradas diretamente da base oficial do Radar 72h do Meu Ciclo.</p>
+          </div>
+          <div class="filter-pills" role="tablist" aria-label="Filtro de status">
+            <button type="button" class="filter-pill radar-cat-btn active" data-cat="all">Todas</button>
+            <button type="button" class="filter-pill radar-cat-btn" data-cat="Edital Publicado">Edital Publicado</button>
+            <button type="button" class="filter-pill radar-cat-btn" data-cat="Inscrições Abertas">Inscrições Abertas</button>
+            <button type="button" class="filter-pill radar-cat-btn" data-cat="Autorizado">Autorizado</button>
+          </div>
+        </div>
+
+        <script type="application/json" id="radar-hub-keywords">{{KEYWORDS_JSON}}</script>
+        <div id="radar-hub-grid" class="news-grid">
+          <div class="pending-notice" style="grid-column: 1 / -1;">
+            <strong>Carregando movimentações do Radar 72h...</strong>
+            Consultando a base sincronizada de concursos públicos.
+          </div>
+        </div>
+        <div id="radar-hub-empty" style="display: none; margin-top: 1rem;" class="pending-notice">
+          <strong>Nenhuma movimentação específica encontrada nas últimas 72h para este filtro.</strong>
+          Consulte a <a href="/concursos" style="text-decoration: underline; font-weight: 800;">Central Completa do Radar 72h</a> para visualizar todos os certames publicados no Brasil.
+        </div>
+      </section>
+
+      <section class="panel-card">
+        <h2>Perguntas Frequentes — {{NOME}}</h2>
+        <p class="panel-sub">Como acompanhar certames sem perder foco na execução diária de estudos.</p>
+        <div class="faq-list">
+          {{FAQ_HTML}}
+        </div>
+      </section>
+
+      <section class="panel-card">
+        <h2>Páginas Relacionadas</h2>
+        <p class="panel-sub">Acesse diretamente editais verticalizados e índices de TAF ligados a {{NOME}}.</p>
+        <div class="related-grid">
+          {{RELATED_HTML}}
+        </div>
+      </section>
+
+      <section class="conversion-cta-card">
+        <div class="section-tag section-tag-gold">ISSO FICA NO SITE. NO APP, VOCÊ ESTUDA.</div>
+        <h2>Viu o edital abrir? Transforme a notícia em ciclo de estudos em minutos.</h2>
+        <p>
+          No aplicativo Meu Ciclo você escolhe o edital verticalizado, define suas horas líquidas reais da semana e acompanha revisões espaçadas, questões, simulados e TAF sem distrações.
+        </p>
+        <a href="{{PLAY_STORE_URL}}" class="btn btn-gold btn-play" data-play-url="{{PLAY_STORE_URL}}" style="height: 52px; padding: 0 2rem; font-size: 0.98rem;">
+          COMEÇAR 7 DIAS GRÁTIS NA GOOGLE PLAY
+        </a>
+        <span class="conversion-micro">Teste gratuitamente por 7 dias na Google Play &mdash; cancelamento em 1 clique.</span>
+      </section>
+    </div>
+  </main>
+
+{{SHARED_FOOTER}}
+{{SHARED_SCRIPTS}}
+  <script>
+    (function initRadarHub() {
+      const grid = document.getElementById('radar-hub-grid');
+      const emptyEl = document.getElementById('radar-hub-empty');
+      const syncEl = document.getElementById('radar-hub-sync');
+      const kwEl = document.getElementById('radar-hub-keywords');
+      const catBtns = Array.from(document.querySelectorAll('.radar-cat-btn'));
+      if (!grid || !kwEl) return;
+
+      const keywords = JSON.parse(kwEl.textContent || '[]').map(k => String(k).toLowerCase());
+      let hubItems = [];
+      let activeCat = 'all';
+
+      function esc(str) {
+        const d = document.createElement('div');
+        d.textContent = str || '';
+        return d.innerHTML;
+      }
+
+      function badgeClass(cat) {
+        if (cat === 'Inscrições Abertas') return 'badge-inscricoes';
+        if (cat === 'Autorizado') return 'badge-autorizado';
+        return 'badge-edital';
+      }
+
+      function matchesHub(item) {
+        const hay = ((item.titulo || '') + ' ' + (item.fonte || '')).toLowerCase();
+        return keywords.some(k => hay.includes(k));
+      }
+
+      function render() {
+        const list = hubItems.filter(it => activeCat === 'all' || it.categoriaInferida === activeCat);
+        if (list.length === 0) {
+          grid.innerHTML = '';
+          if (emptyEl) emptyEl.style.display = 'block';
+          return;
+        }
+        if (emptyEl) emptyEl.style.display = 'none';
+        grid.innerHTML = list.slice(0, 24).map(it => {
+          const dt = it.dataPublicacao ? new Date(it.dataPublicacao).toLocaleDateString('pt-BR') : 'Recente';
+          return `
+            <article class="news-card">
+              <div>
+                <span class="news-badge ${badgeClass(it.categoriaInferida)}">${esc(it.categoriaInferida || 'Edital Publicado')}</span>
+                <h3 class="news-title"><a href="${esc(it.link)}" target="_blank" rel="noopener noreferrer">${esc(it.titulo)}</a></h3>
+              </div>
+              <div class="news-meta">
+                <span>${esc(it.fonte || 'Portal')} &bull; ${esc(dt)}</span>
+                <a href="${esc(it.link)}" class="news-link-btn" target="_blank" rel="noopener noreferrer">Ler &rarr;</a>
+              </div>
+            </article>
+          `;
+        }).join('');
+      }
+
+      async function loadFeed() {
+        try {
+          let res = await fetch('/api/concursos-news');
+          if (!res.ok) res = await fetch('/api/concursos-news.json');
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const payload = await res.json();
+          const all = Array.isArray(payload) ? payload : (payload.dados || []);
+          hubItems = all.filter(matchesHub);
+          if (payload.cachedAt && syncEl) {
+            const d = new Date(payload.cachedAt);
+            if (!isNaN(d.getTime())) {
+              syncEl.textContent = 'Sincronizado em ' + d.toLocaleDateString('pt-BR') + ' (' + hubItems.length + ' itens nesta área)';
+            }
+          }
+          render();
+        } catch (err) {
+          try {
+            const fb = await fetch('/api/concursos-news.json');
+            if (fb.ok) {
+              const payload = await fb.json();
+              hubItems = (payload.dados || []).filter(matchesHub);
+              render();
+              return;
+            }
+          } catch (e) {}
+          hubItems = [];
+          render();
+        }
+      }
+
+      catBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          catBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          activeCat = btn.getAttribute('data-cat') || 'all';
+          render();
+        });
+      });
+
+      loadFeed();
+    })();
+  </script>
+{{ANALYTICS_CLICK}}
+</body>
+</html>

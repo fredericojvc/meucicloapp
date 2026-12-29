@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+{{ANALYTICS_HEAD}}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{SEO_TITLE}}</title>
+  <meta name="description" content="{{SEO_DESCRIPTION}}">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="{{CANONICAL}}">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{CANONICAL}}">
+  <meta property="og:title" content="{{SEO_TITLE}}">
+  <meta property="og:description" content="{{SEO_DESCRIPTION}}">
+  <meta property="og:image" content="https://meuciclo.app.br/images/ciclo-app-real.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0B192C">
+
+  <!-- Favicon & Web Manifest -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <script type="application/ld+json">
+{{JSON_LD}}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/seo-pages.css">
+</head>
+<body>
+{{SHARED_HEADER}}
+
+  <section class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">&larr; Início</a>
+        <span>/</span>
+        <span class="active">{{CLUSTER_NAME}}</span>
+      </nav>
+      <div class="section-tag {{TAG_CLASS}}">{{CLUSTER_BADGE}}</div>
+      <h1>{{H1}}</h1>
+      <p class="lead-text">{{SUBTITULO}}</p>
+    </div>
+  </section>
+
+  <main class="main-content">
+    <div class="container content-stack">
+      <section class="panel-card">
+        <h2>{{LIST_TITLE}}</h2>
+        <p class="panel-sub">{{LIST_SUBTITLE}}</p>
+        <div class="hub-grid">
+          {{HUB_CARDS_HTML}}
+        </div>
+      </section>
+
+      <section class="conversion-cta-card">
+        <div class="section-tag section-tag-gold">MEU CICLO &bull; ENGENHARIA DO ESTUDO</div>
+        <h2>Leve sua preparação completa para o bolso.</h2>
+        <p>
+          Editais verticalizados, ciclo automático, revisão espaçada científica, questões, simulados e fichas de treino &amp; TAF em um único aplicativo offline para Android.
+        </p>
+        <a href="{{PLAY_STORE_URL}}" class="btn btn-gold btn-play" data-play-url="{{PLAY_STORE_URL}}" style="height: 52px; padding: 0 2rem; font-size: 0.98rem;">
+          COMEÇAR 7 DIAS GRÁTIS NA GOOGLE PLAY
+        </a>
+        <span class="conversion-micro">Teste gratuitamente por 7 dias na Google Play &mdash; cancelamento em 1 clique.</span>
+      </section>
+    </div>
+  </main>
+
+{{SHARED_FOOTER}}
+{{SHARED_SCRIPTS}}
+{{ANALYTICS_CLICK}}
+</body>
+</html>
