@@ -8,7 +8,7 @@ Gerado automaticamente por `scripts/build-seo.mjs` em **2026-12-29**.
 - **Páginas-índice de navegação criadas:** **3** (`/editais/`, `/taf/`, `/ciclo/`)
 - **URLs com `status_dados: "validado"` (`index, follow` + no `sitemap.xml`):** **60**
 - **URLs com `status_dados: "pendente_validacao"` (`noindex, follow` + fora do `sitemap.xml`):** **0**
-- **Total de URLs canônicas no `public/sitemap.xml`:** **72** (9 pré-existentes + 3 índices de cluster + 60 páginas validadas)
+- **Total de URLs canônicas no `public/sitemap.xml`:** **74** (9 pré-existentes + 3 índices de cluster + 60 páginas validadas)
 
 | Cluster | Rota Base | Total | Validadas (`index, follow`) | Pendentes (`noindex, follow`) |
 |---|---|---:|---:|---:|

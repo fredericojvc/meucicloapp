@@ -14,11 +14,11 @@
   <title>O perigo silencioso de terceirizar a mente do seu filho para a inteligência artificial • Meu Ciclo</title>
   <meta name="description" content="Ao receber a informação mastigada por um chat, o estudante perde o hábito da leitura, a retenção na memória e o julgamento crítico. Entenda por que o verdadeiro improviso exige repertório.">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://meuciclo.app.br/artigos/terceirizar-mente-inteligencia-artificial.html">
+  <link rel="canonical" href="https://meuciclo.app.br/artigos/terceirizar-mente-inteligencia-artificial">
 
   <!-- Open Graph / Redes Sociais -->
   <meta property="og:type" content="article">
-  <meta property="og:url" content="https://meuciclo.app.br/artigos/terceirizar-mente-inteligencia-artificial.html">
+  <meta property="og:url" content="https://meuciclo.app.br/artigos/terceirizar-mente-inteligencia-artificial">
   <meta property="og:title" content="O perigo silencioso de terceirizar a mente do seu filho para a inteligência artificial">
   <meta property="og:description" content="Ao receber a informação mastigada por um chat, o estudante perde o hábito da leitura, a retenção na memória e o julgamento crítico. Entenda por que o verdadeiro improviso exige repertório.">
   <meta property="og:image" content="https://meuciclo.app.br/images/artigo-terceirizar-mente-ia.jpg">
@@ -37,35 +37,82 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Schema.org Article Structured Data -->
+  <!-- Schema.org @graph (Organization, Person, Article) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "O perigo silencioso de terceirizar a mente do seu filho para a inteligência artificial",
-    "image": [
-      "https://meuciclo.app.br/images/artigo-terceirizar-mente-ia.jpg"
-    ],
-    "datePublished": "2026-11-18T00:00:00-03:00",
-    "dateModified": "2026-11-18T00:00:00-03:00",
-    "author": {
-      "@type": "Person",
-      "name": "Frederico Juliano"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Meu Ciclo",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://meuciclo.app.br/logo.svg"
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://meuciclo.app.br/#organization",
+        "name": "Meu Ciclo",
+        "url": "https://meuciclo.app.br/",
+        "email": "contato@meuciclo.app.br",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://meuciclo.app.br/icon-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "sameAs": [
+          "https://play.google.com/store/apps/details?id=com.meuciclo.app"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://meuciclo.app.br/autor/frederico-juliano#person",
+        "name": "Frederico Juliano",
+        "url": "https://meuciclo.app.br/autor/frederico-juliano",
+        "jobTitle": "Criador e Desenvolvedor do Meu Ciclo",
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "PUC Minas"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "IBMEC"
+          }
+        ],
+        "knowsAbout": [
+          "Ciclo de Estudos",
+          "Revisão Espaçada",
+          "Edital Verticalizado",
+          "Preparação para Concursos Públicos",
+          "Ciência da Aprendizagem",
+          "Telecomunicações",
+          "Gestão Executiva",
+          "Direito"
+        ],
+        "worksFor": {
+          "@id": "https://meuciclo.app.br/#organization"
+        }
+      },
+      {
+        "@type": "Article",
+        "@id": "https://meuciclo.app.br/artigos/terceirizar-mente-inteligencia-artificial#article",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://meuciclo.app.br/artigos/terceirizar-mente-inteligencia-artificial"
+        },
+        "headline": "O perigo silencioso de terceirizar a mente do seu filho para a inteligência artificial",
+        "image": [
+          "https://meuciclo.app.br/images/artigo-terceirizar-mente-ia.jpg"
+        ],
+        "datePublished": "2026-11-18T00:00:00-03:00",
+        "dateModified": "2026-11-18T00:00:00-03:00",
+        "author": {
+          "@id": "https://meuciclo.app.br/autor/frederico-juliano#person"
+        },
+        "publisher": {
+          "@id": "https://meuciclo.app.br/#organization"
+        },
+        "description": "Ao receber a informação mastigada por um chat, o estudante perde o hábito da leitura, a retenção na memória e o julgamento crítico. Entenda por que o verdadeiro improviso exige repertório."
       }
-    },
-    "description": "Ao receber a informação mastigada por um chat, o estudante perde o hábito da leitura, a retenção na memória e o julgamento crítico. Entenda por que o verdadeiro improviso exige repertório."
+    ]
   }
   </script>
 
-  <!-- Favicon Oficial -->
-  <link rel="icon" type="image/svg+xml" href="/logo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -780,6 +827,100 @@
       display: block;
     }
 
+    /* Byline & Caixa de Autor (E-E-A-T) */
+    .author-byline-link {
+      color: var(--brand-navy-950);
+      font-weight: 800;
+      text-decoration: underline;
+      text-decoration-color: rgba(197, 155, 39, 0.7);
+      text-underline-offset: 3px;
+    }
+    .author-byline-link:hover {
+      color: #8A6914;
+    }
+    .article-author-box {
+      display: flex;
+      align-items: flex-start;
+      gap: 1.25rem;
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-left: 4px solid #C59B27;
+      border-radius: 16px;
+      padding: 1.5rem;
+      margin: 2.25rem 0;
+    }
+    .article-author-avatar {
+      width: 58px;
+      height: 58px;
+      border-radius: 14px;
+      flex-shrink: 0;
+      background: linear-gradient(135deg, #142E54 0%, #0B192C 100%);
+      border: 2px solid #C59B27;
+      color: #E5C365;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 1.2rem;
+      letter-spacing: -0.02em;
+    }
+    .article-author-info {
+      flex: 1;
+      min-width: 0;
+    }
+    .article-author-kicker {
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #8A6914;
+      margin-bottom: 0.25rem;
+    }
+    .article-author-name {
+      font-size: 1.05rem;
+      font-weight: 900;
+      color: var(--brand-navy-950);
+      margin: 0 0 0.2rem 0;
+    }
+    .article-author-name a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .article-author-name a:hover {
+      text-decoration: underline;
+    }
+    .article-author-role {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--slate-600);
+      margin-bottom: 0.55rem;
+    }
+    .article-author-bio {
+      font-size: 0.9rem;
+      color: var(--slate-600);
+      line-height: 1.6;
+      margin: 0 0 0.75rem 0;
+    }
+    .article-author-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.84rem;
+      font-weight: 800;
+    }
+    .article-author-links a {
+      color: var(--brand-navy-800);
+      text-decoration: underline;
+      text-decoration-color: rgba(197, 155, 39, 0.7);
+      text-underline-offset: 3px;
+    }
+    @media (max-width: 600px) {
+      .article-author-box {
+        flex-direction: column;
+        padding: 1.25rem;
+      }
+    }
+
     /* Footer */
     .site-footer {
       background: #0B132B;
@@ -1044,7 +1185,7 @@
         <h1>O perigo silencioso de terceirizar a mente do seu filho para a inteligência artificial</h1>
 
         <div class="article-meta">
-          <span>Por <strong>Frederico Juliano</strong></span>
+          <span>Por <a href="/autor/frederico-juliano" class="author-byline-link">Frederico Juliano</a> &mdash; Criador do Meu Ciclo | Direito (PUC Minas) e MBA Executivo (IBMEC)</span>
           <span>&bull;</span>
           <time datetime="2026-11-18">18 de novembro de 2026</time>
           <span>&bull;</span>
@@ -1145,6 +1286,23 @@
         </div>
       </div>
 
+      <!-- Caixa de Autor -->
+      <aside class="article-author-box" aria-label="Sobre o autor">
+        <div class="article-author-avatar" aria-hidden="true">FJ</div>
+        <div class="article-author-info">
+          <div class="article-author-kicker">Sobre o Autor</div>
+          <h3 class="article-author-name"><a href="/autor/frederico-juliano">Frederico Juliano</a></h3>
+          <div class="article-author-role">Criador do Meu Ciclo &bull; Direito (PUC Minas) &bull; MBA Executivo (IBMEC)</div>
+          <p class="article-author-bio">
+            Bacharel em Direito pela PUC Minas e pós-graduado com MBA Executivo pelo IBMEC, soma mais de 10 anos de experiência em Telecom e mais de 10 anos de vivência prática na preparação para concursos públicos. Criador e desenvolvedor do aplicativo Meu Ciclo (<code>com.meuciclo.app</code>).
+          </p>
+          <div class="article-author-links">
+            <a href="/autor/frederico-juliano">Ver perfil completo do autor &rarr;</a>
+            <a href="/sobre">Sobre o Meu Ciclo</a>
+          </div>
+        </div>
+      </aside>
+
       <!-- Card de Conversão Contextual -->
       <section class="article-cta-card">
         <div class="article-cta-tag">
@@ -1220,6 +1378,10 @@
         &copy; 2026 Meu Ciclo. Todos os direitos reservados.
       </div>
       <div class="footer-meta-links">
+        <a href="/sobre">Sobre</a>
+        <span class="meta-sep">|</span>
+        <a href="/autor/frederico-juliano">Autor</a>
+        <span class="meta-sep">|</span>
         <a href="/politica-de-privacidade">Política de Privacidade</a>
         <span class="meta-sep">|</span>
         <a href="/termos-de-uso">Termos de Uso</a>

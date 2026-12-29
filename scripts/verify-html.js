@@ -274,6 +274,8 @@ console.log('11. ✓ SEO & Crawling: sitemap.xml e robots.txt validados com 9 ro
 // 8. Verificação de Telemetria: Google Tag (GTM-WHLK3Q8M) e Rastreamento de Cliques
 const publicHtmlFiles = [
   'public/index.html',
+  'public/sobre.html',
+  'public/autor/frederico-juliano.html',
   'public/concursos.html',
   'public/artigos/index.html',
   'public/artigos/perigo-estudar-baseado-em-palpites.html',

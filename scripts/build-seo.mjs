@@ -219,6 +219,10 @@ const SHARED_FOOTER = `  <!-- Rodapé Institucional -->
     <div class="container footer-meta-bar">
       <div class="footer-meta-copy">&copy; 2026 Meu Ciclo. Todos os direitos reservados.</div>
       <div class="footer-meta-links">
+        <a href="/sobre">Sobre</a>
+        <span class="meta-sep">|</span>
+        <a href="/autor/frederico-juliano">Autor</a>
+        <span class="meta-sep">|</span>
         <a href="/politica-de-privacidade">Política de Privacidade</a>
         <span class="meta-sep">|</span>
         <a href="/termos-de-uso">Termos de Uso</a>
@@ -871,10 +875,38 @@ for (const item of radarData) {
 }
 
 // =========================================================================
+// SINCRONIZA LISTA AUTOMÁTICA DE ARTIGOS NA PÁGINA DO AUTOR
+// =========================================================================
+const authorPagePath = path.join(PUBLIC_DIR, 'autor', 'frederico-juliano.html');
+if (fs.existsSync(authorPagePath)) {
+  const artigosDir = path.join(PUBLIC_DIR, 'artigos');
+  const articleFiles = fs.readdirSync(artigosDir).filter(f => f.endsWith('.html') && f !== 'index.html');
+  const articlesMeta = articleFiles.map(file => {
+    const html = fs.readFileSync(path.join(artigosDir, file), 'utf8');
+    const slug = file.replace(/\.html$/, '');
+    const title = (html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1]?.replace(/<[^>]+>/g, '').trim() || slug;
+    const desc = (html.match(/<meta\s+name="description"\s+content="([^"]+)"/) || [])[1] || '';
+    const isoDate = (html.match(/<time\s+datetime="(\d{4}-\d{2}-\d{2})"/) || [])[1] || '2026-01-01';
+    const readTime = (html.match(/(\d+\s*min\s*de\s*leitura)/i) || [])[1] || '5 min de leitura';
+    return { slug, title, desc, isoDate, readTime };
+  }).sort((a, b) => b.isoDate.localeCompare(a.isoDate));
+
+  const cardsHtml = `<!-- AUTHOR_ARTICLES_START -->\n        <div class="author-articles-grid">\n${articlesMeta
+    .map(a => `          <a href="/artigos/${a.slug}" class="author-article-card">\n            <div>\n              <div class="author-article-meta">${formatDateBr(a.isoDate)} &bull; ${escapeHtml(a.readTime)}</div>\n              <div class="author-article-title" style="margin-top: 0.45rem;">${escapeHtml(a.title)}</div>\n              <p class="author-article-excerpt" style="margin-top: 0.45rem;">${escapeHtml(a.desc)}</p>\n            </div>\n            <div class="author-article-cta">Ler artigo completo &rarr;</div>\n          </a>`)
+    .join('\n\n')}\n        </div>\n        <!-- AUTHOR_ARTICLES_END -->`;
+
+  const authorHtml = fs.readFileSync(authorPagePath, 'utf8');
+  const updatedAuthorHtml = authorHtml.replace(/<!-- AUTHOR_ARTICLES_START -->[\s\S]*?<!-- AUTHOR_ARTICLES_END -->/, cardsHtml);
+  fs.writeFileSync(authorPagePath, updatedAuthorHtml, 'utf8');
+}
+
+// =========================================================================
 // ATUALIZA sitemap.xml (preservando rotas existentes + índices + validadas)
 // =========================================================================
 const baseRoutes = [
   { loc: `${SITE_ORIGIN}/`, lastmod: '2026-12-29', changefreq: 'daily', priority: '1.0' },
+  { loc: `${SITE_ORIGIN}/sobre`, lastmod: '2026-12-29', changefreq: 'monthly', priority: '0.7' },
+  { loc: `${SITE_ORIGIN}/autor/frederico-juliano`, lastmod: '2026-12-29', changefreq: 'monthly', priority: '0.7' },
   { loc: `${SITE_ORIGIN}/concursos`, lastmod: '2026-12-29', changefreq: 'daily', priority: '0.9' },
   { loc: `${SITE_ORIGIN}/editais/`, lastmod: '2026-12-29', changefreq: 'weekly', priority: '0.9' },
   { loc: `${SITE_ORIGIN}/taf/`, lastmod: '2026-12-29', changefreq: 'weekly', priority: '0.9' },
