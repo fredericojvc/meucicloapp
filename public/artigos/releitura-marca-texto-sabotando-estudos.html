@@ -39,78 +39,107 @@
 
   <!-- Schema.org @graph (Organization, Person, Article) -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://meuciclo.app.br/#organization",
-        "name": "Meu Ciclo",
-        "url": "https://meuciclo.app.br/",
-        "email": "contato@meuciclo.app.br",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://meuciclo.app.br/icon-512.png",
-          "width": 512,
-          "height": 512
-        },
-        "sameAs": [
-          "https://play.google.com/store/apps/details?id=com.meuciclo.app"
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://meuciclo.app.br/#organization",
+      "name": "Meu Ciclo",
+      "url": "https://meuciclo.app.br/",
+      "email": "contato@meuciclo.app.br",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://meuciclo.app.br/icon-512.png",
+        "width": 512,
+        "height": 512
       },
-      {
-        "@type": "Person",
-        "@id": "https://meuciclo.app.br/autor/frederico-juliano#person",
-        "name": "Frederico Juliano",
-        "url": "https://meuciclo.app.br/autor/frederico-juliano",
-        "jobTitle": "Criador e Desenvolvedor do Meu Ciclo",
-        "alumniOf": [
-          {
-            "@type": "CollegeOrUniversity",
-            "name": "PUC Minas"
-          },
-          {
-            "@type": "CollegeOrUniversity",
-            "name": "IBMEC"
-          }
-        ],
-        "knowsAbout": [
-          "Ciclo de Estudos",
-          "Revisão Espaçada",
-          "Edital Verticalizado",
-          "Preparação para Concursos Públicos",
-          "Ciência da Aprendizagem",
-          "Telecomunicações",
-          "Gestão Executiva",
-          "Direito"
-        ],
-        "worksFor": {
-          "@id": "https://meuciclo.app.br/#organization"
+      "sameAs": [
+        "https://play.google.com/store/apps/details?id=com.meuciclo.app"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://meuciclo.app.br/autor/frederico-juliano#person",
+      "name": "Frederico Juliano",
+      "url": "https://meuciclo.app.br/autor/frederico-juliano",
+      "jobTitle": "Criador e Desenvolvedor do Meu Ciclo",
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "PUC Minas"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "IBMEC"
         }
-      },
-      {
-        "@type": "Article",
-        "@id": "https://meuciclo.app.br/artigos/releitura-marca-texto-sabotando-estudos#article",
-        "mainEntityOfPage": {
-          "@type": "WebPage",
-          "@id": "https://meuciclo.app.br/artigos/releitura-marca-texto-sabotando-estudos"
-        },
-        "headline": "Por que horas de releitura e marca-texto estão sabotando os estudos do seu filho",
-        "image": [
-          "https://meuciclo.app.br/images/artigo-releitura-marca-texto.jpg"
-        ],
-        "datePublished": "2026-11-23T00:00:00-03:00",
-        "dateModified": "2026-11-23T00:00:00-03:00",
-        "author": {
-          "@id": "https://meuciclo.app.br/autor/frederico-juliano#person"
-        },
-        "publisher": {
-          "@id": "https://meuciclo.app.br/#organization"
-        },
-        "description": "Você já viu a mesa de estudos do seu filho coberta de resumos coloridos? Entenda por que a ilusão de fluência sabota o aprendizado e como a prática de resgate constrói memória real."
+      ],
+      "knowsAbout": [
+        "Ciclo de Estudos",
+        "Revisão Espaçada",
+        "Edital Verticalizado",
+        "Preparação para Concursos Públicos",
+        "Ciência da Aprendizagem",
+        "Telecomunicações",
+        "Gestão Executiva",
+        "Direito"
+      ],
+      "worksFor": {
+        "@id": "https://meuciclo.app.br/#organization"
       }
-    ]
-  }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://meuciclo.app.br/artigos/releitura-marca-texto-sabotando-estudos#article",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://meuciclo.app.br/artigos/releitura-marca-texto-sabotando-estudos"
+      },
+      "headline": "Por que horas de releitura e marca-texto estão sabotando os estudos do seu filho",
+      "image": [
+        "https://meuciclo.app.br/images/artigo-releitura-marca-texto.jpg"
+      ],
+      "datePublished": "2026-11-23T00:00:00-03:00",
+      "dateModified": "2026-11-23T00:00:00-03:00",
+      "author": {
+        "@id": "https://meuciclo.app.br/autor/frederico-juliano#person"
+      },
+      "publisher": {
+        "@id": "https://meuciclo.app.br/#organization"
+      },
+      "description": "Você já viu a mesa de estudos do seu filho coberta de resumos coloridos? Entenda por que a ilusão de fluência sabota o aprendizado e como a prática de resgate constrói memória real."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://meuciclo.app.br/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Artigos",
+          "item": "https://meuciclo.app.br/artigos/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Ciência da Aprendizagem",
+          "item": "https://meuciclo.app.br/artigos/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Por que horas de releitura e marca-texto estão sabotando os estudos do seu filho",
+          "item": "https://meuciclo.app.br/artigos/releitura-marca-texto-sabotando-estudos"
+        }
+      ]
+    }
+  ]
+}
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -769,6 +798,117 @@
       margin-top: 0.85rem;
     }
 
+
+    /* Sumário, Nota Editorial & Artigos Relacionados */
+    .article-toc {
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-left: 4px solid #C59B27;
+      border-radius: 14px;
+      padding: 1.15rem 1.35rem;
+      margin: 0 0 2rem 0;
+    }
+    .article-toc-title {
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #8A6914;
+      margin-bottom: 0.65rem;
+    }
+    .article-toc ol {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+    .article-toc a {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: #0B192C;
+      text-decoration: none;
+    }
+    .article-toc a:hover {
+      color: #8A6914;
+      text-decoration: underline;
+    }
+    .article-content h2[id] {
+      scroll-margin-top: 96px;
+    }
+    .article-editorial-note {
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: 14px;
+      padding: 1.25rem 1.4rem;
+      margin: 0 0 2rem 0;
+      font-size: 0.88rem;
+      color: #475569;
+      line-height: 1.65;
+    }
+    .article-editorial-note h3 {
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #0B192C;
+      margin: 0 0 0.45rem 0;
+    }
+    .article-editorial-note a {
+      color: #142E54;
+      font-weight: 700;
+      text-decoration: underline;
+    }
+    .article-related-section {
+      margin: 2.25rem 0;
+    }
+    .article-related-section h3 {
+      font-size: 1.15rem;
+      font-weight: 900;
+      color: #0B192C;
+      margin: 0 0 1rem 0;
+    }
+    .article-related-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+    .article-related-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.65rem;
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 14px;
+      padding: 1.15rem 1.25rem;
+      text-decoration: none;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .article-related-card:hover {
+      transform: translateY(-2px);
+      border-color: #C59B27;
+      box-shadow: 0 10px 22px rgba(11, 25, 44, 0.08);
+    }
+    .article-related-tag {
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: #8A6914;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .article-related-title {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: #0B192C;
+      line-height: 1.4;
+    }
+    .article-related-cta {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: #142E54;
+    }
+
     /* Byline & Caixa de Autor (E-E-A-T) */
     .author-byline-link {
       color: var(--brand-navy-950);
@@ -1092,7 +1232,9 @@
         <div class="article-meta">
           <span>Por <a href="/autor/frederico-juliano" class="author-byline-link">Frederico Juliano</a> &mdash; Criador do Meu Ciclo | Direito (PUC Minas) e MBA Executivo (IBMEC)</span>
           <span>&bull;</span>
-          <time datetime="2026-11-23">23 de novembro de 2026</time>
+          <span>Publicado em <time datetime="2026-11-23">23 de novembro de 2026</time></span>
+          <span>&bull;</span>
+          <span>Atualizado em <time datetime="2026-11-23">23 de novembro de 2026</time></span>
           <span>&bull;</span>
           <span>5 min de leitura</span>
         </div>
@@ -1107,7 +1249,19 @@
       </figure>
 
       <!-- Corpo do Texto (Preservação Integral) -->
-      <article class="article-content">
+            <!-- Sumário do Artigo -->
+      <nav class="article-toc" aria-label="Sumário">
+        <div class="article-toc-title">Neste artigo</div>
+        <ol>
+          <li><a href="#a-ilusao-da-fluencia">A ilusão da fluência</a></li>
+          <li><a href="#o-rebatedor-e-os-modelos-mentais">O rebatedor e os modelos mentais</a></li>
+          <li><a href="#o-estudo-eficiente-exige-atrito">O estudo eficiente exige atrito</a></li>
+          <li><a href="#tres-ajustes-para-multiplicar-a-retencao">Três ajustes para multiplicar a retenção</a></li>
+          <li><a href="#o-erro-e-o-combustivel-da-expertise">O erro é o combustível da expertise</a></li>
+        </ol>
+      </nav>
+
+<article class="article-content">
         <p>Você já viu a mesa de estudos do seu filho coberta de resumos coloridos e livros sublinhados de ponta a ponta?</p>
 
         <p>Ele passa a tarde inteira lendo e relendo o mesmo capítulo. No fim do dia, fecha o caderno com a sensação de dever cumprido e domínio total da matéria.</p>
@@ -1116,7 +1270,7 @@
 
         <p>Isso não é falta de inteligência ou desatenção. É o resultado direto de um erro metodológico grave: confundir familiaridade com aprendizagem real.</p>
 
-        <h2>A ilusão da fluência</h2>
+        <h2 id="a-ilusao-da-fluencia">A ilusão da fluência</h2>
 
         <p>A releitura repetitiva e a prática na força bruta — aquela insistência mecânica em um único tema horas a fio — são as estratégias favoritas da maioria dos estudantes.</p>
 
@@ -1126,7 +1280,7 @@
 
         <p>O problema é que reconhecer uma informação na página não significa saber extraí-la da memória quando o livro está fechado. A aprendizagem fácil é como escrever na areia: parece nítida hoje, mas amanhã se esvai.</p>
 
-        <h2>O rebatedor e os modelos mentais</h2>
+        <h2 id="o-rebatedor-e-os-modelos-mentais">O rebatedor e os modelos mentais</h2>
 
         <p>Para entender como a expertise verdadeira é construída, observe um rebatedor profissional de beisebol.</p>
 
@@ -1136,7 +1290,7 @@
 
         <p>Se esse jogador treinasse apenas rebatendo o mesmo tipo de bola parada, mil vezes seguidas, ele teria uma sensação maravilhosa de acerto no treino e seria humilhado no jogo real.</p>
 
-        <h2>O estudo eficiente exige atrito</h2>
+        <h2 id="o-estudo-eficiente-exige-atrito">O estudo eficiente exige atrito</h2>
 
         <p>A ciência da aprendizagem mostra que o cérebro não retém o que entra fácil. As vias neurais se fortalecem quando você força o cérebro a buscar uma informação que já estava começando a esfriar.</p>
 
@@ -1144,7 +1298,7 @@
 
         <p>Se o estudo parece fácil e confortável demais, o cérebro não está construindo memória — está apenas passando o tempo.</p>
 
-        <h2>Três ajustes para multiplicar a retenção</h2>
+        <h2 id="tres-ajustes-para-multiplicar-a-retencao">Três ajustes para multiplicar a retenção</h2>
 
         <p>Para transformar horas de estudo em desempenho real nas provas, seu filho precisa abandonar o conforto da leitura passiva e adotar o esforço ativo:</p>
 
@@ -1154,7 +1308,7 @@
           <li><strong>Elaboração:</strong> Conecte o novo assunto a algo que já faz parte da realidade dele. Explicar um princípio de física usando o funcionamento de um ar-condicionado ou de um carro cria âncoras mentais muito mais fortes do que decorar definições abstratas.</li>
         </ul>
 
-        <h2>O erro é o combustível da expertise</h2>
+        <h2 id="o-erro-e-o-combustivel-da-expertise">O erro é o combustível da expertise</h2>
 
         <p>Muita gente ainda acredita que a capacidade intelectual é uma loteria genética: ou você nasce bom em exatas, ou não nasce.</p>
 
@@ -1275,11 +1429,7 @@
         <span class="meta-sep">|</span>
         <a href="/autor/frederico-juliano">Autor</a>
         <span class="meta-sep">|</span>
-        <a href="/politica-de-privacidade">Política de Privacidade</a>
-        <span class="meta-sep">|</span>
-        <a href="/termos-de-uso">Termos de Uso</a>
-        <span class="meta-sep">|</span>
-        <a href="/exclusao-de-dados">Exclusão de Dados</a>
+        <a href="/politica-editorial">Política Editorial</a>
         <span class="meta-sep">|</span>
         <a href="mailto:contato@meuciclo.app.br">Fale Conosco</a>
       </div>

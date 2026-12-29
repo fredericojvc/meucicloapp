@@ -848,6 +848,35 @@
       flex-direction: column;
       align-items: center;
     }
+
+    .artigos-cluster-filter {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 1.75rem;
+    }
+    .cluster-filter-btn {
+      padding: 0.5rem 1rem;
+      border-radius: 999px;
+      border: 1px solid #CBD5E1;
+      background: #FFFFFF;
+      color: #334155;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.18s ease;
+    }
+    .cluster-filter-btn:hover {
+      border-color: #C59B27;
+      color: #0B192C;
+    }
+    .cluster-filter-btn.active {
+      background: #0B192C;
+      border-color: #0B192C;
+      color: #E5C365;
+    }
   </style>
 </head>
 <body>
@@ -964,9 +993,10 @@
   <!-- Seção Principal de Artigos -->
   <main class="main-section">
     <div class="container">
-      <div class="editorial-grid">
+      <div class="artigos-cluster-filter" id="artigos-cluster-filter" role="tablist" aria-label="Filtrar artigos por trilha"></div>
+      <div class="editorial-grid" id="artigos-grid">
         <!-- Artigo 03 (Mais recente / Destaque) -->
-        <article class="editorial-featured-card">
+        <article class="editorial-featured-card" data-cluster="Ciência da Aprendizagem">
           <div class="editorial-card-thumb">
             <img src="/images/artigo-perigo-estudar-palpites.jpg" alt="Comparativo entre a ilusão do palpite com leitura passiva e o estudo ativo baseado em evidências científicas" loading="lazy" width="600" height="340">
           </div>
@@ -991,7 +1021,7 @@
         </article>
 
         <!-- Artigo 02 -->
-        <article class="editorial-featured-card">
+        <article class="editorial-featured-card" data-cluster="Ciência da Aprendizagem">
           <div class="editorial-card-thumb">
             <img src="/images/artigo-releitura-marca-texto.jpg" alt="Estudante com resumos e livros sublinhados com marca-textos coloridos" loading="lazy" width="600" height="340">
           </div>
@@ -1016,7 +1046,7 @@
         </article>
 
         <!-- Artigo 01 -->
-        <article class="editorial-featured-card">
+        <article class="editorial-featured-card" data-cluster="Ciência da Aprendizagem">
           <div class="editorial-card-thumb">
             <img src="/images/artigo-terceirizar-mente-ia.jpg" alt="Ilustração do artigo: Piloto Matt Brown em cabine noturna com representação do cérebro e livros" loading="lazy" width="600" height="340">
           </div>
@@ -1109,11 +1139,7 @@
         <span class="meta-sep">|</span>
         <a href="/autor/frederico-juliano">Autor</a>
         <span class="meta-sep">|</span>
-        <a href="/politica-de-privacidade">Política de Privacidade</a>
-        <span class="meta-sep">|</span>
-        <a href="/termos-de-uso">Termos de Uso</a>
-        <span class="meta-sep">|</span>
-        <a href="/exclusao-de-dados">Exclusão de Dados</a>
+        <a href="/politica-editorial">Política Editorial</a>
         <span class="meta-sep">|</span>
         <a href="mailto:contato@meuciclo.app.br">Fale Conosco</a>
       </div>
@@ -1276,6 +1302,40 @@
         }
       }
     });
+  </script>
+
+  <script>
+    (function initArtigosClusterFilter() {
+      const bar = document.getElementById('artigos-cluster-filter');
+      const cards = Array.from(document.querySelectorAll('#artigos-grid .editorial-featured-card'));
+      if (!bar || !cards.length) return;
+      const orderedClusters = ['Planejamento e Ciclo', 'Ciência da Aprendizagem', 'Execução e Diagnóstico', 'Treino e TAF'];
+      const present = orderedClusters.filter(c => cards.some(card => card.dataset.cluster === c));
+      const buttons = [{ label: 'Todos (' + cards.length + ')', value: 'all' }].concat(
+        present.map(c => ({ label: c + ' (' + cards.filter(card => card.dataset.cluster === c).length + ')', value: c }))
+      );
+      bar.innerHTML = '';
+      buttons.forEach((b, i) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'cluster-filter-btn' + (i === 0 ? ' active' : '');
+        btn.textContent = b.label;
+        btn.setAttribute('role', 'tab');
+        btn.setAttribute('aria-selected', i === 0 ? 'true' : 'false');
+        btn.addEventListener('click', () => {
+          bar.querySelectorAll('.cluster-filter-btn').forEach(x => {
+            x.classList.remove('active');
+            x.setAttribute('aria-selected', 'false');
+          });
+          btn.classList.add('active');
+          btn.setAttribute('aria-selected', 'true');
+          cards.forEach(card => {
+            card.style.display = (b.value === 'all' || card.dataset.cluster === b.value) ? '' : 'none';
+          });
+        });
+        bar.appendChild(btn);
+      });
+    })();
   </script>
 </body>
 </html>

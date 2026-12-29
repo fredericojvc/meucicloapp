@@ -255,6 +255,9 @@ const expectedRoutes = [
   'https://meuciclo.app.br/artigos/perigo-estudar-baseado-em-palpites',
   'https://meuciclo.app.br/artigos/releitura-marca-texto-sabotando-estudos',
   'https://meuciclo.app.br/artigos/terceirizar-mente-inteligencia-artificial',
+  'https://meuciclo.app.br/sobre',
+  'https://meuciclo.app.br/autor/frederico-juliano',
+  'https://meuciclo.app.br/politica-editorial',
   'https://meuciclo.app.br/politica-de-privacidade',
   'https://meuciclo.app.br/termos-de-uso',
   'https://meuciclo.app.br/exclusao-de-dados'
@@ -289,6 +292,7 @@ const publicHtmlFiles = [
   'public/index.html',
   'public/sobre.html',
   'public/autor/frederico-juliano.html',
+  'public/politica-editorial.html',
   'public/concursos.html',
   'public/artigos/index.html',
   'public/artigos/perigo-estudar-baseado-em-palpites.html',

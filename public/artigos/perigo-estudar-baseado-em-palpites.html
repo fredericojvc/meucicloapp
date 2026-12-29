@@ -39,78 +39,107 @@
 
   <!-- Schema.org @graph (Organization, Person, Article) -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://meuciclo.app.br/#organization",
-        "name": "Meu Ciclo",
-        "url": "https://meuciclo.app.br/",
-        "email": "contato@meuciclo.app.br",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://meuciclo.app.br/icon-512.png",
-          "width": 512,
-          "height": 512
-        },
-        "sameAs": [
-          "https://play.google.com/store/apps/details?id=com.meuciclo.app"
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://meuciclo.app.br/#organization",
+      "name": "Meu Ciclo",
+      "url": "https://meuciclo.app.br/",
+      "email": "contato@meuciclo.app.br",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://meuciclo.app.br/icon-512.png",
+        "width": 512,
+        "height": 512
       },
-      {
-        "@type": "Person",
-        "@id": "https://meuciclo.app.br/autor/frederico-juliano#person",
-        "name": "Frederico Juliano",
-        "url": "https://meuciclo.app.br/autor/frederico-juliano",
-        "jobTitle": "Criador e Desenvolvedor do Meu Ciclo",
-        "alumniOf": [
-          {
-            "@type": "CollegeOrUniversity",
-            "name": "PUC Minas"
-          },
-          {
-            "@type": "CollegeOrUniversity",
-            "name": "IBMEC"
-          }
-        ],
-        "knowsAbout": [
-          "Ciclo de Estudos",
-          "Revisão Espaçada",
-          "Edital Verticalizado",
-          "Preparação para Concursos Públicos",
-          "Ciência da Aprendizagem",
-          "Telecomunicações",
-          "Gestão Executiva",
-          "Direito"
-        ],
-        "worksFor": {
-          "@id": "https://meuciclo.app.br/#organization"
+      "sameAs": [
+        "https://play.google.com/store/apps/details?id=com.meuciclo.app"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://meuciclo.app.br/autor/frederico-juliano#person",
+      "name": "Frederico Juliano",
+      "url": "https://meuciclo.app.br/autor/frederico-juliano",
+      "jobTitle": "Criador e Desenvolvedor do Meu Ciclo",
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "PUC Minas"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "IBMEC"
         }
-      },
-      {
-        "@type": "Article",
-        "@id": "https://meuciclo.app.br/artigos/perigo-estudar-baseado-em-palpites#article",
-        "mainEntityOfPage": {
-          "@type": "WebPage",
-          "@id": "https://meuciclo.app.br/artigos/perigo-estudar-baseado-em-palpites"
-        },
-        "headline": "O perigo de estudar baseado em palpites: por que a intuição do seu filho está falhando com ele",
-        "image": [
-          "https://meuciclo.app.br/images/artigo-perigo-estudar-palpites.jpg"
-        ],
-        "datePublished": "2026-11-24T00:00:00-03:00",
-        "dateModified": "2026-11-24T00:00:00-03:00",
-        "author": {
-          "@id": "https://meuciclo.app.br/autor/frederico-juliano#person"
-        },
-        "publisher": {
-          "@id": "https://meuciclo.app.br/#organization"
-        },
-        "description": "Descubra por que a intuição do seu filho é uma péssima conselheira nos estudos e como a psicologia cognitiva comprova a superioridade do estudo ativo, espaçado e intercalado."
+      ],
+      "knowsAbout": [
+        "Ciclo de Estudos",
+        "Revisão Espaçada",
+        "Edital Verticalizado",
+        "Preparação para Concursos Públicos",
+        "Ciência da Aprendizagem",
+        "Telecomunicações",
+        "Gestão Executiva",
+        "Direito"
+      ],
+      "worksFor": {
+        "@id": "https://meuciclo.app.br/#organization"
       }
-    ]
-  }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://meuciclo.app.br/artigos/perigo-estudar-baseado-em-palpites#article",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://meuciclo.app.br/artigos/perigo-estudar-baseado-em-palpites"
+      },
+      "headline": "O perigo de estudar baseado em palpites: por que a intuição do seu filho está falhando com ele",
+      "image": [
+        "https://meuciclo.app.br/images/artigo-perigo-estudar-palpites.jpg"
+      ],
+      "datePublished": "2026-11-24T00:00:00-03:00",
+      "dateModified": "2026-11-24T00:00:00-03:00",
+      "author": {
+        "@id": "https://meuciclo.app.br/autor/frederico-juliano#person"
+      },
+      "publisher": {
+        "@id": "https://meuciclo.app.br/#organization"
+      },
+      "description": "Descubra por que a intuição do seu filho é uma péssima conselheira nos estudos e como a psicologia cognitiva comprova a superioridade do estudo ativo, espaçado e intercalado."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://meuciclo.app.br/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Artigos",
+          "item": "https://meuciclo.app.br/artigos/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Ciência da Aprendizagem",
+          "item": "https://meuciclo.app.br/artigos/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "O perigo de estudar baseado em palpites: por que a intuição do seu filho está falhando com ele",
+          "item": "https://meuciclo.app.br/artigos/perigo-estudar-baseado-em-palpites"
+        }
+      ]
+    }
+  ]
+}
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -769,6 +798,117 @@
       margin-top: 0.85rem;
     }
 
+
+    /* Sumário, Nota Editorial & Artigos Relacionados */
+    .article-toc {
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-left: 4px solid #C59B27;
+      border-radius: 14px;
+      padding: 1.15rem 1.35rem;
+      margin: 0 0 2rem 0;
+    }
+    .article-toc-title {
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #8A6914;
+      margin-bottom: 0.65rem;
+    }
+    .article-toc ol {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+    .article-toc a {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: #0B192C;
+      text-decoration: none;
+    }
+    .article-toc a:hover {
+      color: #8A6914;
+      text-decoration: underline;
+    }
+    .article-content h2[id] {
+      scroll-margin-top: 96px;
+    }
+    .article-editorial-note {
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: 14px;
+      padding: 1.25rem 1.4rem;
+      margin: 0 0 2rem 0;
+      font-size: 0.88rem;
+      color: #475569;
+      line-height: 1.65;
+    }
+    .article-editorial-note h3 {
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #0B192C;
+      margin: 0 0 0.45rem 0;
+    }
+    .article-editorial-note a {
+      color: #142E54;
+      font-weight: 700;
+      text-decoration: underline;
+    }
+    .article-related-section {
+      margin: 2.25rem 0;
+    }
+    .article-related-section h3 {
+      font-size: 1.15rem;
+      font-weight: 900;
+      color: #0B192C;
+      margin: 0 0 1rem 0;
+    }
+    .article-related-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+    .article-related-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.65rem;
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 14px;
+      padding: 1.15rem 1.25rem;
+      text-decoration: none;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .article-related-card:hover {
+      transform: translateY(-2px);
+      border-color: #C59B27;
+      box-shadow: 0 10px 22px rgba(11, 25, 44, 0.08);
+    }
+    .article-related-tag {
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: #8A6914;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .article-related-title {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: #0B192C;
+      line-height: 1.4;
+    }
+    .article-related-cta {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: #142E54;
+    }
+
     /* Byline & Caixa de Autor (E-E-A-T) */
     .author-byline-link {
       color: var(--brand-navy-950);
@@ -1092,7 +1232,9 @@
         <div class="article-meta">
           <span>Por <a href="/autor/frederico-juliano" class="author-byline-link">Frederico Juliano</a> &mdash; Criador do Meu Ciclo | Direito (PUC Minas) e MBA Executivo (IBMEC)</span>
           <span>&bull;</span>
-          <time datetime="2026-11-24">24 de novembro de 2026</time>
+          <span>Publicado em <time datetime="2026-11-24">24 de novembro de 2026</time></span>
+          <span>&bull;</span>
+          <span>Atualizado em <time datetime="2026-11-24">24 de novembro de 2026</time></span>
           <span>&bull;</span>
           <span>5 min de leitura</span>
         </div>
@@ -1107,7 +1249,18 @@
       </figure>
 
       <!-- Corpo do Texto (Preservação Integral) -->
-      <article class="article-content">
+            <!-- Sumário do Artigo -->
+      <nav class="article-toc" aria-label="Sumário">
+        <div class="article-toc-title">Neste artigo</div>
+        <ol>
+          <li><a href="#a-ciencia-contra-o-eu-acho">A ciência contra o "eu acho"</a></li>
+          <li><a href="#o-laboratorio-contra-o-folclore-educacional">O laboratório contra o folclore educacional</a></li>
+          <li><a href="#o-que-a-ciencia-provou-que-funciona-e-o-que-e-pe">O que a ciência provou que funciona (e o que é perda de tempo)</a></li>
+          <li><a href="#o-metodo-supera-o-talento">O método supera o talento</a></li>
+        </ol>
+      </nav>
+
+<article class="article-content">
         <p>Se você perguntar ao seu filho como ele prefere estudar para uma prova importante, a resposta provavelmente envolverá uma combinação de intuição e hábito: reler as anotações, grifar o livro e, talvez, assistir a uma videoaula de revisão.</p>
 
         <p>Se você perguntar aos professores dele, muitos recomendarão o mesmo, talvez sugerindo que ele descubra seu "estilo de aprendizagem" — se ele é mais "visual" ou "auditivo".</p>
@@ -1118,7 +1271,7 @@
 
         <p>Quando o assunto é estudo, a nossa intuição é uma péssima conselheira. Ela nos atrai para o que é fácil e confortável, e nos afasta justamente daquilo que funciona. Na hora de consolidar o conhecimento, o que parece certo geralmente é o que menos dá resultado.</p>
 
-        <h2>A ciência contra o "eu acho"</h2>
+        <h2 id="a-ciencia-contra-o-eu-acho">A ciência contra o "eu acho"</h2>
 
         <p>Por trás da rotina escolar do seu filho existe um abismo entre o que a ciência comprova e o que o senso comum pratica. O modo como a maioria de nós fomos ensinados a estudar é uma mistura de tradição, palpites e experiências pessoais de quem, embora bem-intencionado, nunca testou essas ideias sob o rigor de um laboratório.</p>
 
@@ -1130,7 +1283,7 @@
 
         <p>Quando um estudante passa o olho por um resumo que já leu três vezes, ele sente uma sensação de facilidade. Essa sensação é confundida com domínio da matéria. É uma ilusão. O cérebro dele está apenas reconhecendo o texto, e não se preparando para recuperá-lo no momento de uma prova difícil.</p>
 
-        <h2>O laboratório contra o folclore educacional</h2>
+        <h2 id="o-laboratorio-contra-o-folclore-educacional">O laboratório contra o folclore educacional</h2>
 
         <p>Pense na febre dos "estilos de aprendizagem". A ideia de que algumas pessoas aprendem melhor vendo (visuais), outras ouvindo (auditivas) e outras fazendo (cinestésicas) é tão popular que virou dogma em muitas escolas. É o tipo de teoria que agrada a nossa sensibilidade pessoal.</p>
 
@@ -1140,7 +1293,7 @@
 
         <p>Confiar em teorias que nunca foram validadas pelo método científico é como dar um remédio ao seu filho baseado apenas no fato de que o vizinho "achou que funcionou". No mundo da aprendizagem, o ceticismo é uma virtude necessária.</p>
 
-        <h2>O que a ciência provou que funciona (e o que é perda de tempo)</h2>
+        <h2 id="o-que-a-ciencia-provou-que-funciona-e-o-que-e-pe">O que a ciência provou que funciona (e o que é perda de tempo)</h2>
 
         <p>Para que o esforço do seu filho se transforme em notas e aprovações, é preciso trocar os palpites por evidências. A literatura científica é clara sobre o que realmente move o ponteiro do aprendizado:</p>
 
@@ -1150,7 +1303,7 @@
           <li><strong>Autoavaliação vs. Intuição:</strong> O melhor termômetro para saber se o seu filho realmente aprendeu não é o cansaço dele, nem o quanto ele diz que "entendeu" a aula. São os testes. Simulados e pequenas baterias de questões funcionam como um painel de controle que calibra a percepção do estudante, revelando os pontos cegos e as lacunas antes que seja tarde demais.</li>
         </ul>
 
-        <h2>O método supera o talento</h2>
+        <h2 id="o-metodo-supera-o-talento">O método supera o talento</h2>
 
         <p>Existe uma crença perigosa de que a capacidade de aprender é um dom genético imutável: ou a criança nasce inteligente, ou terá dificuldades para sempre.</p>
 
@@ -1275,11 +1428,7 @@
         <span class="meta-sep">|</span>
         <a href="/autor/frederico-juliano">Autor</a>
         <span class="meta-sep">|</span>
-        <a href="/politica-de-privacidade">Política de Privacidade</a>
-        <span class="meta-sep">|</span>
-        <a href="/termos-de-uso">Termos de Uso</a>
-        <span class="meta-sep">|</span>
-        <a href="/exclusao-de-dados">Exclusão de Dados</a>
+        <a href="/politica-editorial">Política Editorial</a>
         <span class="meta-sep">|</span>
         <a href="mailto:contato@meuciclo.app.br">Fale Conosco</a>
       </div>

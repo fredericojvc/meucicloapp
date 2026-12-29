@@ -39,78 +39,107 @@
 
   <!-- Schema.org @graph (Organization, Person, Article) -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://meuciclo.app.br/#organization",
-        "name": "Meu Ciclo",
-        "url": "https://meuciclo.app.br/",
-        "email": "contato@meuciclo.app.br",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://meuciclo.app.br/icon-512.png",
-          "width": 512,
-          "height": 512
-        },
-        "sameAs": [
-          "https://play.google.com/store/apps/details?id=com.meuciclo.app"
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://meuciclo.app.br/#organization",
+      "name": "Meu Ciclo",
+      "url": "https://meuciclo.app.br/",
+      "email": "contato@meuciclo.app.br",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://meuciclo.app.br/icon-512.png",
+        "width": 512,
+        "height": 512
       },
-      {
-        "@type": "Person",
-        "@id": "https://meuciclo.app.br/autor/frederico-juliano#person",
-        "name": "Frederico Juliano",
-        "url": "https://meuciclo.app.br/autor/frederico-juliano",
-        "jobTitle": "Criador e Desenvolvedor do Meu Ciclo",
-        "alumniOf": [
-          {
-            "@type": "CollegeOrUniversity",
-            "name": "PUC Minas"
-          },
-          {
-            "@type": "CollegeOrUniversity",
-            "name": "IBMEC"
-          }
-        ],
-        "knowsAbout": [
-          "Ciclo de Estudos",
-          "Revisão Espaçada",
-          "Edital Verticalizado",
-          "Preparação para Concursos Públicos",
-          "Ciência da Aprendizagem",
-          "Telecomunicações",
-          "Gestão Executiva",
-          "Direito"
-        ],
-        "worksFor": {
-          "@id": "https://meuciclo.app.br/#organization"
+      "sameAs": [
+        "https://play.google.com/store/apps/details?id=com.meuciclo.app"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://meuciclo.app.br/autor/frederico-juliano#person",
+      "name": "Frederico Juliano",
+      "url": "https://meuciclo.app.br/autor/frederico-juliano",
+      "jobTitle": "Criador e Desenvolvedor do Meu Ciclo",
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "PUC Minas"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "IBMEC"
         }
-      },
-      {
-        "@type": "Article",
-        "@id": "https://meuciclo.app.br/artigos/terceirizar-mente-inteligencia-artificial#article",
-        "mainEntityOfPage": {
-          "@type": "WebPage",
-          "@id": "https://meuciclo.app.br/artigos/terceirizar-mente-inteligencia-artificial"
-        },
-        "headline": "O perigo silencioso de terceirizar a mente do seu filho para a inteligência artificial",
-        "image": [
-          "https://meuciclo.app.br/images/artigo-terceirizar-mente-ia.jpg"
-        ],
-        "datePublished": "2026-11-18T00:00:00-03:00",
-        "dateModified": "2026-11-18T00:00:00-03:00",
-        "author": {
-          "@id": "https://meuciclo.app.br/autor/frederico-juliano#person"
-        },
-        "publisher": {
-          "@id": "https://meuciclo.app.br/#organization"
-        },
-        "description": "Ao receber a informação mastigada por um chat, o estudante perde o hábito da leitura, a retenção na memória e o julgamento crítico. Entenda por que o verdadeiro improviso exige repertório."
+      ],
+      "knowsAbout": [
+        "Ciclo de Estudos",
+        "Revisão Espaçada",
+        "Edital Verticalizado",
+        "Preparação para Concursos Públicos",
+        "Ciência da Aprendizagem",
+        "Telecomunicações",
+        "Gestão Executiva",
+        "Direito"
+      ],
+      "worksFor": {
+        "@id": "https://meuciclo.app.br/#organization"
       }
-    ]
-  }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://meuciclo.app.br/artigos/terceirizar-mente-inteligencia-artificial#article",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://meuciclo.app.br/artigos/terceirizar-mente-inteligencia-artificial"
+      },
+      "headline": "O perigo silencioso de terceirizar a mente do seu filho para a inteligência artificial",
+      "image": [
+        "https://meuciclo.app.br/images/artigo-terceirizar-mente-ia.jpg"
+      ],
+      "datePublished": "2026-11-18T00:00:00-03:00",
+      "dateModified": "2026-11-18T00:00:00-03:00",
+      "author": {
+        "@id": "https://meuciclo.app.br/autor/frederico-juliano#person"
+      },
+      "publisher": {
+        "@id": "https://meuciclo.app.br/#organization"
+      },
+      "description": "Ao receber a informação mastigada por um chat, o estudante perde o hábito da leitura, a retenção na memória e o julgamento crítico. Entenda por que o verdadeiro improviso exige repertório."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://meuciclo.app.br/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Artigos",
+          "item": "https://meuciclo.app.br/artigos/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Ciência da Aprendizagem",
+          "item": "https://meuciclo.app.br/artigos/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "O perigo silencioso de terceirizar a mente do seu filho para a inteligência artificial",
+          "item": "https://meuciclo.app.br/artigos/terceirizar-mente-inteligencia-artificial"
+        }
+      ]
+    }
+  ]
+}
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -827,6 +856,117 @@
       display: block;
     }
 
+
+    /* Sumário, Nota Editorial & Artigos Relacionados */
+    .article-toc {
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-left: 4px solid #C59B27;
+      border-radius: 14px;
+      padding: 1.15rem 1.35rem;
+      margin: 0 0 2rem 0;
+    }
+    .article-toc-title {
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #8A6914;
+      margin-bottom: 0.65rem;
+    }
+    .article-toc ol {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+    .article-toc a {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: #0B192C;
+      text-decoration: none;
+    }
+    .article-toc a:hover {
+      color: #8A6914;
+      text-decoration: underline;
+    }
+    .article-content h2[id] {
+      scroll-margin-top: 96px;
+    }
+    .article-editorial-note {
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: 14px;
+      padding: 1.25rem 1.4rem;
+      margin: 0 0 2rem 0;
+      font-size: 0.88rem;
+      color: #475569;
+      line-height: 1.65;
+    }
+    .article-editorial-note h3 {
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #0B192C;
+      margin: 0 0 0.45rem 0;
+    }
+    .article-editorial-note a {
+      color: #142E54;
+      font-weight: 700;
+      text-decoration: underline;
+    }
+    .article-related-section {
+      margin: 2.25rem 0;
+    }
+    .article-related-section h3 {
+      font-size: 1.15rem;
+      font-weight: 900;
+      color: #0B192C;
+      margin: 0 0 1rem 0;
+    }
+    .article-related-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+    .article-related-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.65rem;
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 14px;
+      padding: 1.15rem 1.25rem;
+      text-decoration: none;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .article-related-card:hover {
+      transform: translateY(-2px);
+      border-color: #C59B27;
+      box-shadow: 0 10px 22px rgba(11, 25, 44, 0.08);
+    }
+    .article-related-tag {
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: #8A6914;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .article-related-title {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: #0B192C;
+      line-height: 1.4;
+    }
+    .article-related-cta {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: #142E54;
+    }
+
     /* Byline & Caixa de Autor (E-E-A-T) */
     .author-byline-link {
       color: var(--brand-navy-950);
@@ -1181,7 +1321,9 @@
         <div class="article-meta">
           <span>Por <a href="/autor/frederico-juliano" class="author-byline-link">Frederico Juliano</a> &mdash; Criador do Meu Ciclo | Direito (PUC Minas) e MBA Executivo (IBMEC)</span>
           <span>&bull;</span>
-          <time datetime="2026-11-18">18 de novembro de 2026</time>
+          <span>Publicado em <time datetime="2026-11-18">18 de novembro de 2026</time></span>
+          <span>&bull;</span>
+          <span>Atualizado em <time datetime="2026-11-18">18 de novembro de 2026</time></span>
           <span>&bull;</span>
           <span>5 min de leitura</span>
         </div>
@@ -1196,7 +1338,19 @@
       </figure>
 
       <!-- Corpo do Texto (Preservação Integral) -->
-      <article class="article-content">
+            <!-- Sumário do Artigo -->
+      <nav class="article-toc" aria-label="Sumário">
+        <div class="article-toc-title">Neste artigo</div>
+        <ol>
+          <li><a href="#o-mito-do-conhecimento-sob-demanda">O mito do conhecimento sob demanda</a></li>
+          <li><a href="#a-licao-de-vida-ou-morte-a-11-mil-pes">A lição de vida ou morte a 11 mil pés</a></li>
+          <li><a href="#o-improviso-exige-repertorio">O improviso exige repertório</a></li>
+          <li><a href="#o-que-a-terceirizacao-rouba-do-cerebro">O que a terceirização rouba do cérebro</a></li>
+          <li><a href="#recupere-o-controle-da-aprendizagem">Recupere o controle da aprendizagem</a></li>
+        </ol>
+      </nav>
+
+<article class="article-content">
         <p>Você já observou a mecânica do dever de casa do seu filho recentemente?</p>
 
         <p>A leitura atenta de livros e o cruzamento de fontes foram substituídos por uma única pergunta em um chat. A resposta surge na tela em segundos, perfeitamente formatada e aparentemente irrefutável.</p>
@@ -1205,7 +1359,7 @@
 
         <p>Ao receber a informação mastigada, o estudante não constrói o hábito fundamental da leitura. Pior ainda: ele perde a capacidade crítica de julgar se aquele conteúdo é um fato estabelecido ou apenas uma alucinação bem escrita pela máquina.</p>
 
-        <h2>O mito do conhecimento sob demanda</h2>
+        <h2 id="o-mito-do-conhecimento-sob-demanda">O mito do conhecimento sob demanda</h2>
 
         <p>Existe uma falácia moderna de que, com a internet no bolso, ninguém mais precisa memorizar nada. Basta saber onde procurar.</p>
 
@@ -1213,7 +1367,7 @@
 
         <p>Para que a aprendizagem seja útil no mundo real, ela exige memória. Apenas ter acesso à informação não torna ninguém capaz de conectar ideias complexas ou agir sob pressão.</p>
 
-        <h2>A lição de vida ou morte a 11 mil pés</h2>
+        <h2 id="a-licao-de-vida-ou-morte-a-11-mil-pes">A lição de vida ou morte a 11 mil pés</h2>
 
         <p>Para entender a diferença letal entre buscar dados e dominar um conhecimento, observe o mundo da aviação.</p>
 
@@ -1225,7 +1379,7 @@
 
         <p>Ele não parou aí. Matt executou a aproximação para o pouso em uma ampla curva pela esquerda. Por que? Porque ele sabia que, sem propulsão do lado direito, essa era a única manobra física que garantiria a sustentação necessária para nivelar o avião antes de tocar o solo.</p>
 
-        <h2>O improviso exige repertório</h2>
+        <h2 id="o-improviso-exige-repertorio">O improviso exige repertório</h2>
 
         <p>Matt sobreviveu porque não precisou terceirizar seu raciocínio. A habilidade estava enraizada em sua mente, pronta para o resgate.</p>
 
@@ -1237,7 +1391,7 @@
           <p><strong>O improviso com conteúdo é a fórmula do sucesso. O improviso sem conteúdo é o fracasso garantido.</strong></p>
         </blockquote>
 
-        <h2>O que a terceirização rouba do cérebro</h2>
+        <h2 id="o-que-a-terceirizacao-rouba-do-cerebro">O que a terceirização rouba do cérebro</h2>
 
         <p>Quando a inteligência artificial faz a leitura, a síntese e a conclusão, o cérebro do estudante inevitavelmente atrofia.</p>
 
@@ -1249,7 +1403,7 @@
           <li><strong>Adaptação:</strong> Destacar-se no mercado de trabalho exige lidar com variáveis imprevisíveis, algo que apenas a memória humana abastecida de repertório consegue processar em tempo real.</li>
         </ul>
 
-        <h2>Recupere o controle da aprendizagem</h2>
+        <h2 id="recupere-o-controle-da-aprendizagem">Recupere o controle da aprendizagem</h2>
 
         <p>Se você quer que seu filho tenha uma vantagem real e duradoura na vida adulta, a arte de aprender precisa ser treinada, e não delegada a um algoritmo.</p>
 
@@ -1370,11 +1524,7 @@
         <span class="meta-sep">|</span>
         <a href="/autor/frederico-juliano">Autor</a>
         <span class="meta-sep">|</span>
-        <a href="/politica-de-privacidade">Política de Privacidade</a>
-        <span class="meta-sep">|</span>
-        <a href="/termos-de-uso">Termos de Uso</a>
-        <span class="meta-sep">|</span>
-        <a href="/exclusao-de-dados">Exclusão de Dados</a>
+        <a href="/politica-editorial">Política Editorial</a>
         <span class="meta-sep">|</span>
         <a href="mailto:contato@meuciclo.app.br">Fale Conosco</a>
       </div>

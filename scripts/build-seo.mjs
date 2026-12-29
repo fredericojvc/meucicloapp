@@ -211,11 +211,7 @@ const SHARED_FOOTER = `  <!-- Rodapé Institucional -->
         <span class="meta-sep">|</span>
         <a href="/autor/frederico-juliano">Autor</a>
         <span class="meta-sep">|</span>
-        <a href="/politica-de-privacidade">Política de Privacidade</a>
-        <span class="meta-sep">|</span>
-        <a href="/termos-de-uso">Termos de Uso</a>
-        <span class="meta-sep">|</span>
-        <a href="/exclusao-de-dados">Exclusão de Dados</a>
+        <a href="/politica-editorial">Política Editorial</a>
         <span class="meta-sep">|</span>
         <a href="mailto:contato@meuciclo.app.br">Fale Conosco</a>
       </div>
@@ -895,6 +891,7 @@ const baseRoutes = [
   { loc: `${SITE_ORIGIN}/`, lastmod: '2026-12-29', changefreq: 'daily', priority: '1.0' },
   { loc: `${SITE_ORIGIN}/sobre`, lastmod: '2026-12-29', changefreq: 'monthly', priority: '0.7' },
   { loc: `${SITE_ORIGIN}/autor/frederico-juliano`, lastmod: '2026-12-29', changefreq: 'monthly', priority: '0.7' },
+  { loc: `${SITE_ORIGIN}/politica-editorial`, lastmod: '2026-12-29', changefreq: 'monthly', priority: '0.6' },
   { loc: `${SITE_ORIGIN}/concursos`, lastmod: '2026-12-29', changefreq: 'daily', priority: '0.9' },
   { loc: `${SITE_ORIGIN}/editais/`, lastmod: '2026-12-29', changefreq: 'weekly', priority: '0.9' },
   { loc: `${SITE_ORIGIN}/taf/`, lastmod: '2026-12-29', changefreq: 'weekly', priority: '0.9' },
