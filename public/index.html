@@ -41,46 +41,104 @@
   <meta name="twitter:title" content="Meu Ciclo — Ciclo de Estudos, Edital Verticalizado &amp; Treino TAF">
   <meta name="twitter:description" content="Transforme seu edital ou disciplinas em um ciclo de estudos que cabe na sua vida real. Horas líquidas, revisões espaçadas, timer 52/17 e preparação para o TAF.">
 
-  <!-- Dados Estruturados Schema.org (JSON-LD) -->
+  <!-- Dados Estruturados Schema.org @graph (Organization, Person, WebSite, SoftwareApplication) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Meu Ciclo",
-    "alternateName": "Meu Ciclo de Estudos",
-    "applicationCategory": "EducationalApplication",
-    "operatingSystem": "Android",
-    "url": "https://meuciclo.app.br/",
-    "downloadUrl": "https://play.google.com/store/apps/details?id=com.meuciclo.app",
-    "installUrl": "https://play.google.com/store/apps/details?id=com.meuciclo.app",
-    "description": "Aplicativo de gestão de ciclos de estudo, edital verticalizado, revisões espaçadas, controle de questões e preparação para o TAF (Teste de Aptidão Física) e musculação.",
-    "inLanguage": "pt-BR",
-    "offers": {
-      "@type": "Offer",
-      "name": "Plano Mensal",
-      "price": "9.90",
-      "priceCurrency": "BRL",
-      "priceSpecification": {
-        "@type": "UnitPriceSpecification",
-        "price": "9.90",
-        "priceCurrency": "BRL",
-        "unitText": "mês"
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://meuciclo.app.br/#organization",
+        "name": "Meu Ciclo",
+        "url": "https://meuciclo.app.br/",
+        "email": "contato@meuciclo.app.br",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://meuciclo.app.br/icon-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "founder": {
+          "@id": "https://meuciclo.app.br/autor/frederico-juliano#person"
+        },
+        "sameAs": [
+          "https://play.google.com/store/apps/details?id=com.meuciclo.app"
+        ]
       },
-      "description": "7 dias grátis para testar. Assinatura mensal com renovação automática de R$ 9,90/mês iniciada apenas após os 7 dias de teste grátis. Cancele quando quiser.",
-      "url": "https://play.google.com/store/apps/details?id=com.meuciclo.app"
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "128",
-      "bestRating": "5",
-      "worstRating": "1"
-    },
-    "author": {
-      "@type": "Organization",
-      "name": "Meu Ciclo",
-      "url": "https://meuciclo.app.br/"
-    }
+      {
+        "@type": "Person",
+        "@id": "https://meuciclo.app.br/autor/frederico-juliano#person",
+        "name": "Frederico Juliano",
+        "url": "https://meuciclo.app.br/autor/frederico-juliano",
+        "jobTitle": "Criador e Desenvolvedor do Meu Ciclo",
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "PUC Minas"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "IBMEC"
+          }
+        ],
+        "knowsAbout": [
+          "Ciclo de Estudos",
+          "Revisão Espaçada",
+          "Edital Verticalizado",
+          "Preparação para Concursos Públicos",
+          "Ciência da Aprendizagem",
+          "Telecomunicações",
+          "Gestão Executiva",
+          "Direito"
+        ],
+        "worksFor": {
+          "@id": "https://meuciclo.app.br/#organization"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://meuciclo.app.br/#website",
+        "url": "https://meuciclo.app.br/",
+        "name": "Meu Ciclo",
+        "inLanguage": "pt-BR",
+        "publisher": {
+          "@id": "https://meuciclo.app.br/#organization"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://meuciclo.app.br/#app",
+        "name": "Meu Ciclo",
+        "alternateName": "Meu Ciclo de Estudos",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Android",
+        "url": "https://meuciclo.app.br/",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.meuciclo.app",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.meuciclo.app",
+        "description": "Aplicativo de gestão de ciclos de estudo, edital verticalizado, revisões espaçadas, controle de questões e preparação para o TAF (Teste de Aptidão Física) e musculação.",
+        "inLanguage": "pt-BR",
+        "offers": {
+          "@type": "Offer",
+          "name": "Plano Mensal",
+          "price": "9.90",
+          "priceCurrency": "BRL",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "9.90",
+            "priceCurrency": "BRL",
+            "unitText": "mês"
+          },
+          "description": "7 dias grátis para testar. Assinatura mensal com renovação automática de R$ 9,90/mês iniciada apenas após os 7 dias de teste grátis. Cancele quando quiser.",
+          "url": "https://play.google.com/store/apps/details?id=com.meuciclo.app"
+        },
+        "author": {
+          "@id": "https://meuciclo.app.br/autor/frederico-juliano#person"
+        },
+        "publisher": {
+          "@id": "https://meuciclo.app.br/#organization"
+        }
+      }
+    ]
   }
   </script>
 
@@ -4505,140 +4563,6 @@
             <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
               ✓ Filtro Dia, Mês e Ano
             </span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       11. EXPERIÊNCIA REAL (DEPOIMENTOS DE QUEM ESTUDA COM O MEU CICLO)
-       ======================================================================== -->
-  <section id="depoimentos" class="feature-section bg-white">
-    <div class="container">
-      <div style="text-align: center; max-width: 720px; margin: 0 auto;">
-        <div class="section-tag">Experiência Real</div>
-        <h2>Depoimentos de quem estuda com o Meu Ciclo</h2>
-        <p class="lead-text" style="margin: 0.5rem auto 0 auto;">
-          Relatos reais de concurseiros ao lado dos módulos que transformaram sua rotina.
-        </p>
-      </div>
-
-      <div class="testimonials-paired-group">
-        <!-- Depoimento 1: Cita Tempo & Meta -->
-        <div class="testimonial-pair-card">
-          <div>
-            <div class="testimonial-rating-bar">
-              <div class="review-stars-group" aria-label="Avaliação 5 estrelas">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              </div>
-              <span class="verified-badge">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
-                Usuário Verificado &bull; Google Play
-              </span>
-            </div>
-            <p class="testimonial-paired-text">
-              "A grande virada foi entender meu tempo real no Tempo &amp; Meta. Eu achava que tinha 6h livres e só tinha 3h líquidas. Ajustei a rotina e o ciclo finalmente parou de atrasar."
-            </p>
-            <div class="author-meta-box">
-              <div class="author-avatar-badge">PF</div>
-              <div>
-                <strong style="color: var(--brand-navy-950); display: block;">Lucas M. &bull; Estudante para Agente da PF</strong>
-                <span style="font-size: 0.8rem; color: var(--slate-500);">Corte de atrasos no cronograma &bull; Rotina real de 3h/dia</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="screen-anchor-card">
-            <div class="screen-anchor-title">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-              Benefício Prático: Tempo &amp; Meta
-            </div>
-            <p style="font-size: 0.82rem; color: var(--slate-600); margin-bottom: 0;">
-              Elimina a frustração de metas irreais ao calcular as horas líquidas exatas que sobram entre trabalho, família e deslocamento, garantindo um ciclo equilibrado que não acumula.
-            </p>
-          </div>
-        </div>
-
-        <!-- Depoimento 2: Cita Uso Offline / Local-First -->
-        <div class="testimonial-pair-card">
-          <div>
-            <div class="testimonial-rating-bar">
-              <div class="review-stars-group" aria-label="Avaliação 5 estrelas">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              </div>
-              <span class="verified-badge">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
-                Usuário Verificado &bull; Google Play
-              </span>
-            </div>
-            <p class="testimonial-paired-text">
-              "O fato de ser 100% offline no celular e não depender de planilhas lentas faz com que eu estude em qualquer intervalo de plantão no hospital. Abro em 1 segundo e cronometro sem travar."
-            </p>
-            <div class="author-meta-box">
-              <div class="author-avatar-badge">RF</div>
-              <div>
-                <strong style="color: var(--brand-navy-950); display: block;">Renata V. &bull; Candidata à Receita Federal</strong>
-                <span style="font-size: 0.8rem; color: var(--slate-500);">Estudo em intervalos de plantão &bull; Sem necessidade de internet</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="screen-anchor-card">
-            <div class="screen-anchor-title">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-              Benefício Prático: 100% Offline no Celular
-            </div>
-            <p style="font-size: 0.82rem; color: var(--slate-600); margin-bottom: 0;">
-              Zero dependência de sinal de internet ou 4G. Suas matérias, revisões e cronômetro rodam direto no aparelho, permitindo estudar no metrô, no trabalho ou em viagens com agilidade máxima.
-            </p>
-          </div>
-        </div>
-
-        <!-- Depoimento 3: Cita TAF -->
-        <div class="testimonial-pair-card">
-          <div>
-            <div class="testimonial-rating-bar">
-              <div class="review-stars-group" aria-label="Avaliação 5 estrelas">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              </div>
-              <span class="verified-badge">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
-                Usuário Verificado &bull; Google Play
-              </span>
-            </div>
-            <p class="testimonial-paired-text">
-              "O módulo de TAF integrado ao ciclo me salvou de deixar a barra fixa e a corrida para a última hora. Ver a régua de corte subindo todo dia dá uma segurança enorme."
-            </p>
-            <div class="author-meta-box">
-              <div class="author-avatar-badge" style="color: #FB923C;">MIL</div>
-              <div>
-                <strong style="color: var(--brand-navy-950); display: block;">Gabriel F. &bull; Candidato EsPCEx</strong>
-                <span style="font-size: 0.8rem; color: var(--slate-500);">Aprovação no teste físico &bull; Índices oficiais superados</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="screen-anchor-card">
-            <div class="screen-anchor-title" style="color: var(--accent-taf);">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 8h1a4 4 0 0 1 0 8h-1M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/></svg>
-              Benefício Prático: Módulo Treino &amp; TAF
-            </div>
-            <p style="font-size: 0.82rem; color: var(--slate-600); margin-bottom: 0;">
-              Acompanhamento contínuo dos índices mínimos com metas visuais e fichas de musculação. Você estuda para a prova teórica sem o risco de ser eliminado no teste físico.
-            </p>
           </div>
         </div>
       </div>

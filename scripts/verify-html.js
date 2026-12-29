@@ -94,9 +94,18 @@ expectedAppScreenshots.forEach(img => {
   assert.ok(indexHtml.includes(`/images/${img}`), `index.html deve exibir o print atualizado /images/${img}`);
 });
 assert.ok(
-  indexHtml.includes('id="depoimentos"') &&
-  indexHtml.includes('Tempo &amp; Meta'),
-  'Seção 10 (Depoimentos) deve conter os depoimentos'
+  !indexHtml.includes('id="depoimentos"') &&
+  !indexHtml.includes('aggregateRating') &&
+  !indexHtml.includes('Lucas M.') &&
+  !indexHtml.includes('Renata V.') &&
+  !indexHtml.includes('Gabriel F.'),
+  'Depoimentos e avaliações fictícias devem ter sido removidos da home (E-E-A-T)'
+);
+assert.ok(
+  indexHtml.includes('"@type": "SoftwareApplication"') &&
+  indexHtml.includes('https://meuciclo.app.br/#organization') &&
+  indexHtml.includes('https://meuciclo.app.br/autor/frederico-juliano#person'),
+  'Home deve conter JSON-LD @graph unificado com SoftwareApplication, Organization e Person'
 );
 assert.ok(
   indexHtml.includes('href="/concursos"'),
