@@ -530,7 +530,7 @@
 
         function showScreen1() {
           if (timerRealPanel) timerRealPanel.style.display = 'none';
-          if (timerInteractivePanel) timerInteractivePanel.style.display = 'block';
+          if (timerInteractivePanel) timerInteractivePanel.style.display = 'flex';
           if (accMetodo) accMetodo.classList.add('open');
           if (accSom) accSom.classList.remove('open');
           if (tabReal) { tabReal.classList.remove('active'); tabReal.setAttribute('aria-selected', 'false'); }
@@ -540,7 +540,7 @@
 
         function showScreen2() {
           if (timerRealPanel) timerRealPanel.style.display = 'none';
-          if (timerInteractivePanel) timerInteractivePanel.style.display = 'block';
+          if (timerInteractivePanel) timerInteractivePanel.style.display = 'flex';
           if (accSom) accSom.classList.add('open');
           if (accMetodo) accMetodo.classList.remove('open');
           if (tabReal) { tabReal.classList.remove('active'); tabReal.setAttribute('aria-selected', 'false'); }
@@ -901,7 +901,7 @@
           if (!realPanel || !simPanel) return;
           if (mode === 'sim') {
             realPanel.style.display = 'none';
-            simPanel.style.display = 'block';
+            simPanel.style.display = 'flex';
             if (btnReal) { btnReal.classList.remove('active'); btnReal.setAttribute('aria-selected', 'false'); }
             if (btnSim) { btnSim.classList.add('active'); btnSim.setAttribute('aria-selected', 'true'); }
           } else {
