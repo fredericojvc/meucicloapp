@@ -327,25 +327,127 @@
     "slug": "policia-penal-federal",
     "nome": "Polícia Penal Federal (SENAPPEN)",
     "carreira": "Carreiras Policiais e Militares",
-    "carater": "em consolidação",
+    "carater": "eliminatório",
     "sem_taf": false,
-    "status_dados": "pendente_validacao",
-    "edital_referencia": "Aguardando importação oficial",
+    "status_dados": "validado",
+    "edital_referencia": "Edital nº 1 – DEPEN/SENAPPEN 2020 (Cebraspe) — índices mínimos (nota 2,00 por teste; média mínima 3,00 no conjunto)",
     "ultima_atualizacao": "2026-12-29",
     "seo_title": "Índices Oficiais do TAF Polícia Penal Federal (SENAPPEN) (Masculino e Feminino) | Meu Ciclo",
-    "seo_description": "Tabela oficial de índices físicos do TAF para Polícia Penal Federal (SENAPPEN) em consolidação a partir do edital vigente. Acompanhe treinos de musculação e simulados no Meu Ciclo.",
+    "seo_description": "Consulte os índices oficiais do TAF Polícia Penal Federal (SENAPPEN) (Edital nº 1 – DEPEN/SENAPPEN 2020 (Cebraspe) — índices mínimos (nota 2,00 por teste; média mínima 3,00 no conjunto)) para masculino e feminino e simule agora seu desempenho frente à nota de corte.",
     "h1": "Índices Oficiais do TAF — Polícia Penal Federal (SENAPPEN)",
-    "subtitulo": "Os índices mínimos oficiais de Polícia Penal Federal (SENAPPEN) estão em consolidação a partir do edital vigente para garantir precisão técnica sem estimativas.",
-    "masculino": [],
-    "feminino": [],
-    "faqs": [
+    "subtitulo": "Tabela oficial de cortes mínimos (eliminatório) baseada em Edital nº 1 – DEPEN/SENAPPEN 2020 (Cebraspe) — índices mínimos (nota 2,00 por teste; média mínima 3,00 no conjunto). Compare sua marca atual nos testes abaixo e planeje sua evolução física junto aos estudos.",
+    "masculino": [
       {
-        "q": "Quando os índices do TAF Polícia Penal Federal (SENAPPEN) serão liberados nesta tabela?",
-        "a": "Assim que a conferência oficial dos anexos do edital vigente de Polícia Penal Federal (SENAPPEN) for importada para a base do Meu Ciclo, a tabela completa masculino/feminino e o simulador de corte serão ativados automaticamente."
+        "id": "barra_dinamica",
+        "nome": "Barra fixa dinâmica (flexão de braços na barra)",
+        "operador": "≥",
+        "valor_minimo": 3,
+        "unidade": "rep",
+        "indice_formatado": "≥ 3 rep",
+        "teto": null,
+        "teto_formatado": null,
+        "tempo_prova": null,
+        "tentativas": 2
       },
       {
-        "q": "Posso organizar minha ficha de treino para Polícia Penal Federal (SENAPPEN) antes disso?",
-        "a": "Sim. No módulo Treino do aplicativo Meu Ciclo você monta fichas A a E com cargas, séries, descanso regressivo e mapa de constância mesmo sem selecionar um edital de TAF."
+        "id": "abdominal",
+        "nome": "Flexão abdominal",
+        "operador": "≥",
+        "valor_minimo": 31,
+        "unidade": "rep",
+        "indice_formatado": "≥ 31 rep",
+        "teto": null,
+        "teto_formatado": null,
+        "tempo_prova": "1 minuto",
+        "tentativas": 2
+      },
+      {
+        "id": "impulsao_horizontal",
+        "nome": "Impulsão horizontal (salto parado)",
+        "operador": "≥",
+        "valor_minimo": 1.86,
+        "unidade": "m",
+        "indice_formatado": "≥ 1,86 m",
+        "teto": null,
+        "teto_formatado": null,
+        "tempo_prova": null,
+        "tentativas": 2
+      },
+      {
+        "id": "corrida_tempo_fixo",
+        "nome": "Corrida de tempo fixo (Cooper)",
+        "operador": "≥",
+        "valor_minimo": 2301,
+        "unidade": "m",
+        "indice_formatado": "≥ 2301 m",
+        "teto": null,
+        "teto_formatado": null,
+        "tempo_prova": "12 minutos",
+        "tentativas": 1
+      }
+    ],
+    "feminino": [
+      {
+        "id": "barra_estatica",
+        "nome": "Barra fixa estática (tempo de suspensão)",
+        "operador": "≥",
+        "valor_minimo": 11,
+        "unidade": "s",
+        "indice_formatado": "≥ 11 s",
+        "teto": null,
+        "teto_formatado": null,
+        "tempo_prova": null,
+        "tentativas": 2
+      },
+      {
+        "id": "abdominal",
+        "nome": "Flexão abdominal",
+        "operador": "≥",
+        "valor_minimo": 25,
+        "unidade": "rep",
+        "indice_formatado": "≥ 25 rep",
+        "teto": null,
+        "teto_formatado": null,
+        "tempo_prova": "1 minuto",
+        "tentativas": 2
+      },
+      {
+        "id": "impulsao_horizontal",
+        "nome": "Impulsão horizontal (salto parado)",
+        "operador": "≥",
+        "valor_minimo": 1.46,
+        "unidade": "m",
+        "indice_formatado": "≥ 1,46 m",
+        "teto": null,
+        "teto_formatado": null,
+        "tempo_prova": null,
+        "tentativas": 2
+      },
+      {
+        "id": "corrida_tempo_fixo",
+        "nome": "Corrida de tempo fixo (Cooper)",
+        "operador": "≥",
+        "valor_minimo": 2001,
+        "unidade": "m",
+        "indice_formatado": "≥ 2001 m",
+        "teto": null,
+        "teto_formatado": null,
+        "tempo_prova": "12 minutos",
+        "tentativas": 1
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Quais testes físicos compõem o TAF da Polícia Penal Federal (SENAPPEN)?",
+        "a": "Com base em Edital nº 1 – DEPEN/SENAPPEN 2020 (Cebraspe) — índices mínimos (nota 2,00 por teste; média mínima 3,00 no conjunto), a avaliação física (eliminatório) prevê 4 provas para candidatos do sexo masculino (Barra fixa dinâmica (flexão de braços na barra), Flexão abdominal, Impulsão horizontal (salto parado), Corrida de tempo fixo (Cooper)) e 4 provas para o sexo feminino (Barra fixa estática (tempo de suspensão), Flexão abdominal, Impulsão horizontal (salto parado), Corrida de tempo fixo (Cooper))."
+      },
+      {
+        "q": "Os índices do TAF Polícia Penal Federal (SENAPPEN) têm caráter eliminatório ou classificatório?",
+        "a": "Na referência consolidada (Edital nº 1 – DEPEN/SENAPPEN 2020 (Cebraspe) — índices mínimos (nota 2,00 por teste; média mínima 3,00 no conjunto)), o TAF possui caráter eliminatório. Confira sempre o edital vigente do ano da sua inscrição para eventuais ajustes de protocolo ou pontuação."
+      },
+      {
+        "q": "Como acompanhar minha evolução para o TAF Polícia Penal Federal (SENAPPEN) sem perder horas de estudo?",
+        "a": "No aplicativo Meu Ciclo você registra simulados do TAF com barras visuais de aprovação por teste, monta sua ficha de musculação A a E e integra tudo à sua rotina de 24 horas no módulo Tempo & Meta."
       }
     ],
     "relacionados": [
@@ -825,25 +927,127 @@
     "slug": "afa",
     "nome": "AFA (Academia da Força Aérea)",
     "carreira": "Carreiras Policiais e Militares",
-    "carater": "em consolidação",
+    "carater": "eliminatório",
     "sem_taf": false,
-    "status_dados": "pendente_validacao",
-    "edital_referencia": "Aguardando importação oficial",
+    "status_dados": "validado",
+    "edital_referencia": "Instruções Específicas AFA (CFOAV/CFOINT/CFOINF) — Norma NSCA 54-4 (FAB)",
     "ultima_atualizacao": "2026-12-29",
     "seo_title": "Índices Oficiais do TAF AFA (Academia da Força Aérea) (Masculino e Feminino) | Meu Ciclo",
-    "seo_description": "Tabela oficial de índices físicos do TAF para AFA (Academia da Força Aérea) em consolidação a partir do edital vigente. Acompanhe treinos de musculação e simulados no Meu Ciclo.",
+    "seo_description": "Consulte os índices oficiais do TAF AFA (Academia da Força Aérea) (Instruções Específicas AFA (CFOAV/CFOINT/CFOINF) — Norma NSCA 54-4 (FAB)) para masculino e feminino e simule agora seu desempenho frente à nota de corte.",
     "h1": "Índices Oficiais do TAF — AFA (Academia da Força Aérea)",
-    "subtitulo": "Os índices mínimos oficiais de AFA (Academia da Força Aérea) estão em consolidação a partir do edital vigente para garantir precisão técnica sem estimativas.",
-    "masculino": [],
-    "feminino": [],
-    "faqs": [
+    "subtitulo": "Tabela oficial de cortes mínimos (eliminatório) baseada em Instruções Específicas AFA (CFOAV/CFOINT/CFOINF) — Norma NSCA 54-4 (FAB). Compare sua marca atual nos testes abaixo e planeje sua evolução física junto aos estudos.",
+    "masculino": [
       {
-        "q": "Quando os índices do TAF AFA (Academia da Força Aérea) serão liberados nesta tabela?",
-        "a": "Assim que a conferência oficial dos anexos do edital vigente de AFA (Academia da Força Aérea) for importada para a base do Meu Ciclo, a tabela completa masculino/feminino e o simulador de corte serão ativados automaticamente."
+        "id": "flexao_solo",
+        "nome": "Flexão e extensão de braços no solo (FEMS)",
+        "operador": "≥",
+        "valor_minimo": 26,
+        "unidade": "rep",
+        "indice_formatado": "≥ 26 rep",
+        "teto": null,
+        "teto_formatado": null,
+        "tempo_prova": "sem limite",
+        "tentativas": 2
       },
       {
-        "q": "Posso organizar minha ficha de treino para AFA (Academia da Força Aérea) antes disso?",
-        "a": "Sim. No módulo Treino do aplicativo Meu Ciclo você monta fichas A a E com cargas, séries, descanso regressivo e mapa de constância mesmo sem selecionar um edital de TAF."
+        "id": "abdominal",
+        "nome": "Flexão do tronco sobre as coxas — Abdominal (FTSC)",
+        "operador": "≥",
+        "valor_minimo": 42,
+        "unidade": "rep",
+        "indice_formatado": "≥ 42 rep",
+        "teto": null,
+        "teto_formatado": null,
+        "tempo_prova": "1 minuto",
+        "tentativas": 2
+      },
+      {
+        "id": "impulsao_horizontal",
+        "nome": "Salto horizontal (impulsão parada)",
+        "operador": "≥",
+        "valor_minimo": 1.8,
+        "unidade": "m",
+        "indice_formatado": "≥ 1,80 m",
+        "teto": null,
+        "teto_formatado": null,
+        "tempo_prova": null,
+        "tentativas": 2
+      },
+      {
+        "id": "corrida_tempo_fixo",
+        "nome": "Corrida de tempo fixo (Cooper)",
+        "operador": "≥",
+        "valor_minimo": 2250,
+        "unidade": "m",
+        "indice_formatado": "≥ 2250 m",
+        "teto": null,
+        "teto_formatado": null,
+        "tempo_prova": "12 minutos",
+        "tentativas": 1
+      }
+    ],
+    "feminino": [
+      {
+        "id": "flexao_solo",
+        "nome": "Flexão e extensão de braços no solo (FEMS)",
+        "operador": "≥",
+        "valor_minimo": 16,
+        "unidade": "rep",
+        "indice_formatado": "≥ 16 rep",
+        "teto": null,
+        "teto_formatado": null,
+        "tempo_prova": "sem limite",
+        "tentativas": 2
+      },
+      {
+        "id": "abdominal",
+        "nome": "Flexão do tronco sobre as coxas — Abdominal (FTSC)",
+        "operador": "≥",
+        "valor_minimo": 34,
+        "unidade": "rep",
+        "indice_formatado": "≥ 34 rep",
+        "teto": null,
+        "teto_formatado": null,
+        "tempo_prova": "1 minuto",
+        "tentativas": 2
+      },
+      {
+        "id": "impulsao_horizontal",
+        "nome": "Salto horizontal (impulsão parada)",
+        "operador": "≥",
+        "valor_minimo": 1.4,
+        "unidade": "m",
+        "indice_formatado": "≥ 1,40 m",
+        "teto": null,
+        "teto_formatado": null,
+        "tempo_prova": null,
+        "tentativas": 2
+      },
+      {
+        "id": "corrida_tempo_fixo",
+        "nome": "Corrida de tempo fixo (Cooper)",
+        "operador": "≥",
+        "valor_minimo": 1850,
+        "unidade": "m",
+        "indice_formatado": "≥ 1850 m",
+        "teto": null,
+        "teto_formatado": null,
+        "tempo_prova": "12 minutos",
+        "tentativas": 1
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Quais testes físicos compõem o TAF da AFA (Academia da Força Aérea)?",
+        "a": "Com base em Instruções Específicas AFA (CFOAV/CFOINT/CFOINF) — Norma NSCA 54-4 (FAB), a avaliação física (eliminatório) prevê 4 provas para candidatos do sexo masculino (Flexão e extensão de braços no solo (FEMS), Flexão do tronco sobre as coxas — Abdominal (FTSC), Salto horizontal (impulsão parada), Corrida de tempo fixo (Cooper)) e 4 provas para o sexo feminino (Flexão e extensão de braços no solo (FEMS), Flexão do tronco sobre as coxas — Abdominal (FTSC), Salto horizontal (impulsão parada), Corrida de tempo fixo (Cooper))."
+      },
+      {
+        "q": "Os índices do TAF AFA (Academia da Força Aérea) têm caráter eliminatório ou classificatório?",
+        "a": "Na referência consolidada (Instruções Específicas AFA (CFOAV/CFOINT/CFOINF) — Norma NSCA 54-4 (FAB)), o TAF possui caráter eliminatório. Confira sempre o edital vigente do ano da sua inscrição para eventuais ajustes de protocolo ou pontuação."
+      },
+      {
+        "q": "Como acompanhar minha evolução para o TAF AFA (Academia da Força Aérea) sem perder horas de estudo?",
+        "a": "No aplicativo Meu Ciclo você registra simulados do TAF com barras visuais de aprovação por teste, monta sua ficha de musculação A a E e integra tudo à sua rotina de 24 horas no módulo Tempo & Meta."
       }
     ],
     "relacionados": [
@@ -1203,25 +1407,79 @@
     "slug": "escola-naval",
     "nome": "Escola Naval",
     "carreira": "Carreiras Policiais e Militares",
-    "carater": "em consolidação",
+    "carater": "eliminatório",
     "sem_taf": false,
-    "status_dados": "pendente_validacao",
-    "edital_referencia": "Aguardando importação oficial",
+    "status_dados": "validado",
+    "edital_referencia": "Edital CPAEN — Concurso Público de Admissão à Escola Naval (SSPM / Marinha do Brasil)",
     "ultima_atualizacao": "2026-12-29",
     "seo_title": "Índices Oficiais do TAF Escola Naval (Masculino e Feminino) | Meu Ciclo",
-    "seo_description": "Tabela oficial de índices físicos do TAF para Escola Naval em consolidação a partir do edital vigente. Acompanhe treinos de musculação e simulados no Meu Ciclo.",
+    "seo_description": "Consulte os índices oficiais do TAF Escola Naval (Edital CPAEN — Concurso Público de Admissão à Escola Naval (SSPM / Marinha do Brasil)) para masculino e feminino e simule agora seu desempenho frente à nota de corte.",
     "h1": "Índices Oficiais do TAF — Escola Naval",
-    "subtitulo": "Os índices mínimos oficiais de Escola Naval estão em consolidação a partir do edital vigente para garantir precisão técnica sem estimativas.",
-    "masculino": [],
-    "feminino": [],
-    "faqs": [
+    "subtitulo": "Tabela oficial de cortes mínimos (eliminatório) baseada em Edital CPAEN — Concurso Público de Admissão à Escola Naval (SSPM / Marinha do Brasil). Compare sua marca atual nos testes abaixo e planeje sua evolução física junto aos estudos.",
+    "masculino": [
       {
-        "q": "Quando os índices do TAF Escola Naval serão liberados nesta tabela?",
-        "a": "Assim que a conferência oficial dos anexos do edital vigente de Escola Naval for importada para a base do Meu Ciclo, a tabela completa masculino/feminino e o simulador de corte serão ativados automaticamente."
+        "id": "natacao",
+        "nome": "Natação 50 metros (nado livre)",
+        "operador": "≤",
+        "valor_minimo": 90,
+        "unidade": "s",
+        "indice_formatado": "≤ 1min 30s (90s)",
+        "teto": null,
+        "teto_formatado": null,
+        "tempo_prova": null,
+        "tentativas": 2
       },
       {
-        "q": "Posso organizar minha ficha de treino para Escola Naval antes disso?",
-        "a": "Sim. No módulo Treino do aplicativo Meu Ciclo você monta fichas A a E com cargas, séries, descanso regressivo e mapa de constância mesmo sem selecionar um edital de TAF."
+        "id": "corrida_resistencia",
+        "nome": "Corrida de resistência (2.400 metros)",
+        "operador": "≤",
+        "valor_minimo": 870,
+        "unidade": "s",
+        "indice_formatado": "≤ 14min 30s (870s)",
+        "teto": null,
+        "teto_formatado": null,
+        "tempo_prova": null,
+        "tentativas": 2
+      }
+    ],
+    "feminino": [
+      {
+        "id": "natacao",
+        "nome": "Natação 50 metros (nado livre)",
+        "operador": "≤",
+        "valor_minimo": 140,
+        "unidade": "s",
+        "indice_formatado": "≤ 2min 20s (140s)",
+        "teto": null,
+        "teto_formatado": null,
+        "tempo_prova": null,
+        "tentativas": 2
+      },
+      {
+        "id": "corrida_resistencia",
+        "nome": "Corrida de resistência (2.400 metros)",
+        "operador": "≤",
+        "valor_minimo": 960,
+        "unidade": "s",
+        "indice_formatado": "≤ 16 min (960s)",
+        "teto": null,
+        "teto_formatado": null,
+        "tempo_prova": null,
+        "tentativas": 2
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Quais testes físicos compõem o TAF da Escola Naval?",
+        "a": "Com base em Edital CPAEN — Concurso Público de Admissão à Escola Naval (SSPM / Marinha do Brasil), a avaliação física (eliminatório) prevê 2 provas para candidatos do sexo masculino (Natação 50 metros (nado livre), Corrida de resistência (2.400 metros)) e 2 provas para o sexo feminino (Natação 50 metros (nado livre), Corrida de resistência (2.400 metros))."
+      },
+      {
+        "q": "Os índices do TAF Escola Naval têm caráter eliminatório ou classificatório?",
+        "a": "Na referência consolidada (Edital CPAEN — Concurso Público de Admissão à Escola Naval (SSPM / Marinha do Brasil)), o TAF possui caráter eliminatório. Confira sempre o edital vigente do ano da sua inscrição para eventuais ajustes de protocolo ou pontuação."
+      },
+      {
+        "q": "Como acompanhar minha evolução para o TAF Escola Naval sem perder horas de estudo?",
+        "a": "No aplicativo Meu Ciclo você registra simulados do TAF com barras visuais de aprovação por teste, monta sua ficha de musculação A a E e integra tudo à sua rotina de 24 horas no módulo Tempo & Meta."
       }
     ],
     "relacionados": [

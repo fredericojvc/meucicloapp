@@ -3515,24 +3515,92 @@
     "cargo": "Agente de Correios",
     "nome_curto": "Correios (Agente de Correios)",
     "area": "Administrativa",
-    "status_dados": "pendente_validacao",
-    "edital_referencia": "Aguardando importação oficial",
+    "status_dados": "validado",
+    "edital_referencia": "Edital Correios nº 270/2024 (IBFC) — Agente de Correios (Carteiro)",
     "ultima_atualizacao": "2026-12-29",
-    "total_disciplinas": 0,
-    "total_topicos": 0,
+    "total_disciplinas": 5,
+    "total_topicos": 38,
     "seo_title": "Edital Verticalizado Correios (Agente de Correios): Matérias e Tópicos | Meu Ciclo",
-    "seo_description": "Estrutura do edital verticalizado de Correios (Agente de Correios) em consolidação a partir do edital oficial. Organize seu ciclo de estudos e revisões espaçadas no Meu Ciclo.",
+    "seo_description": "Confira o edital verticalizado completo de Correios (Agente de Correios) com 5 disciplinas e 38 tópicos mapeados a partir do Edital Correios nº 270/2024 (IBFC) — Agente de Correios (Carteiro) para marcar seu avanço e montar seu ciclo de estudos.",
     "h1": "Edital Verticalizado — Correios (Agente de Correios)",
-    "subtitulo": "A matriz detalhada de tópicos para Correios (Agente de Correios) está em consolidação direta a partir do edital oficial para garantir exatidão técnica.",
-    "disciplinas": [],
-    "faqs": [
+    "subtitulo": "Mapa verticalizado com 5 disciplinas e 38 tópicos estruturados a partir do edital de referência (Edital Correios nº 270/2024 (IBFC) — Agente de Correios (Carteiro)). Marque seu progresso e transforme o edital em um ciclo real de revisões.",
+    "disciplinas": [
       {
-        "q": "Por que os tópicos detalhados de Correios (Agente de Correios) ainda não aparecem listados aqui?",
-        "a": "Seguimos uma política editorial rigorosa de fidelidade ao edital: só publicamos a árvore verticalizada de disciplinas e tópicos após validar item por item no edital oficial vigente do certame."
+        "nome": "Língua Portuguesa",
+        "topicos": [
+          "Compreensão e interpretação de textos",
+          "Tipologia textual",
+          "Ortografia oficial",
+          "Acentuação gráfica",
+          "Emprego das classes de palavras",
+          "Emprego do sinal indicativo de crase",
+          "Sintaxe da oração e do período",
+          "Pontuação",
+          "Concordância nominal e verbal",
+          "Regência nominal e verbal",
+          "Significação das palavras"
+        ]
       },
       {
-        "q": "Já posso começar a estudar para Correios (Agente de Correios) usando o Meu Ciclo?",
-        "a": "Sim. No aplicativo Meu Ciclo você pode usar o modo Estudo Livre para cadastrar suas disciplinas de base imediatamente e migrar para o edital oficial assim que consolidado."
+        "nome": "Matemática",
+        "topicos": [
+          "Números inteiros e racionais: operações e propriedades",
+          "Múltiplos e divisores, MDC e MMC",
+          "Razão e proporção",
+          "Regra de três simples e composta",
+          "Porcentagem",
+          "Juros e desconto simples",
+          "Noções básicas de funções e gráficos",
+          "Sistema de medidas (comprimento, área, volume, massa, capacidade e tempo)",
+          "Sistema monetário brasileiro"
+        ]
+      },
+      {
+        "nome": "Noções de Informática",
+        "topicos": [
+          "Conceitos básicos de computação e periféricos",
+          "Sistema operacional Windows (conceitos e operações básicas)",
+          "Organização e gerenciamento de arquivos, pastas e programas",
+          "Editores de texto, planilhas e apresentações (Microsoft Office e LibreOffice)",
+          "Redes de computadores: conceitos básicos",
+          "Internet: navegadores, mecanismos de busca e correio eletrônico",
+          "Segurança da informação: malwares, antivírus, firewall e procedimentos de backup"
+        ]
+      },
+      {
+        "nome": "Conhecimentos Gerais",
+        "topicos": [
+          "Território brasileiro: divisão político-administrativa, posição geográfica e fusos horários",
+          "Relevo, clima e vegetação do Brasil",
+          "Hidrografia brasileira: principais bacias hidrográficas",
+          "População brasileira: crescimento demográfico, migrações internas e urbanização",
+          "Espaço agrário brasileiro: estrutura fundiária e modernização agrícola",
+          "Espaço industrial e infraestrutura de transportes e energia no Brasil"
+        ]
+      },
+      {
+        "nome": "Código de Conduta Ética e Integridade",
+        "topicos": [
+          "Princípios fundamentais e valores do Código de Conduta Ética e Integridade dos Correios",
+          "Diretrizes de conduta profissional e relacionamento com clientes e sociedade",
+          "Conflito de interesses e uso adequado dos recursos da empresa",
+          "Regras sobre brindes, presentes e hospitalidades",
+          "Atuação e competências da Comissão de Ética dos Correios"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Quantas disciplinas e tópicos constam no edital verticalizado de Correios (Agente de Correios)?",
+        "a": "Com base no Edital Correios nº 270/2024 (IBFC) — Agente de Correios (Carteiro), este edital verticalizado reúne 5 disciplinas (Língua Portuguesa, Matemática, Noções de Informática, Conhecimentos Gerais, Código de Conduta Ética e Integridade) organizadas em 38 tópicos objetivos."
+      },
+      {
+        "q": "Como estudar o edital verticalizado de Correios (Agente de Correios) usando ciclo de estudos?",
+        "a": "Distribua as 5 disciplinas em blocos alternados de 52 minutos com pausas de 17 minutos (ou Pomodoro 25/5), marcando cada tópico concluído e acionando revisões espaçadas automáticas."
+      },
+      {
+        "q": "Posso acompanhar meu progresso e revisões de Correios (Agente de Correios) offline no celular?",
+        "a": "Sim. No aplicativo Meu Ciclo para Android você acompanha seu avanço tópico a tópico, registra horas líquidas e recebe alertas de revisão espaçada D+1 a D+360 mesmo sem internet."
       }
     ],
     "relacionados": [
@@ -3564,24 +3632,85 @@
     "cargo": "Técnico em Informações Geográficas e Estatísticas",
     "nome_curto": "IBGE (Técnico em Informações Geográficas e Estatísticas)",
     "area": "Administrativa",
-    "status_dados": "pendente_validacao",
-    "edital_referencia": "Aguardando importação oficial",
+    "status_dados": "validado",
+    "edital_referencia": "Edital CNU 2024 — Bloco 8 (Nível Intermediário / Cesgranrio) — IBGE",
     "ultima_atualizacao": "2026-12-29",
-    "total_disciplinas": 0,
-    "total_topicos": 0,
+    "total_disciplinas": 4,
+    "total_topicos": 36,
     "seo_title": "Edital Verticalizado IBGE (Técnico em Informações Geográficas e Estatísticas): Matérias e Tópicos | Meu Ciclo",
-    "seo_description": "Estrutura do edital verticalizado de IBGE (Técnico em Informações Geográficas e Estatísticas) em consolidação a partir do edital oficial. Organize seu ciclo de estudos e revisões espaçadas no Meu Ciclo.",
+    "seo_description": "Confira o edital verticalizado completo de IBGE (Técnico em Informações Geográficas e Estatísticas) com 4 disciplinas e 36 tópicos mapeados a partir do Edital CNU 2024 — Bloco 8 (Nível Intermediário / Cesgranrio) — IBGE para marcar seu avanço e montar seu ciclo de estudos.",
     "h1": "Edital Verticalizado — IBGE (Técnico em Informações Geográficas e Estatísticas)",
-    "subtitulo": "A matriz detalhada de tópicos para IBGE (Técnico em Informações Geográficas e Estatísticas) está em consolidação direta a partir do edital oficial para garantir exatidão técnica.",
-    "disciplinas": [],
-    "faqs": [
+    "subtitulo": "Mapa verticalizado com 4 disciplinas e 36 tópicos estruturados a partir do edital de referência (Edital CNU 2024 — Bloco 8 (Nível Intermediário / Cesgranrio) — IBGE). Marque seu progresso e transforme o edital em um ciclo real de revisões.",
+    "disciplinas": [
       {
-        "q": "Por que os tópicos detalhados de IBGE (Técnico em Informações Geográficas e Estatísticas) ainda não aparecem listados aqui?",
-        "a": "Seguimos uma política editorial rigorosa de fidelidade ao edital: só publicamos a árvore verticalizada de disciplinas e tópicos após validar item por item no edital oficial vigente do certame."
+        "nome": "Língua Portuguesa",
+        "topicos": [
+          "Compreensão e interpretação de textos",
+          "Organização textual e modos de organização discursiva",
+          "Coesão e coerência textuais",
+          "Ortografia oficial",
+          "Estrutura, formação e significação de vocábulos (derivação e composição)",
+          "Sintaxe da oração e seus termos",
+          "Estruturação do período simples e composto",
+          "Classes de palavras: aspectos morfológicos, sintáticos e estilísticos",
+          "Figuras de linguagem",
+          "Pontuação"
+        ]
       },
       {
-        "q": "Já posso começar a estudar para IBGE (Técnico em Informações Geográficas e Estatísticas) usando o Meu Ciclo?",
-        "a": "Sim. No aplicativo Meu Ciclo você pode usar o modo Estudo Livre para cadastrar suas disciplinas de base imediatamente e migrar para o edital oficial assim que consolidado."
+        "nome": "Matemática",
+        "topicos": [
+          "Números inteiros, racionais e reais: operações, propriedades e problemas",
+          "Sistema de medidas (comprimento, área, volume, massa, tempo e temperatura)",
+          "Razões e proporções; grandezas diretamente e inversamente proporcionais",
+          "Regra de três simples e composta",
+          "Porcentagem, juros simples e juros compostos",
+          "Equações e inequações do 1º e do 2º graus; sistemas de equações",
+          "Funções: conceitos básicos, função afim e função quadrática",
+          "Sequências numéricas, progressões aritméticas (PA) e geométricas (PG)",
+          "Estatística básica: leitura de tabelas e gráficos, média, mediana e moda",
+          "Geometria plana: perímetros e áreas de figuras planas",
+          "Geometria espacial: prismas, pirâmides, cilindros, cones e esferas"
+        ]
+      },
+      {
+        "nome": "Noções de Direito",
+        "topicos": [
+          "Direitos e Garantias Fundamentais na Constituição Federal (individuais, coletivos, sociais, nacionalidade e cidadania)",
+          "Administração Pública na Constituição Federal: princípios constitucionais (LIMPE)",
+          "Organização da Administração Pública Federal (direta e indireta)",
+          "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990): provimento, vacância, remoção, redistribuição e PAD",
+          "Improbidade Administrativa (Lei nº 8.429/1992 e alterações)",
+          "Lei de Acesso à Informação (Lei nº 12.527/2011): princípios e diretrizes de transparência"
+        ]
+      },
+      {
+        "nome": "Realidade Brasileira",
+        "topicos": [
+          "Formação do Brasil contemporâneo: da Independência à República",
+          "Primeira República: elite agrária e economia cafeeira",
+          "O Estado Getulista",
+          "Democracia e rupturas democráticas na segunda metade do século XX",
+          "Redemocratização e busca pela estabilidade econômica",
+          "História dos negros no Brasil: luta antirracista, conquistas legais e desafios atuais",
+          "História dos povos indígenas do Brasil: direitos originários e demarcação de terras",
+          "Cultura, sociedade, dinâmicas demográficas e desigualdades regionais e sociais no Brasil",
+          "Geografia do Brasil: divisão regional, urbanização, meio ambiente e principais biomas"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Quantas disciplinas e tópicos constam no edital verticalizado de IBGE (Técnico em Informações Geográficas e Estatísticas)?",
+        "a": "Com base no Edital CNU 2024 — Bloco 8 (Nível Intermediário / Cesgranrio) — IBGE, este edital verticalizado reúne 4 disciplinas (Língua Portuguesa, Matemática, Noções de Direito, Realidade Brasileira) organizadas em 36 tópicos objetivos."
+      },
+      {
+        "q": "Como estudar o edital verticalizado de IBGE (Técnico em Informações Geográficas e Estatísticas) usando ciclo de estudos?",
+        "a": "Distribua as 4 disciplinas em blocos alternados de 52 minutos com pausas de 17 minutos (ou Pomodoro 25/5), marcando cada tópico concluído e acionando revisões espaçadas automáticas."
+      },
+      {
+        "q": "Posso acompanhar meu progresso e revisões de IBGE (Técnico em Informações Geográficas e Estatísticas) offline no celular?",
+        "a": "Sim. No aplicativo Meu Ciclo para Android você acompanha seu avanço tópico a tópico, registra horas líquidas e recebe alertas de revisão espaçada D+1 a D+360 mesmo sem internet."
       }
     ],
     "relacionados": [
@@ -4135,24 +4264,153 @@
     "cargo": "Policial Penal Federal",
     "nome_curto": "Polícia Penal Federal (SENAPPEN)",
     "area": "Policial",
-    "status_dados": "pendente_validacao",
-    "edital_referencia": "Aguardando importação oficial",
+    "status_dados": "validado",
+    "edital_referencia": "Edital nº 1 – DEPEN/SENAPPEN 2020 (Cebraspe) — Agente Federal de Execução Penal",
     "ultima_atualizacao": "2026-12-29",
-    "total_disciplinas": 0,
-    "total_topicos": 0,
+    "total_disciplinas": 12,
+    "total_topicos": 64,
     "seo_title": "Edital Verticalizado Polícia Penal Federal (SENAPPEN): Matérias e Tópicos | Meu Ciclo",
-    "seo_description": "Estrutura do edital verticalizado de Polícia Penal Federal (SENAPPEN) em consolidação a partir do edital oficial. Organize seu ciclo de estudos e revisões espaçadas no Meu Ciclo.",
+    "seo_description": "Confira o edital verticalizado completo de Polícia Penal Federal (SENAPPEN) com 12 disciplinas e 64 tópicos mapeados a partir do Edital nº 1 – DEPEN/SENAPPEN 2020 (Cebraspe) — Agente Federal de Execução Penal para marcar seu avanço e montar seu ciclo de estudos.",
     "h1": "Edital Verticalizado — Polícia Penal Federal (SENAPPEN)",
-    "subtitulo": "A matriz detalhada de tópicos para Polícia Penal Federal (SENAPPEN) está em consolidação direta a partir do edital oficial para garantir exatidão técnica.",
-    "disciplinas": [],
-    "faqs": [
+    "subtitulo": "Mapa verticalizado com 12 disciplinas e 64 tópicos estruturados a partir do edital de referência (Edital nº 1 – DEPEN/SENAPPEN 2020 (Cebraspe) — Agente Federal de Execução Penal). Marque seu progresso e transforme o edital em um ciclo real de revisões.",
+    "disciplinas": [
       {
-        "q": "Por que os tópicos detalhados de Polícia Penal Federal (SENAPPEN) ainda não aparecem listados aqui?",
-        "a": "Seguimos uma política editorial rigorosa de fidelidade ao edital: só publicamos a árvore verticalizada de disciplinas e tópicos após validar item por item no edital oficial vigente do certame."
+        "nome": "Língua Portuguesa",
+        "topicos": [
+          "Compreensão e interpretação de textos de gêneros variados",
+          "Reconhecimento de tipos e gêneros textuais",
+          "Domínio da ortografia oficial e mecanismos de coesão textual",
+          "Emprego de tempos e modos verbais e classes de palavras",
+          "Estrutura morfossintática do período, coordenação e subordinação",
+          "Pontuação, concordância verbal e nominal, regência e crase",
+          "Reescrita de frases e parágrafos do texto e correspondência oficial"
+        ]
       },
       {
-        "q": "Já posso começar a estudar para Polícia Penal Federal (SENAPPEN) usando o Meu Ciclo?",
-        "a": "Sim. No aplicativo Meu Ciclo você pode usar o modo Estudo Livre para cadastrar suas disciplinas de base imediatamente e migrar para o edital oficial assim que consolidado."
+        "nome": "Ética no Serviço Público",
+        "topicos": [
+          "Ética e moral; ética, princípios e valores",
+          "Ética e democracia: exercício da cidadania e função pública",
+          "Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal (Decreto nº 1.171/1994)",
+          "Sistema de Gestão da Ética do Poder Executivo Federal (Decreto nº 6.029/2007)"
+        ]
+      },
+      {
+        "nome": "Raciocínio Lógico",
+        "topicos": [
+          "Estruturas lógicas e lógica de argumentação (analogias, inferências, deduções e conclusões)",
+          "Lógica sentencial (proposicional): proposições simples e compostas, tabelas-verdade, equivalências e Leis de De Morgan",
+          "Diagramas lógicos e lógica de primeira ordem",
+          "Princípios de contagem e probabilidade",
+          "Operações com conjuntos e raciocínio lógico envolvendo problemas aritméticos, geométricos e matriciais"
+        ]
+      },
+      {
+        "nome": "Informática",
+        "topicos": [
+          "Conceitos de internet e intranet; tecnologias, ferramentas e procedimentos associados",
+          "Navegadores web, busca e pesquisa na internet e correio eletrônico",
+          "Sistemas operacionais (Windows e Linux) e organização de arquivos e pastas",
+          "Noções de segurança da informação: malwares, phishing, antivírus, firewall e backup",
+          "Computação na nuvem (cloud computing) e proteção de dados"
+        ]
+      },
+      {
+        "nome": "Noções de Direito Constitucional",
+        "topicos": [
+          "Constituição da República Federativa do Brasil de 1988: princípios fundamentais",
+          "Direitos e garantias fundamentais: direitos individuais, coletivos, sociais, nacionalidade e direitos políticos",
+          "Organização político-administrativa do Estado e Administração Pública (arts. 37 a 41)",
+          "Poder Executivo, Poder Legislativo e Poder Judiciário: atribuições essenciais",
+          "Defesa do Estado e das Instituições Democráticas: Segurança Pública (art. 144)"
+        ]
+      },
+      {
+        "nome": "Noções de Direito Administrativo",
+        "topicos": [
+          "Estado, Governo e Administração Pública: conceitos e princípios",
+          "Organização administrativa da União: administração direta e indireta",
+          "Agentes públicos e Lei nº 8.112/1990 (disposições essenciais)",
+          "Poderes administrativos: hierárquico, disciplinar, regulamentar e de polícia",
+          "Ato administrativo: conceito, requisitos, atributos, classificação e extinção",
+          "Controle e responsabilização da Administração Pública e responsabilidade civil do Estado"
+        ]
+      },
+      {
+        "nome": "Noções de Direito Penal",
+        "topicos": [
+          "Princípios básicos e aplicação da lei penal no tempo e no espaço",
+          "O fato típico e seus elementos; crime consumado e tentado; culpabilidade e ilicitude",
+          "Concurso de pessoas e concurso de crimes",
+          "Crimes contra a pessoa e crimes contra o patrimônio",
+          "Crimes contra a Administração Pública"
+        ]
+      },
+      {
+        "nome": "Noções de Direito Processual Penal",
+        "topicos": [
+          "Inquérito policial: histórico, natureza, conceito, finalidade, características e tramitação",
+          "Ação penal pública e privada",
+          "Prova no processo penal: disposições gerais e meios de prova",
+          "Prisão em flagrante, prisão preventiva, prisão temporária e liberdade provisória"
+        ]
+      },
+      {
+        "nome": "Noções de Direitos Humanos e Participação Social",
+        "topicos": [
+          "Teoria geral dos Direitos Humanos: conceito, fundamentos e afirmação histórica",
+          "Declaração Universal dos Direitos Humanos (1948) e Pacto de San José da Costa Rica",
+          "Regras Mínimas das Nações Unidas para o Tratamento de Reclusos (Regras de Nelson Mandela)",
+          "Política Nacional de Direitos Humanos e participação social no sistema prisional"
+        ]
+      },
+      {
+        "nome": "Legislação Especial",
+        "topicos": [
+          "Organizações Criminosas (Lei nº 12.850/2013 e alterações)",
+          "Crimes de Lavagem ou Ocultação de Bens, Direitos e Valores (Lei nº 9.613/1998)",
+          "Crimes de Tortura (Lei nº 9.455/1997)",
+          "Lei Anticorrupção (Lei nº 12.846/2013)",
+          "Crimes de Abuso de Autoridade (Lei nº 13.869/2019)",
+          "Improbidade Administrativa (Lei nº 8.429/1992 e alterações)",
+          "Estatuto do Desarmamento (Lei nº 10.826/2003 e alterações)"
+        ]
+      },
+      {
+        "nome": "Execução Penal",
+        "topicos": [
+          "Lei de Execução Penal (Lei nº 7.210/1984): objeto e aplicação",
+          "Do condenado e do internado: classificação, assistência, trabalho, deveres, direitos e disciplina",
+          "Órgãos da execução penal",
+          "Estabelecimentos penais: penitenciária, colônia, casa do albergado e centro de observação",
+          "Execução das penas em espécie, regimes prisionais, progressão e regressão",
+          "Execução das medidas de segurança e incidentes de execução (autorizações de saída, remição e faltas disciplinares)",
+          "Procedimento judicial, serviço social, patronato, anistia, indulto e livramento condicional"
+        ]
+      },
+      {
+        "nome": "Departamento Penitenciário Nacional (SENAPPEN)",
+        "topicos": [
+          "Estrutura, organização e competências do DEPEN / SENAPPEN e do Sistema Penitenciário Federal",
+          "Lei nº 11.907/2009 (dispositivos aplicáveis à carreira e à execução penal federal)",
+          "Portaria MJSP nº 65/2019 — Força-Tarefa de Intervenção Penitenciária (FTIP)",
+          "Portaria MJSP nº 157/2019 — Visita social em estabelecimentos penais federais de segurança máxima",
+          "Lei nº 13.675/2018 — Política Nacional de Segurança Pública e Defesa Social (PNSPDS) e SUSP"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Quantas disciplinas e tópicos constam no edital verticalizado de Polícia Penal Federal (SENAPPEN)?",
+        "a": "Com base no Edital nº 1 – DEPEN/SENAPPEN 2020 (Cebraspe) — Agente Federal de Execução Penal, este edital verticalizado reúne 12 disciplinas (Língua Portuguesa, Ética no Serviço Público, Raciocínio Lógico, Informática, Noções de Direito Constitucional, Noções de Direito Administrativo, Noções de Direito Penal, Noções de Direito Processual Penal, Noções de Direitos Humanos e Participação Social, Legislação Especial, Execução Penal, Departamento Penitenciário Nacional (SENAPPEN)) organizadas em 64 tópicos objetivos."
+      },
+      {
+        "q": "Como estudar o edital verticalizado de Polícia Penal Federal (SENAPPEN) usando ciclo de estudos?",
+        "a": "Distribua as 12 disciplinas em blocos alternados de 52 minutos com pausas de 17 minutos (ou Pomodoro 25/5), marcando cada tópico concluído e acionando revisões espaçadas automáticas."
+      },
+      {
+        "q": "Posso acompanhar meu progresso e revisões de Polícia Penal Federal (SENAPPEN) offline no celular?",
+        "a": "Sim. No aplicativo Meu Ciclo para Android você acompanha seu avanço tópico a tópico, registra horas líquidas e recebe alertas de revisão espaçada D+1 a D+360 mesmo sem internet."
       }
     ],
     "relacionados": [
@@ -4493,24 +4751,91 @@
     "cargo": "Investigador de Polícia",
     "nome_curto": "Polícia Civil de SP (Investigador)",
     "area": "Policial",
-    "status_dados": "pendente_validacao",
-    "edital_referencia": "Aguardando importação oficial",
+    "status_dados": "validado",
+    "edital_referencia": "Edital PC-SP IP-1/2023 (Fundação VUNESP) — Investigador de Polícia",
     "ultima_atualizacao": "2026-12-29",
-    "total_disciplinas": 0,
-    "total_topicos": 0,
+    "total_disciplinas": 5,
+    "total_topicos": 37,
     "seo_title": "Edital Verticalizado Polícia Civil de SP (Investigador): Matérias e Tópicos | Meu Ciclo",
-    "seo_description": "Estrutura do edital verticalizado de Polícia Civil de SP (Investigador) em consolidação a partir do edital oficial. Organize seu ciclo de estudos e revisões espaçadas no Meu Ciclo.",
+    "seo_description": "Confira o edital verticalizado completo de Polícia Civil de SP (Investigador) com 5 disciplinas e 37 tópicos mapeados a partir do Edital PC-SP IP-1/2023 (Fundação VUNESP) — Investigador de Polícia para marcar seu avanço e montar seu ciclo de estudos.",
     "h1": "Edital Verticalizado — Polícia Civil de SP (Investigador)",
-    "subtitulo": "A matriz detalhada de tópicos para Polícia Civil de SP (Investigador) está em consolidação direta a partir do edital oficial para garantir exatidão técnica.",
-    "disciplinas": [],
-    "faqs": [
+    "subtitulo": "Mapa verticalizado com 5 disciplinas e 37 tópicos estruturados a partir do edital de referência (Edital PC-SP IP-1/2023 (Fundação VUNESP) — Investigador de Polícia). Marque seu progresso e transforme o edital em um ciclo real de revisões.",
+    "disciplinas": [
       {
-        "q": "Por que os tópicos detalhados de Polícia Civil de SP (Investigador) ainda não aparecem listados aqui?",
-        "a": "Seguimos uma política editorial rigorosa de fidelidade ao edital: só publicamos a árvore verticalizada de disciplinas e tópicos após validar item por item no edital oficial vigente do certame."
+        "nome": "Língua Portuguesa",
+        "topicos": [
+          "Leitura e interpretação de textos literários, não literários, técnicos e mistos",
+          "Ortografia oficial e acentuação gráfica",
+          "Sinônimos, antônimos e sentido próprio e figurado das palavras",
+          "Pontuação",
+          "Classes de palavras: emprego e sentido",
+          "Emprego de tempos e modos verbais",
+          "Frase, oração (termos essenciais, integrantes e acessórios), coordenação e subordinação",
+          "Concordância verbal e nominal",
+          "Regência verbal e nominal",
+          "Colocação pronominal e crase",
+          "Análise morfossintática, semântica e vícios de linguagem"
+        ]
       },
       {
-        "q": "Já posso começar a estudar para Polícia Civil de SP (Investigador) usando o Meu Ciclo?",
-        "a": "Sim. No aplicativo Meu Ciclo você pode usar o modo Estudo Livre para cadastrar suas disciplinas de base imediatamente e migrar para o edital oficial assim que consolidado."
+        "nome": "Noções de Direito (Constitucional, Humanos, Penal, Processo Penal, Administrativo e Legislação)",
+        "topicos": [
+          "Direito Constitucional: CF/88 (arts. 1º ao 14, 37, 39, 41 e 144) e Constituição do Estado de SP (arts. 111, 139, 140 e 141)",
+          "Direitos Humanos: conceito, evolução histórica, Estado Democrático de Direito, cidadania e grupos vulneráveis",
+          "Tratados internacionais de Direitos Humanos (DUDH, Pactos da ONU, Pacto de San José, Convenção contra a Tortura e Estatuto de Roma)",
+          "Direito Penal: aplicação da lei penal (arts. 1º a 12), teoria do crime (arts. 13 a 25), concurso de pessoas e de crimes",
+          "Direito Penal Especial: crimes contra a vida, lesão corporal, crimes contra o patrimônio e contra a Administração Pública",
+          "Direito Processual Penal: inquérito policial, ação penal, provas, prisões cautelares e liberdade provisória",
+          "Direito Administrativo: princípios da Administração, Estatuto dos Funcionários Públicos Civis de SP (Lei nº 10.261/1968) e Improbidade Administrativa (Lei nº 8.429/1992)",
+          "Legislação Especial: Lei de Drogas (11.343/2006), Estatuto do Desarmamento (10.826/2003), Organizações Criminosas (12.850/2013), Lavagem de Dinheiro (9.613/1998), Crimes Hediondos (8.072/1990) e LGPD (13.709/2018)"
+        ]
+      },
+      {
+        "nome": "Noções de Criminologia",
+        "topicos": [
+          "Conceito, objeto, método e funções da Criminologia",
+          "Relação entre Criminologia e Direito Penal",
+          "Escolas criminológicas (Clássica, Positiva e Sociológica)",
+          "Teorias sociológicas da criminalidade (Anomia, Associação Diferencial e Labelling Approach)",
+          "Vitimologia: conceito, classificação das vítimas e vitimodinâmica",
+          "Prevenção da criminalidade: primária, secundária e terciária",
+          "Criminologia contemporânea: bullying, Justiça Restaurativa, Mediação Penal, Justiça Terapêutica e Exame Criminológico"
+        ]
+      },
+      {
+        "nome": "Noções de Informática",
+        "topicos": [
+          "Conceitos de hardware, periféricos, memórias e dispositivos de armazenamento",
+          "Sistemas operacionais Windows e noções de Linux",
+          "Editores de texto, planilhas e apresentações (Microsoft Office e LibreOffice)",
+          "Redes de computadores, internet e intranet: URL, links e navegadores",
+          "Correio eletrônico (cliente de e-mail e webmail) e armazenamento em nuvem",
+          "Segurança da informação: antivírus, firewall, criptografia, backup, autenticação em dois fatores e LGPD aplicada",
+          "Crimes virtuais e investigação cibernética: deepweb, darkweb, provas digitais e criptomoedas"
+        ]
+      },
+      {
+        "nome": "Noções de Lógica",
+        "topicos": [
+          "Estrutura lógica de relações arbitrárias entre pessoas, lugares, coisas ou eventos fictícios",
+          "Identificação de regularidades em sequências numéricas ou figurais",
+          "Proposições, conectivos, equivalências lógicas e negação de proposições",
+          "Diagramas lógicos e lógica de argumentação"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Quantas disciplinas e tópicos constam no edital verticalizado de Polícia Civil de SP (Investigador)?",
+        "a": "Com base no Edital PC-SP IP-1/2023 (Fundação VUNESP) — Investigador de Polícia, este edital verticalizado reúne 5 disciplinas (Língua Portuguesa, Noções de Direito (Constitucional, Humanos, Penal, Processo Penal, Administrativo e Legislação), Noções de Criminologia, Noções de Informática, Noções de Lógica) organizadas em 37 tópicos objetivos."
+      },
+      {
+        "q": "Como estudar o edital verticalizado de Polícia Civil de SP (Investigador) usando ciclo de estudos?",
+        "a": "Distribua as 5 disciplinas em blocos alternados de 52 minutos com pausas de 17 minutos (ou Pomodoro 25/5), marcando cada tópico concluído e acionando revisões espaçadas automáticas."
+      },
+      {
+        "q": "Posso acompanhar meu progresso e revisões de Polícia Civil de SP (Investigador) offline no celular?",
+        "a": "Sim. No aplicativo Meu Ciclo para Android você acompanha seu avanço tópico a tópico, registra horas líquidas e recebe alertas de revisão espaçada D+1 a D+360 mesmo sem internet."
       }
     ],
     "relacionados": [
@@ -5002,24 +5327,81 @@
     "cargo": "Soldado PM (CFSd)",
     "nome_curto": "Polícia Militar de MG (Soldado)",
     "area": "Policial / Militar",
-    "status_dados": "pendente_validacao",
-    "edital_referencia": "Aguardando importação oficial",
+    "status_dados": "validado",
+    "edital_referencia": "Edital PMMG DRH/CRS nº 10/2024 (CRS PMMG) — Soldado QP-PM",
     "ultima_atualizacao": "2026-12-29",
-    "total_disciplinas": 0,
-    "total_topicos": 0,
+    "total_disciplinas": 5,
+    "total_topicos": 27,
     "seo_title": "Edital Verticalizado Polícia Militar de MG (Soldado): Matérias e Tópicos | Meu Ciclo",
-    "seo_description": "Estrutura do edital verticalizado de Polícia Militar de MG (Soldado) em consolidação a partir do edital oficial. Organize seu ciclo de estudos e revisões espaçadas no Meu Ciclo.",
+    "seo_description": "Confira o edital verticalizado completo de Polícia Militar de MG (Soldado) com 5 disciplinas e 27 tópicos mapeados a partir do Edital PMMG DRH/CRS nº 10/2024 (CRS PMMG) — Soldado QP-PM para marcar seu avanço e montar seu ciclo de estudos.",
     "h1": "Edital Verticalizado — Polícia Militar de MG (Soldado)",
-    "subtitulo": "A matriz detalhada de tópicos para Polícia Militar de MG (Soldado) está em consolidação direta a partir do edital oficial para garantir exatidão técnica.",
-    "disciplinas": [],
-    "faqs": [
+    "subtitulo": "Mapa verticalizado com 5 disciplinas e 27 tópicos estruturados a partir do edital de referência (Edital PMMG DRH/CRS nº 10/2024 (CRS PMMG) — Soldado QP-PM). Marque seu progresso e transforme o edital em um ciclo real de revisões.",
+    "disciplinas": [
       {
-        "q": "Por que os tópicos detalhados de Polícia Militar de MG (Soldado) ainda não aparecem listados aqui?",
-        "a": "Seguimos uma política editorial rigorosa de fidelidade ao edital: só publicamos a árvore verticalizada de disciplinas e tópicos após validar item por item no edital oficial vigente do certame."
+        "nome": "Língua Portuguesa",
+        "topicos": [
+          "Adequação conceitual, pertinência, relevância e articulação dos argumentos",
+          "Estudo de texto, seleção vocabular, tipologia e gêneros textuais",
+          "Ortografia oficial, acentuação gráfica e emprego dos sinais de pontuação",
+          "Estrutura, formação e classes de palavras",
+          "Frase, oração e período (termos da oração, coordenação, subordinação e orações reduzidas)",
+          "Funções sintáticas dos pronomes relativos e emprego de tempos e modos verbais",
+          "Regência verbal e nominal, concordância verbal e nominal, crase e colocação pronominal",
+          "Estilística, figuras de linguagem, vícios de linguagem, fonemas, semântica, coesão e coerência"
+        ]
       },
       {
-        "q": "Já posso começar a estudar para Polícia Militar de MG (Soldado) usando o Meu Ciclo?",
-        "a": "Sim. No aplicativo Meu Ciclo você pode usar o modo Estudo Livre para cadastrar suas disciplinas de base imediatamente e migrar para o edital oficial assim que consolidado."
+        "nome": "Noções de Direito e Direitos Humanos",
+        "topicos": [
+          "CF/88 — Título I (Princípios Fundamentais) e Título II (Direitos e Garantias Fundamentais: art. 5º, Nacionalidade e Direitos Políticos)",
+          "CF/88 — Título III, Cap. VII (Administração Pública: Disposições Gerais e Militares dos Estados — art. 42)",
+          "CF/88 — Título IV, Cap. III (Poder Judiciário: Tribunais e Juízes Militares e dos Estados)",
+          "CF/88 — Título V, Cap. II e III (Forças Armadas e Segurança Pública — art. 144)",
+          "Lei de Introdução às Normas do Direito Brasileiro — LINDB (Decreto-Lei nº 4.657/1942)",
+          "Declaração Universal dos Direitos Humanos — DUDH (Resolução ONU 217 A/1948)",
+          "Convenção Americana sobre Direitos Humanos — Pacto de San José da Costa Rica (1969)"
+        ]
+      },
+      {
+        "nome": "Raciocínio Lógico-Matemático",
+        "topicos": [
+          "Conjuntos numéricos e operações",
+          "Sistema métrico decimal, unidades de medida, cálculo de áreas e volumes",
+          "Razão e proporção, regra de três simples e composta",
+          "Equações e inequações do 1º e 2º graus e sistemas lineares",
+          "Noções de funções (afim, quadrática, exponencial, logarítmica e análise gráfica)",
+          "Sequências numéricas, Progressão Aritmética (PA) e Progressão Geométrica (PG)",
+          "Análise combinatória, probabilidade e estatística (medidas de tendência central)",
+          "Estruturas lógicas, lógica proposicional, tabelas-verdade, equivalências e silogismos"
+        ]
+      },
+      {
+        "nome": "Literatura",
+        "topicos": [
+          "Análise literária, contexto histórico e enredo de \"Campo Geral\" (João Guimarães Rosa)",
+          "Análise literária, contexto histórico e enredo de \"Vidas Secas\" (Graciliano Ramos)"
+        ]
+      },
+      {
+        "nome": "Noções de Língua Inglesa",
+        "topicos": [
+          "Compreensão e interpretação de textos escritos em língua inglesa",
+          "Vocabulário e aspectos gramaticais essenciais para compreensão semântica"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Quantas disciplinas e tópicos constam no edital verticalizado de Polícia Militar de MG (Soldado)?",
+        "a": "Com base no Edital PMMG DRH/CRS nº 10/2024 (CRS PMMG) — Soldado QP-PM, este edital verticalizado reúne 5 disciplinas (Língua Portuguesa, Noções de Direito e Direitos Humanos, Raciocínio Lógico-Matemático, Literatura, Noções de Língua Inglesa) organizadas em 27 tópicos objetivos."
+      },
+      {
+        "q": "Como estudar o edital verticalizado de Polícia Militar de MG (Soldado) usando ciclo de estudos?",
+        "a": "Distribua as 5 disciplinas em blocos alternados de 52 minutos com pausas de 17 minutos (ou Pomodoro 25/5), marcando cada tópico concluído e acionando revisões espaçadas automáticas."
+      },
+      {
+        "q": "Posso acompanhar meu progresso e revisões de Polícia Militar de MG (Soldado) offline no celular?",
+        "a": "Sim. No aplicativo Meu Ciclo para Android você acompanha seu avanço tópico a tópico, registra horas líquidas e recebe alertas de revisão espaçada D+1 a D+360 mesmo sem internet."
       }
     ],
     "relacionados": [
@@ -7436,24 +7818,80 @@
     "cargo": "Oficial Judiciário",
     "nome_curto": "TJ-MG (Oficial Judiciário)",
     "area": "Tribunais",
-    "status_dados": "pendente_validacao",
-    "edital_referencia": "Aguardando importação oficial",
+    "status_dados": "validado",
+    "edital_referencia": "Edital TJMG nº 01/2022 (IBFC) — Oficial Judiciário (Oficial de Justiça)",
     "ultima_atualizacao": "2026-12-29",
-    "total_disciplinas": 0,
-    "total_topicos": 0,
+    "total_disciplinas": 5,
+    "total_topicos": 26,
     "seo_title": "Edital Verticalizado TJ-MG (Oficial Judiciário): Matérias e Tópicos | Meu Ciclo",
-    "seo_description": "Estrutura do edital verticalizado de TJ-MG (Oficial Judiciário) em consolidação a partir do edital oficial. Organize seu ciclo de estudos e revisões espaçadas no Meu Ciclo.",
+    "seo_description": "Confira o edital verticalizado completo de TJ-MG (Oficial Judiciário) com 5 disciplinas e 26 tópicos mapeados a partir do Edital TJMG nº 01/2022 (IBFC) — Oficial Judiciário (Oficial de Justiça) para marcar seu avanço e montar seu ciclo de estudos.",
     "h1": "Edital Verticalizado — TJ-MG (Oficial Judiciário)",
-    "subtitulo": "A matriz detalhada de tópicos para TJ-MG (Oficial Judiciário) está em consolidação direta a partir do edital oficial para garantir exatidão técnica.",
-    "disciplinas": [],
-    "faqs": [
+    "subtitulo": "Mapa verticalizado com 5 disciplinas e 26 tópicos estruturados a partir do edital de referência (Edital TJMG nº 01/2022 (IBFC) — Oficial Judiciário (Oficial de Justiça)). Marque seu progresso e transforme o edital em um ciclo real de revisões.",
+    "disciplinas": [
       {
-        "q": "Por que os tópicos detalhados de TJ-MG (Oficial Judiciário) ainda não aparecem listados aqui?",
-        "a": "Seguimos uma política editorial rigorosa de fidelidade ao edital: só publicamos a árvore verticalizada de disciplinas e tópicos após validar item por item no edital oficial vigente do certame."
+        "nome": "Língua Portuguesa",
+        "topicos": [
+          "Compreensão e interpretação de textos",
+          "Ortografia oficial e acentuação gráfica",
+          "Emprego das classes de palavras",
+          "Concordância verbal e nominal",
+          "Regência verbal e nominal e crase",
+          "Pontuação",
+          "Significação das palavras (sinônimos, antônimos, homônimos e parônimos) e figuras de linguagem"
+        ]
       },
       {
-        "q": "Já posso começar a estudar para TJ-MG (Oficial Judiciário) usando o Meu Ciclo?",
-        "a": "Sim. No aplicativo Meu Ciclo você pode usar o modo Estudo Livre para cadastrar suas disciplinas de base imediatamente e migrar para o edital oficial assim que consolidado."
+        "nome": "Noções de Direito (Constitucional e Administrativo)",
+        "topicos": [
+          "Constituição Federal: princípios fundamentais e direitos e garantias fundamentais",
+          "Organização político-administrativa do Estado e Administração Pública (servidores públicos)",
+          "Poder Judiciário: disposições gerais, STF, STJ e Tribunais de Justiça estaduais",
+          "Direito Administrativo: conceitos, fontes, princípios e poderes administrativos",
+          "Atos administrativos: conceito, requisitos, atributos, classificação e desfazimento",
+          "Regime estatutário dos servidores públicos e noções de licitações e contratos administrativos"
+        ]
+      },
+      {
+        "nome": "Noções de Informática",
+        "topicos": [
+          "Conceitos básicos de hardware, periféricos e dispositivos de armazenamento",
+          "Sistema operacional Windows: janelas, arquivos, pastas e atalhos",
+          "Editores de texto e planilhas eletrônicas (Microsoft Office e LibreOffice)",
+          "Redes, internet, intranet, correio eletrônico e segurança da informação (vírus, malwares e backup)"
+        ]
+      },
+      {
+        "nome": "Raciocínio Lógico",
+        "topicos": [
+          "Estruturas lógicas e proposições",
+          "Operações lógicas, tabelas-verdade e equivalências lógicas",
+          "Diagramas lógicos e teoria dos conjuntos",
+          "Lógica de argumentação e problemas aritméticos, geométricos e matriciais"
+        ]
+      },
+      {
+        "nome": "Conhecimentos Específicos (Oficial de Justiça / Legislação TJMG)",
+        "topicos": [
+          "Lei Complementar Estadual nº 59/2001 — Organização e Divisão Judiciárias do Estado de Minas Gerais",
+          "Lei Estadual nº 869/1952 — Estatuto dos Funcionários Públicos Civis do Estado de Minas Gerais",
+          "Regimento Interno do Tribunal de Justiça de Minas Gerais (TJMG)",
+          "Noções de Direito Processual Civil (CPC): atos processuais, prazos, citação, intimação, cartas e cumprimento de mandados",
+          "Noções de Direito Penal e Processual Penal: crimes contra a Administração Pública e atos pertinentes ao Oficial de Justiça"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Quantas disciplinas e tópicos constam no edital verticalizado de TJ-MG (Oficial Judiciário)?",
+        "a": "Com base no Edital TJMG nº 01/2022 (IBFC) — Oficial Judiciário (Oficial de Justiça), este edital verticalizado reúne 5 disciplinas (Língua Portuguesa, Noções de Direito (Constitucional e Administrativo), Noções de Informática, Raciocínio Lógico, Conhecimentos Específicos (Oficial de Justiça / Legislação TJMG)) organizadas em 26 tópicos objetivos."
+      },
+      {
+        "q": "Como estudar o edital verticalizado de TJ-MG (Oficial Judiciário) usando ciclo de estudos?",
+        "a": "Distribua as 5 disciplinas em blocos alternados de 52 minutos com pausas de 17 minutos (ou Pomodoro 25/5), marcando cada tópico concluído e acionando revisões espaçadas automáticas."
+      },
+      {
+        "q": "Posso acompanhar meu progresso e revisões de TJ-MG (Oficial Judiciário) offline no celular?",
+        "a": "Sim. No aplicativo Meu Ciclo para Android você acompanha seu avanço tópico a tópico, registra horas líquidas e recebe alertas de revisão espaçada D+1 a D+360 mesmo sem internet."
       }
     ],
     "relacionados": [

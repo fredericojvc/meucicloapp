@@ -109,6 +109,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://meuciclo.app.br/editais/correios-agente-correios</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://meuciclo.app.br/editais/ibge-tecnico-informacoes</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://meuciclo.app.br/editais/mpu-tecnico-administrativo</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -121,13 +133,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://meuciclo.app.br/editais/policia-penal-federal</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://meuciclo.app.br/editais/pc-df-agente</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://meuciclo.app.br/editais/pc-sp-investigador</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://meuciclo.app.br/editais/pc-mg-investigador</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://meuciclo.app.br/editais/pm-mg-soldado</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -169,6 +199,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://meuciclo.app.br/editais/tj-mg-oficial-judiciario</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://meuciclo.app.br/taf/policia-federal</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -176,6 +212,12 @@
   </url>
   <url>
     <loc>https://meuciclo.app.br/taf/prf</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://meuciclo.app.br/taf/policia-penal-federal</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -199,6 +241,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://meuciclo.app.br/taf/afa</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://meuciclo.app.br/taf/epcar</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -212,6 +260,12 @@
   </url>
   <url>
     <loc>https://meuciclo.app.br/taf/colegio-naval</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://meuciclo.app.br/taf/escola-naval</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -277,7 +331,19 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://meuciclo.app.br/ciclo/fuvest</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://meuciclo.app.br/ciclo/pism-ufjf</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://meuciclo.app.br/ciclo/residencia-medica</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
