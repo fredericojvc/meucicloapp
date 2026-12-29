@@ -785,6 +785,314 @@
       color: #FFFFFF;
     }
 
+    /* Seção Híbrida de Avaliações Reais & Relatos Moderados */
+    .avaliacoes-hub-banner {
+      background: linear-gradient(135deg, #060D1A 0%, #0B192C 60%, #142E54 100%);
+      border: 1px solid rgba(197, 155, 39, 0.42);
+      border-radius: 20px;
+      padding: 1.75rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      margin: 2rem 0 2rem 0;
+      box-shadow: 0 18px 34px -14px rgba(6, 13, 26, 0.42);
+    }
+    .avaliacoes-hub-copy {
+      flex: 1;
+      min-width: 260px;
+    }
+    .avaliacoes-hub-copy h3 {
+      color: #FFFFFF;
+      font-size: 1.25rem;
+      font-weight: 800;
+      margin: 0 0 0.35rem 0;
+    }
+    .avaliacoes-hub-copy p {
+      color: #CBD5E1;
+      font-size: 0.92rem;
+      line-height: 1.55;
+      margin: 0;
+    }
+    .avaliacoes-hub-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .btn-outline-light {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      height: 48px;
+      padding: 0 1.35rem;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #FFFFFF;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.18s ease;
+    }
+    .btn-outline-light:hover {
+      background: rgba(197, 155, 39, 0.18);
+      border-color: rgba(229, 195, 101, 0.7);
+      color: #E5C365;
+    }
+    .avaliacoes-summary-bar {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      background: #FEF9EB;
+      border: 1px solid #E8D296;
+      border-radius: 12px;
+      padding: 0.75rem 1.25rem;
+      margin-bottom: 1.5rem;
+      font-size: 0.9rem;
+      color: #0B192C;
+    }
+    .avaliacoes-summary-bar strong {
+      font-size: 1.05rem;
+      font-weight: 900;
+      color: #8A6914;
+    }
+    .avaliacoes-empty {
+      text-align: center;
+      background: #F8FAFC;
+      border: 1px dashed #CBD5E1;
+      border-radius: 16px;
+      padding: 2.25rem 1.5rem;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .avaliacoes-empty-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: #0B192C;
+      color: #E5C365;
+      border: 1px solid rgba(197, 155, 39, 0.45);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+      margin-bottom: 0.85rem;
+    }
+    .avaliacoes-empty h3 {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--brand-navy-950);
+      margin: 0 0 0.45rem 0;
+    }
+    .avaliacoes-empty p {
+      font-size: 0.92rem;
+      color: var(--slate-600);
+      line-height: 1.6;
+      margin: 0 auto;
+      max-width: 600px;
+    }
+    .avaliacoes-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.25rem;
+    }
+    .avaliacao-card {
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 16px;
+      padding: 1.45rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+      box-shadow: 0 10px 22px -12px rgba(11, 25, 44, 0.12);
+    }
+    .avaliacao-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    .review-stars-display {
+      display: inline-flex;
+      gap: 2px;
+      font-size: 1.05rem;
+      line-height: 1;
+    }
+    .star-filled { color: #C59B27; }
+    .star-empty { color: #CBD5E1; }
+    .avaliacao-moderated-pill {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #065F46;
+      background: #ECFDF5;
+      border: 1px solid #A7F3D0;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .avaliacao-card-text {
+      font-size: 0.93rem;
+      color: var(--slate-700);
+      line-height: 1.65;
+      margin: 0;
+    }
+    .avaliacao-card-author {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid #F1F5F9;
+    }
+    .avaliacao-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: #0B192C;
+      color: #E5C365;
+      border: 1px solid rgba(197, 155, 39, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.82rem;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+    .avaliacao-author-name {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: var(--brand-navy-950);
+    }
+    .avaliacao-author-meta {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--slate-500);
+    }
+    .avaliacao-form-card {
+      margin: 2rem auto 0 auto;
+      max-width: 760px;
+      background: #F8FAFC;
+      border: 1px solid #CBD5E1;
+      border-top: 4px solid #C59B27;
+      border-radius: 18px;
+      padding: 1.75rem;
+    }
+    .avaliacao-form-card h3 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--brand-navy-950);
+      margin: 0 0 0.35rem 0;
+    }
+    .avaliacao-form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+      margin-top: 1.15rem;
+    }
+    @media (max-width: 640px) {
+      .avaliacao-form-grid { grid-template-columns: 1fr; }
+      .avaliacoes-hub-banner { padding: 1.4rem; }
+    }
+    .rev-field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+    .rev-field label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--brand-navy-950);
+    }
+    .rev-field input,
+    .rev-field select,
+    .rev-field textarea {
+      width: 100%;
+      box-sizing: border-box;
+      border: 1px solid #CBD5E1;
+      border-radius: 10px;
+      padding: 0.7rem 0.85rem;
+      font-family: inherit;
+      font-size: 0.9rem;
+      color: var(--brand-navy-950);
+      background: #FFFFFF;
+    }
+    .rev-field input:focus,
+    .rev-field select:focus,
+    .rev-field textarea:focus {
+      outline: 2px solid rgba(197, 155, 39, 0.45);
+      border-color: #C59B27;
+    }
+    .star-picker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      margin-top: 0.15rem;
+    }
+    .star-picker-btn {
+      background: #FFFFFF;
+      border: 1px solid #CBD5E1;
+      border-radius: 8px;
+      width: 38px;
+      height: 38px;
+      font-size: 1.25rem;
+      color: #CBD5E1;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .star-picker-btn.active {
+      color: #C59B27;
+      border-color: #C59B27;
+      background: #FEF9EB;
+    }
+    .rev-consent-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      margin-top: 1rem;
+      font-size: 0.84rem;
+      color: var(--slate-600);
+      line-height: 1.45;
+    }
+    .rev-consent-row input {
+      margin-top: 3px;
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+    .rev-hp-field {
+      position: absolute;
+      left: -9999px;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .avaliacao-feedback {
+      display: none;
+      margin-top: 1rem;
+      padding: 0.85rem 1rem;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+    .avaliacao-feedback-success {
+      background: #ECFDF5;
+      color: #065F46;
+      border: 1px solid #A7F3D0;
+    }
+    .avaliacao-feedback-error {
+      background: #FEF2F2;
+      color: #991B1B;
+      border: 1px solid #FECACA;
+    }
+
     .nav-divider {
       width: 1px;
       height: 24px;
@@ -4570,6 +4878,124 @@
   </section>
 
   <!-- ========================================================================
+       11. AVALIAÇÕES REAIS & RELATOS MODERADOS (MODELO HÍBRIDO)
+       ======================================================================== -->
+  <section id="avaliacoes" class="feature-section bg-white">
+    <div class="container">
+      <div style="text-align: center; max-width: 760px; margin: 0 auto;">
+        <div class="section-tag section-tag-gold">Avaliações Reais &amp; Transparência</div>
+        <h2>Experiência real de quem estuda com o Meu Ciclo</h2>
+        <p class="lead-text" style="margin: 0.5rem auto 0 auto;">
+          Valorizamos avaliações verificadas na Google Play e relatos genuínos enviados por estudantes — publicados aqui somente após moderação, sem notas artificiais.
+        </p>
+      </div>
+
+      <!-- Barra Híbrida: Google Play (prioridade) + Formulário Moderado -->
+      <div class="avaliacoes-hub-banner">
+        <div class="avaliacoes-hub-copy">
+          <h3>Já utiliza o Meu Ciclo na sua rotina de estudos?</h3>
+          <p>
+            Avalie diretamente na Google Play (prova verificada de instalação) ou envie seu relato pelo site para ajudar outros estudantes.
+          </p>
+        </div>
+        <div class="avaliacoes-hub-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" target="_blank" rel="noopener noreferrer" class="btn btn-gold" style="height: 48px; padding: 0 1.4rem; font-size: 0.9rem;">
+            Avaliar na Google Play &rarr;
+          </a>
+          <button type="button" id="btn-toggle-review-form" class="btn-outline-light" aria-expanded="false" aria-controls="avaliacao-form-wrapper">
+            Escrever relato pelo site
+          </button>
+        </div>
+      </div>
+
+      <!-- Resumo real (exibido somente quando houver relatos aprovados no Firestore) -->
+      <div id="avaliacoes-summary" class="avaliacoes-summary-bar" aria-live="polite"></div>
+
+      <!-- Lista dinâmica de relatos aprovados -->
+      <div id="avaliacoes-list" aria-live="polite">
+        <div class="avaliacoes-empty">
+          <div class="avaliacoes-empty-icon" aria-hidden="true">&#9733;</div>
+          <h3>Carregando relatos aprovados...</h3>
+          <p>Buscando experiências reais publicadas após moderação.</p>
+        </div>
+      </div>
+
+      <!-- Formulário Moderado (grava no Firestore com status: "pendente") -->
+      <div id="avaliacao-form-wrapper" class="avaliacao-form-card" hidden>
+        <h3>Compartilhe sua experiência com o Meu Ciclo</h3>
+        <p style="font-size: 0.88rem; color: var(--slate-600); margin: 0;">
+          Seu relato é registrado com status pendente e passa por revisão manual antes de aparecer nesta página.
+        </p>
+
+        <form id="avaliacao-form" novalidate>
+          <!-- Honeypot anti-bot -->
+          <div class="rev-hp-field" aria-hidden="true">
+            <label for="rev-website">Website</label>
+            <input type="text" id="rev-website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="avaliacao-form-grid">
+            <div class="rev-field">
+              <label for="rev-nome">Seu nome ou iniciais *</label>
+              <input type="text" id="rev-nome" name="nome" required minlength="2" maxlength="60" placeholder="Ex.: Rafael S.">
+            </div>
+
+            <div class="rev-field">
+              <label for="rev-objetivo">Seu foco de estudo *</label>
+              <select id="rev-objetivo" name="objetivo" required>
+                <option value="Concursos Policiais">Concursos Policiais</option>
+                <option value="Concursos Fiscais / Controle">Concursos Fiscais / Controle</option>
+                <option value="Tribunais / Área Jurídica">Tribunais / Área Jurídica</option>
+                <option value="Carreiras Militares">Carreiras Militares</option>
+                <option value="Concursos Administrativos / Bancários">Concursos Administrativos / Bancários</option>
+                <option value="ENEM / Vestibulares">ENEM / Vestibulares</option>
+                <option value="Graduação / Residência / Certificações">Graduação / Residência / Certificações</option>
+                <option value="Estudo Livre">Estudo Livre</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="rev-field" style="margin-top: 1rem;">
+            <label>Sua avaliação (1 a 5 estrelas) *</label>
+            <input type="hidden" id="rev-nota" name="nota" value="5">
+            <div class="star-picker" role="radiogroup" aria-label="Nota de 1 a 5 estrelas">
+              <button type="button" class="star-picker-btn active" data-value="1" role="radio" aria-checked="false" aria-label="1 estrela">&#9733;</button>
+              <button type="button" class="star-picker-btn active" data-value="2" role="radio" aria-checked="false" aria-label="2 estrelas">&#9733;</button>
+              <button type="button" class="star-picker-btn active" data-value="3" role="radio" aria-checked="false" aria-label="3 estrelas">&#9733;</button>
+              <button type="button" class="star-picker-btn active" data-value="4" role="radio" aria-checked="false" aria-label="4 estrelas">&#9733;</button>
+              <button type="button" class="star-picker-btn active" data-value="5" role="radio" aria-checked="true" aria-label="5 estrelas">&#9733;</button>
+            </div>
+          </div>
+
+          <div class="rev-field" style="margin-top: 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <label for="rev-relato">Como o Meu Ciclo tem ajudado sua rotina? *</label>
+              <span id="rev-char-count" style="font-size: 0.76rem; color: var(--slate-500);">0/600</span>
+            </div>
+            <textarea id="rev-relato" name="relato" rows="4" required minlength="20" maxlength="600" placeholder="Conte de forma objetiva como organiza seu ciclo, edital, revisões ou treino para o TAF..."></textarea>
+          </div>
+
+          <label class="rev-consent-row">
+            <input type="checkbox" id="rev-consentimento" name="consentimento" required>
+            <span>Autorizo a publicação do meu nome/iniciais, foco de estudo e relato no site <strong>meuciclo.app.br</strong> após moderação.</span>
+          </label>
+
+          <div style="margin-top: 1.25rem; display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;">
+            <button type="submit" id="btn-submit-review" class="btn btn-primary" style="height: 46px; padding: 0 1.6rem; font-size: 0.92rem;">
+              Enviar relato para moderação
+            </button>
+            <span style="font-size: 0.78rem; color: var(--slate-500);">
+              Protegido por moderação prévia no servidor.
+            </span>
+          </div>
+
+          <div id="avaliacao-feedback" class="avaliacao-feedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
        12. PREÇOS (PLANO ÚNICO MENSAL: R$ 9,90/MÊS)
        ======================================================================== -->
   <section id="planos" class="feature-section">
@@ -5780,5 +6206,6 @@
       }
     });
   </script>
+  <script type="module" src="/js/avaliacoes.js"></script>
 </body>
 </html>

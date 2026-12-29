@@ -98,8 +98,12 @@ assert.ok(
   !indexHtml.includes('aggregateRating') &&
   !indexHtml.includes('Lucas M.') &&
   !indexHtml.includes('Renata V.') &&
-  !indexHtml.includes('Gabriel F.'),
-  'Depoimentos e avaliações fictícias devem ter sido removidos da home (E-E-A-T)'
+  !indexHtml.includes('Gabriel F.') &&
+  indexHtml.includes('id="avaliacoes"') &&
+  indexHtml.includes('/js/avaliacoes.js') &&
+  fs.existsSync('public/js/avaliacoes.js') &&
+  fs.existsSync('firestore.rules'),
+  'Depoimentos fictícios devem estar removidos e o modelo híbrido moderado (#avaliacoes + Firestore) deve estar presente'
 );
 assert.ok(
   indexHtml.includes('"@type": "SoftwareApplication"') &&

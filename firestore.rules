@@ -1,0 +1,59 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isAdmin() {
+      return request.auth != null && request.auth.token.email == "fjvcamargo@gmail.com";
+    }
+
+    function isOwner(userId) {
+      return request.auth != null && request.auth.uid == userId;
+    }
+
+    // Coleção de usuários e subcoleções de estudo (ciclos, matérias, simulados, TAF)
+    match /users/{userId} {
+      allow read, write: if isOwner(userId) || isAdmin();
+
+      match /{allSubcollections=**} {
+        allow read, write: if isOwner(userId) || isAdmin();
+      }
+    }
+
+    // Avaliações e relatos reais de usuários do site (moderação obrigatória)
+    match /avaliacoes/{docId} {
+      // Visitantes só podem ler relatos explicitamente aprovados pelo administrador
+      allow read: if resource.data.status == "aprovado" || isAdmin();
+
+      // Visitantes só podem criar relatos com status obrigatoriamente "pendente"
+      allow create: if isAdmin() || (
+        request.resource.data.keys().hasOnly([
+          "nome", "objetivo", "nota", "relato",
+          "consentimento", "status", "criado_em"
+        ])
+        && request.resource.data.status == "pendente"
+        && request.resource.data.consentimento == true
+        && request.resource.data.nome is string
+        && request.resource.data.nome.size() >= 2
+        && request.resource.data.nome.size() <= 60
+        && request.resource.data.objetivo is string
+        && request.resource.data.objetivo.size() >= 2
+        && request.resource.data.objetivo.size() <= 60
+        && request.resource.data.nota is int
+        && request.resource.data.nota >= 1
+        && request.resource.data.nota <= 5
+        && request.resource.data.relato is string
+        && request.resource.data.relato.size() >= 20
+        && request.resource.data.relato.size() <= 600
+        && request.resource.data.criado_em == request.time
+      );
+
+      // Somente o administrador pode aprovar, editar ou remover relatos
+      allow update, delete: if isAdmin();
+    }
+
+    // Bloqueio padrão para qualquer outra coleção não listada
+    match /{document=**} {
+      allow read, write: if isAdmin();
+    }
+  }
+}
