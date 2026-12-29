@@ -202,7 +202,7 @@ console.log('9. ✓ Rodapé (Concursos): Linha de metadados e coluna Exclusão s
 assert.ok(indexHtml.includes('id="artigos"'), 'index.html deve conter a seção #artigos');
 assert.ok(indexHtml.includes('ENGENHARIA DO ESTUDO'), 'index.html deve conter a badge ENGENHARIA DO ESTUDO');
 assert.ok(indexHtml.includes('Artigos &amp; Guias Práticos'), 'index.html deve conter o título Artigos & Guias Práticos');
-assert.ok(indexHtml.includes('/artigos/terceirizar-mente-inteligencia-artificial.html'), 'index.html deve linkar para o primeiro artigo');
+assert.ok(indexHtml.includes('href="/artigos/terceirizar-mente-inteligencia-artificial"'), 'index.html deve linkar para o primeiro artigo com URL limpa');
 assert.ok(indexHtml.includes('Ver central de artigos'), 'index.html deve conter botão para a central de artigos');
 assert.ok(indexHtml.includes('href="/artigos/"'), 'index.html deve conter links para /artigos/');
 
