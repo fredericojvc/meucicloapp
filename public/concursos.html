@@ -1031,6 +1031,54 @@
       height: 180px;
       border-radius: var(--radius-sm);
     }
+    /* Barra de Hubs Dedicados do Radar 72h */
+    .radar-hubs-bar {
+      background: #0B192C;
+      border: 1px solid rgba(197, 155, 39, 0.35);
+      border-radius: 16px;
+      padding: 1.15rem 1.35rem;
+      margin-bottom: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      box-shadow: 0 12px 24px -10px rgba(11, 25, 44, 0.25);
+    }
+
+    .radar-hubs-label {
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: #E5C365;
+    }
+
+    .radar-hubs-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .radar-hub-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #E2E8F0;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.18s ease;
+    }
+
+    .radar-hub-pill:hover {
+      background: rgba(197, 155, 39, 0.2);
+      border-color: rgba(229, 195, 101, 0.7);
+      color: #FFFFFF;
+      transform: translateY(-1px);
+    }
   </style>
 </head>
 <body>
@@ -1137,6 +1185,20 @@
   <!-- 3. MAIN NEWS FEED SECTION -->
   <main class="main-section">
     <div class="container">
+
+      <!-- Barra de Acesso Rápido aos 7 Hubs Dedicados do Radar 72h -->
+      <nav class="radar-hubs-bar" aria-label="Hubs dedicados do Radar 72h por área e estado">
+        <div class="radar-hubs-label">Acesso rápido por Área e Estado (7 Hubs Dedicados)</div>
+        <div class="radar-hubs-pills">
+          <a href="/radar/policiais" class="radar-hub-pill">Policiais &rarr;</a>
+          <a href="/radar/fiscais" class="radar-hub-pill">Fiscais e Controle &rarr;</a>
+          <a href="/radar/tribunais" class="radar-hub-pill">Tribunais &rarr;</a>
+          <a href="/radar/militares" class="radar-hub-pill">Militares &rarr;</a>
+          <a href="/radar/minas-gerais" class="radar-hub-pill">Minas Gerais &rarr;</a>
+          <a href="/radar/sao-paulo" class="radar-hub-pill">São Paulo &rarr;</a>
+          <a href="/radar/distrito-federal" class="radar-hub-pill">DF e Federais &rarr;</a>
+        </div>
+      </nav>
       
       <!-- Control Bar: Filters & Live Indicator -->
       <div class="news-control-bar">
@@ -1241,6 +1303,9 @@
         <div style="display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.88rem;">
           <div>Início: <a href="/" style="color: var(--slate-300);">Página Principal Meu Ciclo</a></div>
           <div>Artigos: <a href="/artigos/" style="color: var(--gold-light); font-weight: 600;">Artigos &amp; Guias</a></div>
+          <div>Editais: <a href="/editais" style="color: var(--gold-light); font-weight: 600;">25 Editais Verticalizados</a></div>
+          <div>TAF: <a href="/taf" style="color: var(--gold-light); font-weight: 600;">20 Índices Oficiais de TAF</a></div>
+          <div>Ciclos: <a href="/ciclo" style="color: var(--gold-light); font-weight: 600;">8 Guias de Ciclo de Estudos</a></div>
           <div>Contato: <a href="mailto:contato@meuciclo.app.br">contato@meuciclo.app.br</a></div>
           <div>Suporte: <a href="mailto:suporte@meuciclo.app.br">suporte@meuciclo.app.br</a></div>
         </div>

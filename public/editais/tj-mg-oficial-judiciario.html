@@ -121,13 +121,31 @@
               <span>Funcionalidades</span>
               <svg class="dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
-            <ul class="dropdown-menu" id="dropdown-func-menu" role="menu" aria-labelledby="btn-dropdown-func">
-              <li role="none"><a href="/#tempo-meta" class="dropdown-item" role="menuitem">Tempo &amp; Meta</a></li>
-              <li role="none"><a href="/editais/" class="dropdown-item" role="menuitem">Editais Verticalizados</a></li>
-              <li role="none"><a href="/ciclo/" class="dropdown-item" role="menuitem">Ciclo &amp; Rotinas</a></li>
-              <li role="none"><a href="/taf/" class="dropdown-item" role="menuitem">Treino &amp; Índices TAF</a></li>
-              <li role="none"><a href="/#questoes" class="dropdown-item" role="menuitem">Questões &amp; Simulados</a></li>
-            </ul>
+            <div class="dropdown-menu dropdown-mega" id="dropdown-func-menu" role="menu" aria-labelledby="btn-dropdown-func">
+              <div class="dropdown-col">
+                <div class="dropdown-col-title">Módulos do App</div>
+                <a href="/#tempo-meta" class="dropdown-item" role="menuitem">Tempo &amp; Meta</a>
+                <a href="/#edital" class="dropdown-item" role="menuitem">Edital</a>
+                <a href="/#ciclo" class="dropdown-item" role="menuitem">Ciclo &amp; Revisões</a>
+                <a href="/#treino" class="dropdown-item" role="menuitem">Treino &amp; TAF</a>
+                <a href="/#questoes" class="dropdown-item" role="menuitem">Questões &amp; Simulados</a>
+              </div>
+              <div class="dropdown-col dropdown-col-centrais">
+                <div class="dropdown-col-title">Centrais Gratuitas (Web)</div>
+                <a href="/editais" class="dropdown-central-item" role="menuitem">
+                  <span class="dropdown-central-name">Editais Verticalizados</span>
+                  <span class="dropdown-central-meta">25 concursos oficiais &bull; /editais</span>
+                </a>
+                <a href="/taf" class="dropdown-central-item" role="menuitem">
+                  <span class="dropdown-central-name">Índices Oficiais de TAF</span>
+                  <span class="dropdown-central-meta">20 tabelas + simulador &bull; /taf</span>
+                </a>
+                <a href="/ciclo" class="dropdown-central-item" role="menuitem">
+                  <span class="dropdown-central-name">Ciclos de Estudos</span>
+                  <span class="dropdown-central-meta">8 guias + rotinas &bull; /ciclo</span>
+                </a>
+              </div>
+            </div>
           </li>
           <li><a href="/#planos" class="nav-link">Planos</a></li>
           <li><a href="/artigos/" class="nav-link">Artigos</a></li>
@@ -163,10 +181,14 @@
         </button>
         <ul class="mobile-submenu" id="mobile-func-submenu">
           <li><a href="/#tempo-meta" class="mobile-menu-link mobile-sublink">Tempo &amp; Meta</a></li>
-          <li><a href="/editais/" class="mobile-menu-link mobile-sublink">Editais Verticalizados</a></li>
-          <li><a href="/ciclo/" class="mobile-menu-link mobile-sublink">Ciclo &amp; Rotinas</a></li>
-          <li><a href="/taf/" class="mobile-menu-link mobile-sublink">Treino &amp; Índices TAF</a></li>
+          <li><a href="/#edital" class="mobile-menu-link mobile-sublink">Edital</a></li>
+          <li><a href="/#ciclo" class="mobile-menu-link mobile-sublink">Ciclo &amp; Revisões</a></li>
+          <li><a href="/#treino" class="mobile-menu-link mobile-sublink">Treino &amp; TAF</a></li>
           <li><a href="/#questoes" class="mobile-menu-link mobile-sublink">Questões &amp; Simulados</a></li>
+          <li class="mobile-subhead">Centrais Gratuitas (Web)</li>
+          <li><a href="/editais" class="mobile-menu-link mobile-sublink">25 Editais Verticalizados</a></li>
+          <li><a href="/taf" class="mobile-menu-link mobile-sublink">20 Índices Oficiais de TAF</a></li>
+          <li><a href="/ciclo" class="mobile-menu-link mobile-sublink">8 Ciclos de Estudos</a></li>
         </ul>
       </li>
       <li><a href="/#planos" class="mobile-menu-link">Planos</a></li>
@@ -387,8 +409,10 @@
         <h5>Canais &amp; Recursos</h5>
         <div style="display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.88rem;">
           <div>Radar: <a href="/concursos" style="color: var(--gold-light); font-weight: 600;">Concursos &amp; Provas (72h)</a></div>
-          <div>Guias: <a href="/editais/" style="color: var(--gold-light); font-weight: 600;">Editais</a> &bull; <a href="/taf/" style="color: var(--gold-light); font-weight: 600;">TAF</a> &bull; <a href="/ciclo/" style="color: var(--gold-light); font-weight: 600;">Ciclos</a></div>
           <div>Artigos: <a href="/artigos/" style="color: var(--gold-light); font-weight: 600;">Artigos &amp; Guias</a></div>
+          <div>Editais: <a href="/editais" style="color: var(--gold-light); font-weight: 600;">25 Editais Verticalizados</a></div>
+          <div>TAF: <a href="/taf" style="color: var(--gold-light); font-weight: 600;">20 Índices Oficiais de TAF</a></div>
+          <div>Ciclos: <a href="/ciclo" style="color: var(--gold-light); font-weight: 600;">8 Guias de Ciclo de Estudos</a></div>
           <div>Contato: <a href="mailto:contato@meuciclo.app.br">contato@meuciclo.app.br</a></div>
           <div>Suporte: <a href="mailto:suporte@meuciclo.app.br">suporte@meuciclo.app.br</a></div>
         </div>
