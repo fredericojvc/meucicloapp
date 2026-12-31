@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-61Q5XTYCMX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-61Q5XTYCMX');
+  </script>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('meuciclo_theme');
+        if (saved === 'dark' || (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (_) {}
+    })();
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Depoimentos e Avaliações Reais | Meu Ciclo</title>
+  <meta
+    name="description"
+    content="Compartilhe sua experiência real com o aplicativo Meu Ciclo ou avalie diretamente na Google Play. Todos os relatos enviados pelo site passam por moderação antes da publicação."
+  >
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://meuciclo.app.br/depoimentos">
+
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Meu Ciclo">
+  <meta property="og:url" content="https://meuciclo.app.br/depoimentos">
+  <meta property="og:title" content="Depoimentos e Avaliações Reais | Meu Ciclo">
+  <meta property="og:description" content="Relatos reais de quem usa o Meu Ciclo na rotina de estudos e treinos, publicados somente após moderação.">
+  <meta property="og:image" content="https://meuciclo.app.br/images/og-meuciclo-1200x630.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0B192C">
+
+  <!-- Favicon & Ícones de Domínio -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://meuciclo.app.br/#organization",
+        "name": "Meu Ciclo",
+        "url": "https://meuciclo.app.br/",
+        "email": "contato@meuciclo.app.br",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://meuciclo.app.br/icon-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "sameAs": [
+          "https://play.google.com/store/apps/details?id=com.meuciclo.app"
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://meuciclo.app.br/depoimentos#webpage",
+        "url": "https://meuciclo.app.br/depoimentos",
+        "name": "Depoimentos e Avaliações Reais | Meu Ciclo",
+        "inLanguage": "pt-BR",
+        "publisher": { "@id": "https://meuciclo.app.br/#organization" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://meuciclo.app.br/" },
+          { "@type": "ListItem", "position": 2, "name": "Depoimentos", "item": "https://meuciclo.app.br/depoimentos" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261231">
+  <style>
+    .dep-wrap { max-width: 820px; margin: 0 auto; }
+    .dep-banner {
+      background: var(--brand-navy-900);
+      color: #F8FAFC;
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    .dep-banner h2 { color: #FFFFFF; font-size: 1.15rem; margin-bottom: 0.25rem; }
+    .dep-banner p { color: #CBD5E1; font-size: 0.9rem; max-width: 48ch; }
+    .dep-actions { display: flex; flex-wrap: wrap; gap: 0.65rem; }
+    .avaliacoes-summary-bar {
+      display: none;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.85rem 1.1rem;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      margin-bottom: 1.25rem;
+      font-size: 0.9rem;
+    }
+    .avaliacoes-empty {
+      background: var(--bg-surface);
+      border: 1px dashed var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 2rem 1.5rem;
+      text-align: center;
+    }
+    .avaliacoes-empty-icon { font-size: 1.6rem; color: var(--gold-primary); margin-bottom: 0.5rem; }
+    .avaliacoes-empty h3 { font-size: 1.05rem; margin-bottom: 0.4rem; }
+    .avaliacoes-empty p { font-size: 0.9rem; color: var(--text-muted); max-width: 54ch; margin: 0 auto; }
+    .avaliacoes-cards-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+    @media (min-width: 680px) { .avaliacoes-cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .avaliacao-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+    .avaliacao-card-top { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; }
+    .star-filled { color: var(--gold-primary); }
+    .star-empty { color: var(--border-subtle); }
+    .avaliacao-moderated-pill { font-size: 0.72rem; font-weight: 700; color: var(--text-muted); }
+    .avaliacao-form-card {
+      margin-top: 1.5rem;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+    }
+    .avaliacao-form-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; margin-top: 1rem; }
+    @media (min-width: 640px) { .avaliacao-form-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .rev-field { display: flex; flex-direction: column; gap: 0.35rem; }
+    .rev-field label { font-size: 0.84rem; font-weight: 700; color: var(--text-heading); }
+    .rev-field input, .rev-field select, .rev-field textarea {
+      width: 100%;
+      padding: 0.65rem 0.8rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-page);
+      color: var(--text-heading);
+      font-family: inherit;
+      font-size: 0.9rem;
+    }
+    .rev-hp-field { position: absolute; left: -9999px; opacity: 0; pointer-events: none; }
+    .star-picker { display: inline-flex; gap: 0.25rem; }
+    .star-picker-btn {
+      background: transparent;
+      border: 0;
+      font-size: 1.5rem;
+      color: var(--border-subtle);
+      cursor: pointer;
+      padding: 0.1rem 0.2rem;
+    }
+    .star-picker-btn.active { color: var(--gold-primary); }
+    .rev-consent-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      margin-top: 1rem;
+      font-size: 0.84rem;
+      color: var(--text-body);
+    }
+    .rev-consent-row input { margin-top: 0.2rem; }
+    .avaliacao-feedback {
+      display: none;
+      margin-top: 1rem;
+      padding: 0.8rem 1rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+    .avaliacao-feedback-success { background: var(--emerald-50); color: var(--emerald-text); border: 1px solid rgba(16, 185, 129, 0.35); }
+    .avaliacao-feedback-error { background: #FEF2F2; color: #B91C1C; border: 1px solid #FECACA; }
+  </style>
+</head>
+<body>
+  <header class="header-nav">
+    <div class="nav-container">
+      <a href="/" class="brand-logo" aria-label="Página inicial Meu Ciclo">
+        <img src="/icon-192.png" alt="Ícone do aplicativo Meu Ciclo" width="32" height="32">
+        <span>Meu Ciclo</span>
+      </a>
+
+      <nav aria-label="Navegação principal">
+        <ul class="nav-menu">
+          <li><a href="/#ciclo" class="nav-link">Ciclo</a></li>
+          <li><a href="/#timer" class="nav-link">Timer</a></li>
+          <li><a href="/#relatorios" class="nav-link">Desempenho</a></li>
+          <li><a href="/#treino" class="nav-link">Treino &amp; TAF</a></li>
+          <li><a href="/#planos" class="nav-link">Planos</a></li>
+          <li><a href="/concursos" class="nav-link">Concursos abertos</a></li>
+          <li><a href="/artigos/" class="nav-link">Artigos</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" id="theme-toggle" class="theme-toggle-btn" aria-label="Ativar tema escuro" aria-pressed="false">
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+
+        <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm desktop-header-cta">
+          Começar 7 dias grátis
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container dep-wrap">
+      <nav aria-label="Breadcrumb" style="font-size: 0.84rem; color: var(--text-muted); margin-bottom: 1rem;">
+        <a href="/" class="inline-link" style="font-size: 0.84rem;">&larr; Início</a>
+        <span style="margin: 0 0.4rem;">/</span>
+        <span>Depoimentos</span>
+      </nav>
+
+      <span class="section-kicker section-kicker-gold">Relatos reais e moderação</span>
+      <h1 class="section-title">Experiência de quem usa o Meu Ciclo</h1>
+      <p class="section-lead">
+        Exibimos nesta página apenas relatos reais enviados por usuários e revisados manualmente antes da publicação, sem notas artificiais.
+      </p>
+
+      <div class="dep-banner">
+        <div>
+          <h2>Você já usa o Meu Ciclo nos estudos ou treinos?</h2>
+          <p>Avalie diretamente na Google Play (onde a instalação é verificada) ou envie seu relato pelo formulário abaixo.</p>
+        </div>
+        <div class="dep-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">
+            Avaliar na Google Play &rarr;
+          </a>
+          <button type="button" id="btn-toggle-review-form" class="btn btn-outline btn-sm" aria-expanded="true" aria-controls="avaliacao-form-wrapper">
+            Escrever relato pelo site
+          </button>
+        </div>
+      </div>
+
+      <div id="avaliacoes-summary" class="avaliacoes-summary-bar" aria-live="polite"></div>
+
+      <div id="avaliacoes-list" aria-live="polite">
+        <div class="avaliacoes-empty">
+          <div class="avaliacoes-empty-icon" aria-hidden="true">&#9733;</div>
+          <h3>Nenhum relato aprovado exibido ainda</h3>
+          <p>Quando relatos reais forem aprovados na moderação, eles aparecerão aqui.</p>
+        </div>
+      </div>
+
+      <div id="avaliacao-form-wrapper" class="avaliacao-form-card">
+        <h2 style="font-size: 1.2rem; margin-bottom: 0.35rem;">Enviar seu relato para moderação</h2>
+        <p style="font-size: 0.88rem; color: var(--text-muted);">
+          Seu relato é salvo com status pendente e só é exibido publicamente após revisão manual.
+        </p>
+
+        <form id="avaliacao-form" novalidate>
+          <div class="rev-hp-field" aria-hidden="true">
+            <label for="rev-website">Website</label>
+            <input type="text" id="rev-website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="avaliacao-form-grid">
+            <div class="rev-field">
+              <label for="rev-nome">Seu nome ou iniciais *</label>
+              <input type="text" id="rev-nome" name="nome" required minlength="2" maxlength="60" placeholder="Ex.: Rafael S.">
+            </div>
+
+            <div class="rev-field">
+              <label for="rev-objetivo">Seu foco de estudo ou treino *</label>
+              <select id="rev-objetivo" name="objetivo" required>
+                <option value="Concursos públicos">Concursos públicos</option>
+                <option value="ENEM e vestibulares">ENEM e vestibulares</option>
+                <option value="Graduação / Faculdade">Graduação / Faculdade</option>
+                <option value="Residência">Residência</option>
+                <option value="Certificações">Certificações</option>
+                <option value="Estudo livre">Estudo livre</option>
+                <option value="TAF e musculação">TAF e musculação</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="rev-field" style="margin-top: 1rem;">
+            <label>Sua avaliação (1 a 5 estrelas) *</label>
+            <input type="hidden" id="rev-nota" name="nota" value="5">
+            <div class="star-picker" role="radiogroup" aria-label="Nota de 1 a 5 estrelas">
+              <button type="button" class="star-picker-btn active" data-value="1" role="radio" aria-checked="false" aria-label="1 estrela">&#9733;</button>
+              <button type="button" class="star-picker-btn active" data-value="2" role="radio" aria-checked="false" aria-label="2 estrelas">&#9733;</button>
+              <button type="button" class="star-picker-btn active" data-value="3" role="radio" aria-checked="false" aria-label="3 estrelas">&#9733;</button>
+              <button type="button" class="star-picker-btn active" data-value="4" role="radio" aria-checked="false" aria-label="4 estrelas">&#9733;</button>
+              <button type="button" class="star-picker-btn active" data-value="5" role="radio" aria-checked="true" aria-label="5 estrelas">&#9733;</button>
+            </div>
+          </div>
+
+          <div class="rev-field" style="margin-top: 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <label for="rev-relato">Como o Meu Ciclo tem ajudado sua rotina? *</label>
+              <span id="rev-char-count" style="font-size: 0.76rem; color: var(--text-muted);">0/600</span>
+            </div>
+            <textarea id="rev-relato" name="relato" rows="4" required minlength="20" maxlength="600" placeholder="Conte de forma objetiva como você usa o ciclo, o edital, as revisões ou os treinos..."></textarea>
+          </div>
+
+          <label class="rev-consent-row">
+            <input type="checkbox" id="rev-consentimento" name="consentimento" required>
+            <span>
+              Autorizo a publicação do meu nome/iniciais, foco e relato em <strong>meuciclo.app.br</strong> após moderação, conforme a
+              <a href="/politica-de-privacidade" class="inline-link" style="font-size: 0.84rem; display: inline;">Política de Privacidade</a>.
+            </span>
+          </label>
+
+          <div style="margin-top: 1.25rem;">
+            <button type="submit" id="btn-submit-review" class="btn btn-primary">
+              Enviar relato para moderação
+            </button>
+          </div>
+
+          <div id="avaliacao-feedback" class="avaliacao-feedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top: 0; border-top: 0; padding-top: 0;">
+        <span>&copy; 2026 Meu Ciclo. Todos os direitos reservados.</span>
+        <div class="footer-meta-links">
+          <a href="/sobre">Sobre</a>
+          <a href="/autor/frederico-juliano">Autor</a>
+          <a href="/politica-editorial">Política Editorial</a>
+          <a href="/politica-de-privacidade">Privacidade</a>
+          <a href="/exclusao-de-dados">Exclusão de Dados</a>
+          <a href="mailto:contato@meuciclo.app.br">contato@meuciclo.app.br</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/app.js?v=20261231" defer></script>
+  <script type="module" src="/js/avaliacoes.js?v=20261231"></script>
+  <!-- Rastreamento de Conversão do Google Analytics 4 (gtag.js) -->
+  <script>
+    document.addEventListener('click', function(e) {
+      const target = e.target.closest('a, button');
+      if (!target) return;
+      const href = target.getAttribute('href') || '';
+      const text = target.innerText.trim().replace(/\s+/g, ' ');
+
+      if (href.includes('play.google.com') || text.toUpperCase().includes('GRÁTIS') || text.toUpperCase().includes('FAZER ISSO NO APP')) {
+        if (typeof gtag === 'function') {
+          gtag('event', 'clique_cta_meuciclo', {
+            'texto_botao': text,
+            'destino_url': href,
+            'pagina_atual': window.location.pathname
+          });
+        }
+      }
+    });
+  </script>
+</body>
+</html>

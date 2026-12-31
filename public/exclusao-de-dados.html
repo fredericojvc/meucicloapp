@@ -628,7 +628,7 @@
         <section class="policy-block">
           <h2>Procedimentos Detalhados de Exclusão</h2>
           <p>
-            Como o aplicativo foi concebido sob o modelo arquitetural <strong>Local-First</strong>, a grande maioria dos seus registos não reside em servidores externos nossos, mas sim sob seu controlo exclusivo:
+            Como o aplicativo foi concebido sob o modelo arquitetural <strong>offline no Android</strong>, a grande maioria dos seus registos não reside em servidores externos nossos, mas sim sob seu controlo exclusivo:
           </p>
 
           <!-- Card Opção 1 -->
@@ -639,7 +639,7 @@
               <span class="step-tag-immediate">Remoção Imediata</span>
             </div>
             <p>
-              Todos os seus cronogramas, matérias verticalizadas, progresso de horas de estudo, histórico de questões e parâmetros físicos do TAF são armazenados na memória interna protegida (SQLite/Room) do seu dispositivo Android.
+              Todos os seus cronogramas, matérias verticalizadas, progresso de horas de estudo, histórico de questões e parâmetros físicos do TAF são armazenados na memória interna protegida (armazenamento local no celular Android) do seu dispositivo Android.
             </p>
             <p style="margin-bottom: 0.5rem;">
               <strong>Como realizar:</strong>
@@ -710,13 +710,13 @@
               <tbody>
                 <tr>
                   <td><strong>Cronogramas, matérias e estudos</strong></td>
-                  <td>Dispositivo local (SQLite)</td>
+                  <td>Dispositivo local (armazenamento local)</td>
                   <td>Limpeza nas definições ou desinstalação</td>
                   <td><span style="color: var(--emerald-text); font-weight: 700;">Imediato</span></td>
                 </tr>
                 <tr>
                   <td><strong>Métricas e treinos do TAF</strong></td>
-                  <td>Dispositivo local (SQLite)</td>
+                  <td>Dispositivo local (armazenamento local)</td>
                   <td>Limpeza nas definições ou desinstalação</td>
                   <td><span style="color: var(--emerald-text); font-weight: 700;">Imediato</span></td>
                 </tr>
@@ -786,7 +786,7 @@
           <span style="font-weight: 800; color: var(--white); font-size: 1.1rem;">Meu Ciclo</span>
         </div>
         <p style="font-size: 0.85rem; color: var(--slate-400); line-height: 1.5;">
-          A engenharia da sua preparação. Desenvolvido para pessoas de alta performance.
+          Aplicativo Android para organizar seus estudos, revisões, simulados e treinos — feito para quem estuda com rotina apertada.
         </p>
       </div>
 
@@ -794,7 +794,7 @@
         <h5>Canais &amp; Recursos</h5>
         <div style="display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.88rem;">
           <div>Início: <a href="/">Página Principal</a></div>
-          <div>Radar: <a href="/concursos">Concursos &amp; Provas (72h)</a></div>
+          <div>Radar: <a href="/concursos">Concursos abertos (6h)</a></div>
           <div>Contato: <a href="mailto:contato@meuciclo.app.br">contato@meuciclo.app.br</a></div>
           <div>Suporte: <a href="mailto:suporte@meuciclo.app.br">suporte@meuciclo.app.br</a></div>
         </div>
@@ -803,7 +803,7 @@
       <div class="footer-col">
         <h5>Privacidade &amp; Tecnologia</h5>
         <p style="font-size: 0.85rem; color: var(--slate-400); line-height: 1.5;">
-          Arquitetura Local-First (SQLite/Room no aparelho).<br>
+          Dados salvos no seu celular Android, com backup opcional no Google Drive.<br>
           Sem anúncios intrusivos. Google Play Billing.<br>
           <a href="/politica-de-privacidade" style="color: var(--gold-light); font-weight: 600;">Declaração de Privacidade</a>
         </p>
@@ -844,7 +844,7 @@
       const href = target.getAttribute('href') || '';
       const text = target.innerText.trim().replace(/\s+/g, ' ');
 
-      if (href.includes('play.google.com') || text.toUpperCase().includes('GRÁTIS') || text.includes('SALVAR ROTINA')) {
+      if (href.includes('play.google.com') || text.toUpperCase().includes('GRÁTIS') || text.toUpperCase().includes('FAZER ISSO NO APP')) {
         if (typeof gtag === 'function') {
           gtag('event', 'clique_cta_meuciclo', {
             'texto_botao': text,

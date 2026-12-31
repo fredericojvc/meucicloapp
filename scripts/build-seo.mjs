@@ -34,7 +34,7 @@ const ANALYTICS_CLICK = `  <!-- Rastreamento de Conversão do Google Analytics 4
       if (!target) return;
       const href = target.getAttribute('href') || '';
       const text = target.innerText.trim().replace(/\\s+/g, ' ');
-      if (href.includes('play.google.com') || text.toUpperCase().includes('GRÁTIS') || text.includes('SALVAR ROTINA')) {
+      if (href.includes('play.google.com') || text.toUpperCase().includes('GRÁTIS') || text.toUpperCase().includes('FAZER ISSO NO APP')) {
         if (typeof gtag === 'function') {
           gtag('event', 'clique_cta_meuciclo', {
             'texto_botao': text,
@@ -107,8 +107,7 @@ function buildSharedHeader(activeSection) {
           <li><a href="/artigos/" class="nav-link">Artigos</a></li>
           <li>
             <a href="/concursos" class="nav-link${isRadar ? ' active' : ''}" title="Hub Radar de Concursos e Provas (72h)">
-              <span>Radar 72h</span>
-              <span class="nav-pill-radar">NOVO</span>
+              <span>Concursos abertos</span>
             </a>
           </li>
         </ul>
@@ -118,7 +117,7 @@ function buildSharedHeader(activeSection) {
 
       <div class="nav-actions">
         <a href="${PLAY_STORE_URL}" class="btn btn-gold btn-play" data-play-url="${PLAY_STORE_URL}">
-          Começar 7 Dias Grátis
+          Começar 7 dias grátis
         </a>
         <button id="apple-menu-toggle" class="apple-menu-btn" aria-label="Abrir Menu de Navegação" aria-expanded="false">
           <span></span>
@@ -149,7 +148,7 @@ function buildSharedHeader(activeSection) {
       </li>
       <li><a href="/#planos" class="mobile-menu-link">Planos</a></li>
       <li><a href="/artigos/" class="mobile-menu-link">Artigos</a></li>
-      <li><a href="/concursos" class="mobile-menu-link">Radar Concursos &amp; Provas (72h)</a></li>
+      <li><a href="/concursos" class="mobile-menu-link">Radar Concursos abertos (6h)</a></li>
     </ul>
     <div style="margin-top: auto; padding-top: 1.25rem; text-align: center;">
       <a href="${PLAY_STORE_URL}" class="btn btn-gold btn-play" data-play-url="${PLAY_STORE_URL}" style="width: 100%; height: 50px;">
@@ -168,14 +167,14 @@ const SHARED_FOOTER = `  <!-- Rodapé Institucional -->
           <span style="font-weight: 800; color: var(--white); font-size: 1.1rem;">Meu Ciclo</span>
         </div>
         <p style="font-size: 0.85rem; color: var(--slate-400); line-height: 1.5;">
-          A engenharia da sua preparação. Desenvolvido para pessoas de alta performance.
+          Aplicativo Android para organizar seus estudos, revisões, simulados e treinos — feito para quem estuda com rotina apertada.
         </p>
       </div>
 
       <div class="footer-col">
         <h5>Canais &amp; Recursos</h5>
         <div style="display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.88rem;">
-          <div>Radar: <a href="/concursos" style="color: var(--gold-light); font-weight: 600;">Concursos &amp; Provas (72h)</a></div>
+          <div>Radar: <a href="/concursos" style="color: var(--gold-light); font-weight: 600;">Concursos abertos (6h)</a></div>
           <div>Artigos: <a href="/artigos/" style="color: var(--gold-light); font-weight: 600;">Artigos &amp; Guias</a></div>
           <div>Editais: <a href="/editais" style="color: var(--gold-light); font-weight: 600;">25 Editais Verticalizados</a></div>
           <div>TAF: <a href="/taf" style="color: var(--gold-light); font-weight: 600;">20 Índices Oficiais de TAF</a></div>
@@ -189,7 +188,7 @@ const SHARED_FOOTER = `  <!-- Rodapé Institucional -->
         <h5>Exclusão de Dados</h5>
         <p style="font-size: 0.85rem; color: var(--slate-400); line-height: 1.5;">
           Eliminação total e revogação de conta.<br>
-          Arquitetura Local-First (SQLite/Room no aparelho).<br>
+          Dados salvos no seu celular Android, com backup opcional no Google Drive.<br>
           <a href="/exclusao-de-dados" style="color: var(--gold-light); font-weight: 600;">Exclusão de Conta &amp; Dados</a>
         </p>
       </div>
@@ -791,7 +790,7 @@ const cicloIndexHtml = renderTemplate(tplHubIndex, {
   CLUSTER_NAME: 'Ciclos & Rotinas',
   TAG_CLASS: 'section-tag-gold',
   CLUSTER_BADGE: 'EXAMES, ESTUDO LIVRE & ROTINAS',
-  H1: 'Ciclos de Estudos & Rotinas de Alta Performance',
+  H1: 'Ciclos de Estudos & Rotinas de rotina consistente',
   SUBTITULO: 'Modelos práticos de ciclo para vestibulares, graduação, certificações e rotinas reais de 2h ou 4h líquidas com blocos 52/17 e Pomodoro.',
   LIST_TITLE: 'Todos os Guias de Ciclo e Rotina (8 Guias)',
   LIST_SUBTITLE: 'Escolha seu perfil abaixo e simule sua alocação semanal de blocos líquidos.',
@@ -824,7 +823,7 @@ for (const item of radarData) {
   const jsonLd = buildGraphJsonLd(
     [
       { name: 'Início', item: `${SITE_ORIGIN}/` },
-      { name: 'Radar 72h', item: `${SITE_ORIGIN}/concursos` },
+      { name: 'Concursos abertos', item: `${SITE_ORIGIN}/concursos` },
       { name: item.nome, item: canonical }
     ],
     item.faqs
@@ -852,9 +851,9 @@ for (const item of radarData) {
 
   fs.writeFileSync(path.join(PUBLIC_DIR, 'radar', `${item.slug}.html`), html, 'utf8');
   if (isValid) {
-    validatedUrls.push({ loc: canonical, lastmod: item.ultima_atualizacao, changefreq: 'daily', priority: '0.8', cluster: 'Radar 72h', title: item.nome });
+    validatedUrls.push({ loc: canonical, lastmod: item.ultima_atualizacao, changefreq: 'daily', priority: '0.8', cluster: 'Concursos abertos', title: item.nome });
   } else {
-    pendingItems.push({ cluster: 'Radar 72h', slug: item.slug, url: canonical, file: 'data/seo/radar-hubs.json', nome: item.nome });
+    pendingItems.push({ cluster: 'Concursos abertos', slug: item.slug, url: canonical, file: 'data/seo/radar-hubs.json', nome: item.nome });
   }
 }
 
@@ -892,6 +891,7 @@ const baseRoutes = [
   { loc: `${SITE_ORIGIN}/sobre`, lastmod: '2026-12-29', changefreq: 'monthly', priority: '0.7' },
   { loc: `${SITE_ORIGIN}/autor/frederico-juliano`, lastmod: '2026-12-29', changefreq: 'monthly', priority: '0.7' },
   { loc: `${SITE_ORIGIN}/politica-editorial`, lastmod: '2026-12-29', changefreq: 'monthly', priority: '0.6' },
+  { loc: `${SITE_ORIGIN}/depoimentos`, lastmod: '2026-12-31', changefreq: 'weekly', priority: '0.6' },
   { loc: `${SITE_ORIGIN}/concursos`, lastmod: '2026-12-29', changefreq: 'daily', priority: '0.9' },
   { loc: `${SITE_ORIGIN}/editais/`, lastmod: '2026-12-29', changefreq: 'weekly', priority: '0.9' },
   { loc: `${SITE_ORIGIN}/taf/`, lastmod: '2026-12-29', changefreq: 'weekly', priority: '0.9' },
@@ -962,7 +962,7 @@ Gerado automaticamente por \`scripts/build-seo.mjs\` em **2026-12-29**.
 | A — Editais Verticalizados | \`/editais/[slug]\` | ${cA.total} | ${cA.validado} | ${cA.pendente} |
 | B — Índices Oficiais de TAF | \`/taf/[slug]\` | ${cB.total} | ${cB.validado} | ${cB.pendente} |
 | C — Ciclos & Rotinas | \`/ciclo/[slug]\` | ${cC.total} | ${cC.validado} | ${cC.pendente} |
-| D — Hubs do Radar 72h | \`/radar/[slug]\` | ${cD.total} | ${cD.validado} | ${cD.pendente} |
+| D — Hubs do Concursos abertos | \`/radar/[slug]\` | ${cD.total} | ${cD.validado} | ${cD.pendente} |
 | **Total Conteúdo** | — | **60** | **${validatedUrls.length}** | **${pendingItems.length}** |
 
 ## 2. Observação Técnica de Telemetria (Google Analytics 4)

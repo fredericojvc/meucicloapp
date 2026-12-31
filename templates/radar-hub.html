@@ -44,7 +44,7 @@
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="/">&larr; Início</a>
         <span>/</span>
-        <a href="/concursos">Radar 72h</a>
+        <a href="/concursos">Concursos abertos</a>
         <span>/</span>
         <span class="active">{{NOME}}</span>
       </nav>
@@ -52,7 +52,7 @@
       <h1>{{H1}}</h1>
       <p class="lead-text">{{SUBTITULO}}</p>
       <div class="meta-strip">
-        <span class="meta-pill validado">Feed Ativo (Radar 72h)</span>
+        <span class="meta-pill validado">Feed Ativo (Concursos abertos)</span>
         <span class="meta-pill" id="radar-hub-sync">Sincronização automática a cada 72h</span>
         <span class="meta-pill"><a href="/concursos" style="text-decoration: underline;">Ver Radar Completo &rarr;</a></span>
       </div>
@@ -65,7 +65,7 @@
         <div class="edital-toolbar">
           <div>
             <h2>Últimas Movimentações — {{NOME}}</h2>
-            <p class="panel-sub" style="margin-bottom: 0;">Notícias filtradas diretamente da base oficial do Radar 72h do Meu Ciclo.</p>
+            <p class="panel-sub" style="margin-bottom: 0;">Notícias filtradas diretamente da base oficial do Concursos abertos do Meu Ciclo.</p>
           </div>
           <div class="filter-pills" role="tablist" aria-label="Filtro de status">
             <button type="button" class="filter-pill radar-cat-btn active" data-cat="all">Todas</button>
@@ -78,13 +78,13 @@
         <script type="application/json" id="radar-hub-keywords">{{KEYWORDS_JSON}}</script>
         <div id="radar-hub-grid" class="news-grid">
           <div class="pending-notice" style="grid-column: 1 / -1;">
-            <strong>Carregando movimentações do Radar 72h...</strong>
+            <strong>Carregando movimentações do Concursos abertos...</strong>
             Consultando a base sincronizada de concursos públicos.
           </div>
         </div>
         <div id="radar-hub-empty" style="display: none; margin-top: 1rem;" class="pending-notice">
           <strong>Nenhuma movimentação específica encontrada nas últimas 72h para este filtro.</strong>
-          Consulte a <a href="/concursos" style="text-decoration: underline; font-weight: 800;">Central Completa do Radar 72h</a> para visualizar todos os certames publicados no Brasil.
+          Consulte a <a href="/concursos" style="text-decoration: underline; font-weight: 800;">Central Completa do Concursos abertos</a> para visualizar todos os certames publicados no Brasil.
         </div>
       </section>
 
@@ -105,7 +105,7 @@
       </section>
 
       <section class="conversion-cta-card">
-        <div class="section-tag section-tag-gold">ISSO FICA NO SITE. NO APP, VOCÊ ESTUDA.</div>
+        <div class="section-tag section-tag-gold">Acompanhe editais abertos no site e organize sua rotina de estudos no app.</div>
         <h2>Viu o edital abrir? Transforme a notícia em ciclo de estudos em minutos.</h2>
         <p>
           No aplicativo Meu Ciclo você escolhe o edital verticalizado, define suas horas líquidas reais da semana e acompanha revisões espaçadas, questões, simulados e TAF sem distrações.
@@ -113,7 +113,7 @@
         <a href="{{PLAY_STORE_URL}}" class="btn btn-gold btn-play" data-play-url="{{PLAY_STORE_URL}}" style="height: 52px; padding: 0 2rem; font-size: 0.98rem;">
           COMEÇAR 7 DIAS GRÁTIS NA GOOGLE PLAY
         </a>
-        <span class="conversion-micro">Teste gratuitamente por 7 dias na Google Play &mdash; cancelamento em 1 clique.</span>
+        <span class="conversion-micro">Teste gratuitamente por 7 dias na Google Play &mdash; cancele quando quiser pela Google Play.</span>
       </section>
     </div>
   </main>

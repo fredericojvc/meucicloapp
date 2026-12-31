@@ -8,14 +8,14 @@ Gerado automaticamente por `scripts/build-seo.mjs` em **2026-12-29**.
 - **Páginas-índice de navegação criadas:** **3** (`/editais/`, `/taf/`, `/ciclo/`)
 - **URLs com `status_dados: "validado"` (`index, follow` + no `sitemap.xml`):** **60**
 - **URLs com `status_dados: "pendente_validacao"` (`noindex, follow` + fora do `sitemap.xml`):** **0**
-- **Total de URLs canônicas no `public/sitemap.xml`:** **75** (9 pré-existentes + 3 índices de cluster + 60 páginas validadas)
+- **Total de URLs canônicas no `public/sitemap.xml`:** **76** (9 pré-existentes + 3 índices de cluster + 60 páginas validadas)
 
 | Cluster | Rota Base | Total | Validadas (`index, follow`) | Pendentes (`noindex, follow`) |
 |---|---|---:|---:|---:|
 | A — Editais Verticalizados | `/editais/[slug]` | 25 | 25 | 0 |
 | B — Índices Oficiais de TAF | `/taf/[slug]` | 20 | 20 | 0 |
 | C — Ciclos & Rotinas | `/ciclo/[slug]` | 8 | 8 | 0 |
-| D — Hubs do Radar 72h | `/radar/[slug]` | 7 | 7 | 0 |
+| D — Hubs do Concursos abertos | `/radar/[slug]` | 7 | 7 | 0 |
 | **Total Conteúdo** | — | **60** | **60** | **0** |
 
 ## 2. Observação Técnica de Telemetria (Google Analytics 4)

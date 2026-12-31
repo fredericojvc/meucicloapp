@@ -9,12 +9,49 @@
     gtag('js', new Date());
     gtag('config', 'G-61Q5XTYCMX');
   </script>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('meuciclo_theme');
+        if (saved === 'dark' || (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (_) {}
+    })();
+  </script>
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Meu Ciclo — Ciclo de Estudos, Edital Verticalizado &amp; Treino TAF</title>
-  <meta name="description" content="O Meu Ciclo transforma seu edital de concurso ou matérias de estudo em um ciclo inteligente que cabe na sua rotina real. Calcule horas líquidas, gerencie revisões espaçadas, resolva questões e acompanhe seu TAF e treinos de musculação.">
-  <meta name="keywords" content="ciclo de estudos concursos, edital verticalizado app, revisao espacada app, treino TAF concurso, cronograma de estudos android, estudo por ciclo, questoes de concurso, app de estudos">
+  <title>Meu Ciclo — Seu edital ou suas matérias em um ciclo que cabe na sua rotina</title>
+  <meta
+    name="description"
+    content="Aplicativo Android para organizar seus estudos, revisões, simulados e treinos — de concursos, ENEM e vestibulares a graduação, residência, certificações, estudo livre, TAF e musculação."
+  >
   <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://meuciclo.app.br/">
+
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Meu Ciclo">
+  <meta property="og:url" content="https://meuciclo.app.br/">
+  <meta property="og:title" content="Meu Ciclo — Seu edital ou suas matérias em um ciclo que cabe na sua rotina">
+  <meta
+    property="og:description"
+    content="Organize edital ou matérias próprias, horas líquidas, revisões em D+1, D+7 e D+30, questões, desempenho, TAF e musculação no Android. 7 dias grátis, depois R$ 9,90/mês."
+  >
+  <meta property="og:image" content="https://meuciclo.app.br/images/og-meuciclo-1200x630.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Telas reais do aplicativo Meu Ciclo para Android exibindo ciclo de estudos e rotina diária de 24 horas">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Meu Ciclo — Seu edital ou suas matérias em um ciclo que cabe na sua rotina">
+  <meta
+    name="twitter:description"
+    content="Organize seu edital ou suas matérias, revisões, questões e treinos no Android. 7 dias grátis, depois R$ 9,90/mês."
+  >
+  <meta name="twitter:image" content="https://meuciclo.app.br/images/og-meuciclo-1200x630.jpg">
+
   <meta name="theme-color" content="#0B192C">
 
   <!-- Favicon & Ícones de Domínio -->
@@ -24,24 +61,8 @@
   <link rel="shortcut icon" href="/favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <link rel="canonical" href="https://meuciclo.app.br/">
 
-  <!-- Open Graph / Redes Sociais -->
-  <meta property="og:site_name" content="Meu Ciclo">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="pt_BR">
-  <meta property="og:url" content="https://meuciclo.app.br/">
-  <meta property="og:title" content="Meu Ciclo — Ciclo de Estudos, Edital Verticalizado &amp; Treino TAF">
-  <meta property="og:description" content="Transforme seu edital ou disciplinas em um ciclo de estudos que cabe na sua vida real. Horas líquidas, revisões espaçadas, timer 52/17 e preparação para o TAF.">
-
-  <!-- Twitter Cards -->
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Meu Ciclo — Ciclo de Estudos, Edital Verticalizado &amp; Treino TAF">
-  <meta name="twitter:description" content="Transforme seu edital ou disciplinas em um ciclo de estudos que cabe na sua vida real. Horas líquidas, revisões espaçadas, timer 52/17 e preparação para o TAF.">
-
-  <!-- Dados Estruturados Schema.org @graph (Organization, Person, WebSite, SoftwareApplication) -->
+  <!-- Schema.org JSON-LD (@graph unificado) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -58,9 +79,6 @@
           "width": 512,
           "height": 512
         },
-        "founder": {
-          "@id": "https://meuciclo.app.br/autor/frederico-juliano#person"
-        },
         "sameAs": [
           "https://play.google.com/store/apps/details?id=com.meuciclo.app"
         ]
@@ -68,18 +86,14 @@
       {
         "@type": "Person",
         "@id": "https://meuciclo.app.br/autor/frederico-juliano#person",
-        "name": "Frederico Juliano",
+        "name": "Frederico Juliano Vieira de Camargo",
         "url": "https://meuciclo.app.br/autor/frederico-juliano",
         "jobTitle": "Criador e Desenvolvedor do Meu Ciclo",
+        "description": "Bacharel em Direito pela PUC Minas, pós-graduado com MBA Executivo pelo IBMEC, com mais de 10 anos de experiência profissional em Telecom e mais de 10 anos de vivência prática na preparação para concursos públicos.",
+        "email": "mailto:contato@meuciclo.app.br",
         "alumniOf": [
-          {
-            "@type": "CollegeOrUniversity",
-            "name": "PUC Minas"
-          },
-          {
-            "@type": "CollegeOrUniversity",
-            "name": "IBMEC"
-          }
+          { "@type": "CollegeOrUniversity", "name": "PUC Minas" },
+          { "@type": "CollegeOrUniversity", "name": "IBMEC" }
         ],
         "knowsAbout": [
           "Ciclo de Estudos",
@@ -91,9 +105,7 @@
           "Gestão Executiva",
           "Direito"
         ],
-        "worksFor": {
-          "@id": "https://meuciclo.app.br/#organization"
-        }
+        "worksFor": { "@id": "https://meuciclo.app.br/#organization" }
       },
       {
         "@type": "WebSite",
@@ -101,1709 +113,1378 @@
         "url": "https://meuciclo.app.br/",
         "name": "Meu Ciclo",
         "inLanguage": "pt-BR",
-        "publisher": {
-          "@id": "https://meuciclo.app.br/#organization"
-        }
+        "publisher": { "@id": "https://meuciclo.app.br/#organization" }
       },
       {
         "@type": "SoftwareApplication",
         "@id": "https://meuciclo.app.br/#app",
         "name": "Meu Ciclo",
-        "alternateName": "Meu Ciclo de Estudos",
         "applicationCategory": "EducationalApplication",
         "operatingSystem": "Android",
         "url": "https://meuciclo.app.br/",
         "downloadUrl": "https://play.google.com/store/apps/details?id=com.meuciclo.app",
         "installUrl": "https://play.google.com/store/apps/details?id=com.meuciclo.app",
-        "description": "Aplicativo de gestão de ciclos de estudo, edital verticalizado, revisões espaçadas, controle de questões e preparação para o TAF (Teste de Aptidão Física) e musculação.",
-        "inLanguage": "pt-BR",
+        "image": "https://meuciclo.app.br/images/og-meuciclo-1200x630.jpg",
+        "description": "Aplicativo Android para organizar estudos, revisões espaçadas, registro de questões, desempenho, TAF e musculação.",
+        "author": { "@id": "https://meuciclo.app.br/autor/frederico-juliano#person" },
+        "publisher": { "@id": "https://meuciclo.app.br/#organization" },
         "offers": {
           "@type": "Offer",
-          "name": "Plano Mensal",
+          "name": "Plano Mensal Meu Ciclo (7 dias grátis de teste)",
           "price": "9.90",
           "priceCurrency": "BRL",
-          "priceSpecification": {
-            "@type": "UnitPriceSpecification",
-            "price": "9.90",
-            "priceCurrency": "BRL",
-            "unitText": "mês"
-          },
-          "description": "7 dias grátis para testar. Assinatura mensal com renovação automática de R$ 9,90/mês iniciada apenas após os 7 dias de teste grátis. Cancele quando quiser.",
+          "availability": "https://schema.org/InStock",
           "url": "https://play.google.com/store/apps/details?id=com.meuciclo.app"
-        },
-        "author": {
-          "@id": "https://meuciclo.app.br/autor/frederico-juliano#person"
-        },
-        "publisher": {
-          "@id": "https://meuciclo.app.br/#organization"
         }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://meuciclo.app.br/#faq-schema",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "O Meu Ciclo funciona offline?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Seus ciclos, editais, revisões, registro de questões e treinos ficam salvos diretamente no seu celular Android, sem depender de conexão com a internet para estudar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O aplicativo tem backup dos dados?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Você pode fazer backup opcional dos seus dados diretamente na sua própria conta do Google Drive sempre que quiser."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como faço ao trocar de celular?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Faça o backup na sua conta do Google Drive no aparelho antigo, instale o Meu Ciclo no novo celular Android com a mesma conta Google e restaure o backup."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O Meu Ciclo tem versão para iOS (iPhone)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No momento, o Meu Ciclo está disponível apenas para dispositivos Android pela Google Play Store."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como cancelar a assinatura?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Você pode cancelar quando quiser pela Google Play, em Pagamentos e assinaturas. Se cancelar durante os 7 dias grátis, não há cobrança."
+            }
+          }
+        ]
       }
     ]
   }
   </script>
 
-  <!-- Fonte Inter de alta legibilidade -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261229b">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261231">
 </head>
 <body>
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
 
-  <!-- ========================================================================
-       BARRA DE NAVEGAÇÃO STICKY (REFLETE OS MÓDULOS DA GAVETA DO APLICATIVO)
-       ======================================================================== -->
+  <!-- ======================================================================
+       TOPO E MENU EM LINHA ÚNICA
+       ====================================================================== -->
   <header class="header-nav">
     <div class="nav-container">
       <a href="/" class="brand-logo" aria-label="Página inicial Meu Ciclo">
-        <img src="/icon-192.png" alt="Ícone do aplicativo Meu Ciclo" class="brand-icon-svg" width="32" height="32" style="border-radius: 22%; object-fit: cover;">
+        <img src="/icon-192.png" alt="Ícone do aplicativo Meu Ciclo" width="32" height="32">
         <span>Meu Ciclo</span>
       </a>
 
-      <!-- Menu Desktop (>= 1080px) - Âncoras Essenciais Integradas -->
-      <nav aria-label="Navegação dos Módulos do Aplicativo">
+      <nav aria-label="Navegação principal">
         <ul class="nav-menu">
-          <!-- Dropdown Funcionalidades -->
-          <li class="nav-dropdown" id="nav-dropdown-func">
-            <button type="button" class="nav-link nav-dropdown-btn" id="btn-dropdown-func" aria-expanded="false" aria-haspopup="true" aria-controls="dropdown-func-menu">
-              <span>Funcionalidades</span>
-              <svg class="dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-            <div class="dropdown-menu dropdown-mega" id="dropdown-func-menu" role="menu" aria-labelledby="btn-dropdown-func">
-              <div class="dropdown-col">
-                <div class="dropdown-col-title">Módulos do App</div>
-                <a href="#tempo-meta" class="dropdown-item" role="menuitem">Tempo &amp; Meta</a>
-                <a href="#edital" class="dropdown-item" role="menuitem">Edital</a>
-                <a href="#ciclo" class="dropdown-item" role="menuitem">Ciclo &amp; Revisões</a>
-                <a href="#treino" class="dropdown-item" role="menuitem">Treino &amp; TAF</a>
-                <a href="#questoes" class="dropdown-item" role="menuitem">Questões &amp; Simulados</a>
-              </div>
-              <div class="dropdown-col dropdown-col-centrais">
-                <div class="dropdown-col-title">Centrais Gratuitas (Web)</div>
-                <a href="/editais" class="dropdown-central-item" role="menuitem">
-                  <span class="dropdown-central-name">Editais Verticalizados</span>
-                  <span class="dropdown-central-meta">25 concursos oficiais &bull; /editais</span>
-                </a>
-                <a href="/taf" class="dropdown-central-item" role="menuitem">
-                  <span class="dropdown-central-name">Índices Oficiais de TAF</span>
-                  <span class="dropdown-central-meta">20 tabelas + simulador &bull; /taf</span>
-                </a>
-                <a href="/ciclo" class="dropdown-central-item" role="menuitem">
-                  <span class="dropdown-central-name">Ciclos de Estudos</span>
-                  <span class="dropdown-central-meta">8 guias + rotinas &bull; /ciclo</span>
-                </a>
-              </div>
-            </div>
-          </li>
-
+          <li><a href="#ciclo" class="nav-link">Ciclo</a></li>
+          <li><a href="#timer" class="nav-link">Timer</a></li>
+          <li><a href="#relatorios" class="nav-link">Desempenho</a></li>
+          <li><a href="#treino" class="nav-link">Treino &amp; TAF</a></li>
           <li><a href="#planos" class="nav-link">Planos</a></li>
+          <li><a href="/concursos" class="nav-link">Concursos abertos</a></li>
           <li><a href="/artigos/" class="nav-link">Artigos</a></li>
-          <li>
-            <a href="/concursos" class="nav-link nav-link-hub" title="Hub Radar de Concursos e Provas (72h)">
-              <span>Radar 72h</span>
-              <span class="nav-pill-radar">NOVO</span>
-            </a>
-          </li>
         </ul>
       </nav>
 
-      <div class="nav-divider"></div>
-
       <div class="nav-actions">
-        <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" class="btn btn-gold btn-play" data-play-url="https://play.google.com/store/apps/details?id=com.meuciclo.app">
-          Começar 7 Dias Grátis
+        <button type="button" id="theme-toggle" class="theme-toggle-btn" aria-label="Ativar tema escuro" aria-pressed="false">
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+
+        <a
+          href="https://play.google.com/store/apps/details?id=com.meuciclo.app"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-gold btn-sm desktop-header-cta"
+        >
+          Começar 7 dias grátis
         </a>
 
-        <!-- Botão Sanduíche Minimalista Padrão Apple (< 1080px) -->
-        <button id="apple-menu-toggle" class="apple-menu-btn" aria-label="Abrir Menu de Navegação" aria-expanded="false">
-          <span></span>
-          <span></span>
+        <button type="button" id="mobile-menu-toggle" class="mobile-menu-btn" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- GAVETA MOBILE APPLE-STYLE (< 1080px) -->
-  <div id="mobile-menu-overlay" class="mobile-menu-overlay" aria-hidden="true">
-    <ul class="mobile-nav-list">
-      <!-- Acordeão Funcionalidades (Mobile) -->
-      <li class="mobile-accordion-item">
-        <button type="button" class="mobile-accordion-btn" id="mobile-accordion-func" aria-expanded="false" aria-controls="mobile-func-submenu">
-          <span>Funcionalidades</span>
-          <svg class="mobile-accordion-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-        </button>
-        <ul class="mobile-submenu" id="mobile-func-submenu">
-          <li><a href="#tempo-meta" class="mobile-menu-link mobile-sublink">Tempo &amp; Meta</a></li>
-          <li><a href="#edital" class="mobile-menu-link mobile-sublink">Edital</a></li>
-          <li><a href="#ciclo" class="mobile-menu-link mobile-sublink">Ciclo &amp; Revisões</a></li>
-          <li><a href="#treino" class="mobile-menu-link mobile-sublink">Treino &amp; TAF</a></li>
-          <li><a href="#questoes" class="mobile-menu-link mobile-sublink">Questões &amp; Simulados</a></li>
-          <li class="mobile-subhead">Centrais Gratuitas (Web)</li>
-          <li><a href="/editais" class="mobile-menu-link mobile-sublink">25 Editais Verticalizados</a></li>
-          <li><a href="/taf" class="mobile-menu-link mobile-sublink">20 Índices Oficiais de TAF</a></li>
-          <li><a href="/ciclo" class="mobile-menu-link mobile-sublink">8 Ciclos de Estudos</a></li>
-        </ul>
-      </li>
-      <li><a href="#planos" class="mobile-menu-link">Planos</a></li>
-      <li><a href="/artigos/" class="mobile-menu-link">Artigos</a></li>
-      <li>
-        <a href="/concursos" class="mobile-menu-link highlight-concursos">
-          <span>Radar Concursos &amp; Provas</span>
-          <span class="nav-pill-radar">72H ➔</span>
-        </a>
-      </li>
+  <!-- Gaveta Mobile (fechada por padrão via hidden) -->
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Menu mobile" hidden>
+    <ul class="mobile-drawer-list">
+      <li><a href="#tempo-meta" class="mobile-drawer-link">Tempo &amp; Meta</a></li>
+      <li><a href="#edital" class="mobile-drawer-link">Edital</a></li>
+      <li><a href="#ciclo" class="mobile-drawer-link">Ciclo e Estudo livre</a></li>
+      <li><a href="#revisoes" class="mobile-drawer-link">Revisões</a></li>
+      <li><a href="#timer" class="mobile-drawer-link">Timer</a></li>
+      <li><a href="#questoes" class="mobile-drawer-link">Questões &amp; Simulados</a></li>
+      <li><a href="#relatorios" class="mobile-drawer-link">Desempenho</a></li>
+      <li><a href="#treino" class="mobile-drawer-link">Treino &amp; TAF</a></li>
+      <li><a href="#planos" class="mobile-drawer-link">Planos</a></li>
+      <li><a href="#faq" class="mobile-drawer-link">FAQ</a></li>
+      <li><a href="/concursos" class="mobile-drawer-link">Concursos abertos</a></li>
+      <li><a href="/artigos/" class="mobile-drawer-link">Artigos</a></li>
     </ul>
+  </nav>
 
-    <div style="margin-top: auto; padding-top: 1.25rem; width: 100%; box-sizing: border-box; text-align: center;">
-      <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" class="btn btn-gold btn-play" data-play-url="https://play.google.com/store/apps/details?id=com.meuciclo.app" style="width: 100%; max-width: 100%; height: 50px; font-size: 0.95rem; box-sizing: border-box;">
-        COMEÇAR 7 DIAS GRÁTIS
-      </a>
-      <div style="text-align: center; font-size: 0.78rem; color: var(--slate-500); margin-top: 0.65rem; line-height: 1.4; padding: 0 0.5rem; box-sizing: border-box;">
-        Cancelamento em 1 clique direto na Google Play.<br>Sem fidelidade ou cobrança surpresa.
-      </div>
-    </div>
-  </div>
+  <main id="conteudo-principal">
 
-  <!-- ========================================================================
-       1. HERO PRINCIPAL (INSTITUCIONAL & ALTA CONVERSÃO)
-       ======================================================================== -->
-  <section class="hero-section">
-    <div class="container">
-      <div class="hero-header">
-        <div class="section-tag section-tag-gold">
-          A engenharia da sua preparação
-        </div>
-
-        <h1>Transforme seu edital ou sua rotina de estudos em um ciclo que cabe na sua vida.</h1>
-
-        <p class="lead-text" style="margin: 0 auto 1.5rem auto;">
-          O Meu Ciclo organiza editais de concursos ou disciplinas acadêmicas, calcula suas horas líquidas reais, monta o seu dia e acompanha revisões, questões, relatórios e até sua ficha de treino ou TAF — tudo em um só lugar.
-        </p>
-
-        <div class="hero-cta-box">
-          <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" class="btn btn-primary btn-play" data-play-url="https://play.google.com/store/apps/details?id=com.meuciclo.app" style="min-width: 270px; height: 52px; font-size: 1rem;">
-            COMEÇAR 7 DIAS GRÁTIS
-          </a>
-          <span class="microcopy-safe">Cancelamento em 1 clique direto na Google Play. Sem fidelidade ou cobrança surpresa.</span>
-        </div>
-
-        <div style="display: flex; justify-content: center; gap: 0.65rem; flex-wrap: wrap; margin-top: 1.75rem;">
-          <span style="font-size: 0.8rem; font-weight: 700; color: var(--slate-700); background: var(--white); padding: 0.35rem 0.75rem; border-radius: var(--radius-full); border: 1px solid var(--border-subtle); box-shadow: 0 1px 3px rgba(0,0,0,0.04);">✓ Concursos Públicos</span>
-          <span style="font-size: 0.8rem; font-weight: 700; color: var(--slate-700); background: var(--white); padding: 0.35rem 0.75rem; border-radius: var(--radius-full); border: 1px solid var(--border-subtle); box-shadow: 0 1px 3px rgba(0,0,0,0.04);">✓ Vestibulares &amp; ENEM</span>
-          <span style="font-size: 0.8rem; font-weight: 700; color: var(--slate-700); background: var(--white); padding: 0.35rem 0.75rem; border-radius: var(--radius-full); border: 1px solid var(--border-subtle); box-shadow: 0 1px 3px rgba(0,0,0,0.04);">✓ Graduação, Residência &amp; Certificações</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       2. TEMPO & META (SIMULADOR INTERATIVO FIEL AO APLICATIVO REAL)
-       ======================================================================== -->
-  <section id="tempo-meta" class="feature-section">
-    <div class="container">
-      <div class="feature-layout">
-        <div class="feature-text-block">
-          <div class="section-tag section-tag-gold">Tempo &amp; Meta</div>
-          <h2>Você não precisa estudar mais. Precisa saber quantas horas líquidas sobram.</h2>
-          <p>
-            Sono, trabalho, deslocamento, família. Defina a meta do dia e distribua pelas suas horas reais da semana. Sábado e domingo podem ser repouso e não quebram a sequência de estudos.
+    <!-- ====================================================================
+         HERO
+         ==================================================================== -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div>
+          <span class="section-kicker section-kicker-gold">Meu Ciclo para Android</span>
+          <h1 class="hero-title">Seu edital ou suas matérias em um ciclo que cabe na sua rotina</h1>
+          <p class="hero-subtitle">
+            Aplicativo Android para organizar seus estudos, revisões, simulados e treinos — seja qual for a sua prova, curso ou objetivo físico.
           </p>
 
-          <div style="display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 2rem;">
-            <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--slate-800);">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)"><polyline points="20 6 9 17 4 12"/></svg>
-              Sliders para sono, trabalho, deslocamento e compromissos
+          <div class="hero-benefits">
+            <div class="hero-benefit-item">
+              <h3>Edital ou estudo livre</h3>
+              <p>Use um edital verticalizado ou cadastre suas próprias disciplinas no seu ritmo.</p>
             </div>
-            <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--slate-800);">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)"><polyline points="20 6 9 17 4 12"/></svg>
-              Sábado e domingo configuráveis como repouso programado
+            <div class="hero-benefit-item">
+              <h3>Revisões e desempenho</h3>
+              <p>Agende revisões D+1 a D+360 e acompanhe onde estão seus erros.</p>
             </div>
-            <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--slate-800);">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)"><polyline points="20 6 9 17 4 12"/></svg>
-              Sequência mantida sem a ansiedade de zerar metas em dias de folga
+            <div class="hero-benefit-item">
+              <h3>Timer, TAF e musculação</h3>
+              <p>Conte horas líquidas com sons de foco e acompanhe seus treinos físicos.</p>
             </div>
           </div>
 
-          <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" id="tempo-meta-cta" class="btn btn-primary btn-play" data-play-url="https://play.google.com/store/apps/details?id=com.meuciclo.app">
-            Começar Grátis com meu Ciclo de 15,0h Semanais
-          </a>
+          <div class="hero-cta-row">
+            <a
+              href="https://play.google.com/store/apps/details?id=com.meuciclo.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              Começar 7 dias grátis
+            </a>
+            <div class="hero-price-meta">
+              <strong>7 dias grátis, depois R$ 9,90/mês</strong>
+              <span>Disponível para Android</span>
+            </div>
+          </div>
         </div>
 
-        <!-- Showcase Tempo & Meta: Tela Real v5.0 + Simulador Interativo -->
-        <div style="display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 440px; margin: 0 auto;">
-          <div class="timer-screens-nav" role="tablist" aria-label="Visualização Tempo e Meta" style="margin-bottom: 1rem;">
-            <button type="button" class="timer-screen-tab active" id="btn-tempometa-real" role="tab" aria-selected="true" onclick="switchTempoMetaView('real')">
-              📱 Tela Real do App
-            </button>
-            <button type="button" class="timer-screen-tab" id="btn-tempometa-sim" role="tab" aria-selected="false" onclick="switchTempoMetaView('sim')">
-              🎛️ Simulador Interativo (24h)
-            </button>
+        <div class="split-media">
+          <div class="segmented-tabs" role="tablist" aria-label="Telas reais do aplicativo Meu Ciclo">
+            <button type="button" class="segmented-tab" role="tab" aria-selected="true" data-hero-screen="ciclo">Ciclo</button>
+            <button type="button" class="segmented-tab" role="tab" aria-selected="false" data-hero-screen="tempo">Tempo &amp; Meta</button>
+            <button type="button" class="segmented-tab" role="tab" aria-selected="false" data-hero-screen="edital">Edital</button>
+            <button type="button" class="segmented-tab" role="tab" aria-selected="false" data-hero-screen="timer">Timer</button>
+            <button type="button" class="segmented-tab" role="tab" aria-selected="false" data-hero-screen="desempenho">Desempenho</button>
+            <button type="button" class="segmented-tab" role="tab" aria-selected="false" data-hero-screen="taf">TAF</button>
           </div>
 
-          <div id="tempometa-real-panel" style="display: flex; flex-direction: column; align-items: center; width: 100%;">
-            <div style="width: 100%; max-width: 330px; aspect-ratio: 330 / 696; background: #0A0F1D; border: 8px solid #1E293B; border-radius: 36px; box-shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.1); overflow: hidden; box-sizing: border-box;">
-              <img src="/images/tempo-meta-app-real.png" alt="Tela real de Tempo e Meta no aplicativo Meu Ciclo v5.0 - Gráfico de rotina diária 24h e sliders de horas líquidas" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 28px;" loading="lazy">
+          <figure style="margin: 0; width: 100%;">
+            <button
+              type="button"
+              id="hero-zoom-btn"
+              class="phone-zoom-trigger"
+              aria-label="Ampliar captura de tela do aplicativo"
+              data-zoom-src="/images/ciclo-app-real.png"
+              data-zoom-alt="Captura real da tela de Ciclo de Estudos no aplicativo Meu Ciclo para Android, mostrando a sequência do dia e progresso das disciplinas"
+              data-zoom-caption="Ciclo de Estudos: próxima matéria e progresso do ciclo"
+            >
+              <div class="app-phone-frame">
+                <img
+                  id="hero-preview-img"
+                  src="/images/ciclo-app-real.png"
+                  alt="Captura real da tela de Ciclo de Estudos no aplicativo Meu Ciclo para Android, mostrando a sequência do dia e progresso das disciplinas"
+                  width="310"
+                  height="655"
+                >
+              </div>
+            </button>
+            <figcaption id="hero-preview-caption" class="phone-caption">
+              Ciclo de Estudos: próxima matéria e progresso do ciclo (toque na tela para ampliar)
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         1. TEMPO & META (#tempo-meta)
+         ==================================================================== -->
+    <section id="tempo-meta" class="section">
+      <div class="container split-grid">
+        <div class="split-copy">
+          <div>
+            <span class="section-kicker">1. Tempo &amp; Meta</span>
+            <h2 class="section-title">Defina sua meta real antes de montar o plano</h2>
+          </div>
+
+          <p class="section-lead">
+            Para quem estuda com rotina apertada, o primeiro passo é mapear as 24 horas do dia e descobrir quantas <strong>horas líquidas</strong> — o tempo efetivamente focado nos estudos, descontando pausas e interrupções — realmente cabem na sua semana.
+          </p>
+
+          <div class="info-grid info-grid-2">
+            <div class="info-card">
+              <h3>Rotina diária de 24 horas</h3>
+              <p>Distribua sono, trabalho ou aulas, deslocamento, família, treino e estudo para ver seu saldo diário sem suposições.</p>
+            </div>
+            <div class="info-card">
+              <h3>Meta semanal automática</h3>
+              <p>Escolha em quais dias da semana você estuda e veja na hora sua carga semanal realista para alimentar o ciclo.</p>
             </div>
           </div>
 
-          <!-- Simulador Interativo Real: Interface Oficial v5.0 do App (TempoMetaScreen.kt) -->
-          <div class="sim-phone-wrapper" id="tempometa-sim-panel" style="display: none;">
-            <!-- Top App Bar Oficial -->
-            <div class="sim-phone-topbar">
-              <div style="display: flex; align-items: center; gap: 0.7rem;">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <p style="font-size: 0.88rem; color: var(--text-muted);">
+            Teste ao lado com o simulador de exemplo ou alterne para o print real da tela no aplicativo Android.
+          </p>
+        </div>
+
+        <div class="split-media">
+          <div class="tempo-meta-interactive">
+            <div class="segmented-tabs" role="tablist" aria-label="Modo de visualização de Tempo e Meta">
+              <button type="button" class="segmented-tab" role="tab" aria-selected="true" data-tm-view="simulador">
+                Simulador interativo (Exemplo)
+              </button>
+              <button type="button" class="segmented-tab" role="tab" aria-selected="false" data-tm-view="print">
+                Print real do app
+              </button>
+            </div>
+
+            <div id="tm-panel-simulador" class="sim-phone-wrapper" style="margin-top: 1rem;">
+              <div class="sim-phone-topbar">
                 <div>
-                  <div style="font-weight: 800; font-size: 1rem; line-height: 1.2;">Tempo &amp; Meta</div>
-                  <div style="font-size: 0.72rem; opacity: 0.9;">Horas líquidas e rotina real</div>
+                  <div style="font-size: 0.7rem; opacity: 0.9;">Exemplo · Rotina 24h</div>
+                  <div style="font-size: 0.96rem; font-weight: 800;">Tempo &amp; Meta</div>
                 </div>
-              </div>
-            </div>
-
-            <!-- Folha Branca Arredondada + Pílula Flutuante de Sequência -->
-            <div class="sim-app-sheet">
-              <div class="sim-streak-pill" title="Exemplo de sequência no aplicativo">
-                <div class="sim-streak-icon" aria-hidden="true">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
-                </div>
-                <div style="line-height: 1.15;">
-                  <div style="font-size: 0.78rem; font-weight: 900; color: #0F172A;">14 dias</div>
-                  <div style="font-size: 0.65rem; color: #64748B; font-weight: 600;">Melhor sequência!</div>
-                </div>
+                <button type="button" id="sim-reset-btn" aria-label="Restaurar valores de exemplo" style="background: rgba(255,255,255,0.18); color: #fff; border: 0; border-radius: 6px; padding: 0.3rem 0.55rem; font-size: 0.7rem; font-weight: 700; cursor: pointer;">
+                  Reiniciar
+                </button>
               </div>
 
-              <div class="sim-phone-body">
-                <!-- Card 1: Anel 24h + Legenda + Categorias Editáveis (exatamente como no app) -->
-                <div class="sim-card">
-                  <div class="sim-donut-layout">
-                    <div class="sim-donut-box">
-                      <svg id="sim-donut-svg" viewBox="0 0 120 120" aria-label="Gráfico de anel da rotina diária de 24 horas"></svg>
-                      <div class="sim-donut-center">
-                        <span id="sim-donut-pct" class="sim-donut-pct">98%</span>
-                        <span class="sim-donut-sub">da rotina<br>preenchida</span>
+              <div class="sim-app-sheet">
+                <div class="sim-scroll-area">
+                  <div class="sim-card">
+                    <div class="sim-donut-layout">
+                      <div class="sim-donut-box">
+                        <svg id="sim-donut-svg" viewBox="0 0 120 120" role="img" aria-label="Anel da rotina diária de 24 horas"></svg>
+                        <div class="sim-donut-center">
+                          <span id="sim-donut-pct" class="sim-donut-pct">98%</span>
+                          <span class="sim-donut-sub">de 24h</span>
+                        </div>
+                      </div>
+                      <div class="sim-legend-col">
+                        <div class="sim-rotina-summary-title">Rotina diária</div>
+                        <div id="sim-rotina-filled" class="sim-rotina-filled">23,5h / 24,0h preenchidas</div>
+                        <div id="sim-saldo-text" style="font-size: 0.72rem; font-weight: 700; color: var(--emerald-text);">0,5h livres no dia</div>
+                        <div id="sim-legend-list" class="sim-legend-list"></div>
                       </div>
                     </div>
 
-                    <div class="sim-legend-col">
-                      <div id="sim-legend-list" class="sim-legend-list"></div>
-                      <div class="sim-inner-divider"></div>
-                      <div class="sim-rotina-summary-title">Rotina Diária</div>
-                      <div id="sim-rotina-filled" class="sim-rotina-filled">
-                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                        <span>23,5h / 24h preenchidas</span>
-                      </div>
-                      <div id="sim-saldo-pill" class="sim-saldo-pill">
-                        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                        <span>0,5h livre</span>
-                      </div>
+                    <div id="sim-categories-list" class="sim-categories-list"></div>
+                  </div>
+
+                  <div class="sim-card">
+                    <div class="sim-card-title">Dias de estudo na semana</div>
+                    <div class="sim-days-row" id="sim-days-row" role="group" aria-label="Selecionar dias de estudo">
+                      <button type="button" class="sim-day-btn active" data-day="1" aria-pressed="true">Seg</button>
+                      <button type="button" class="sim-day-btn active" data-day="2" aria-pressed="true">Ter</button>
+                      <button type="button" class="sim-day-btn active" data-day="3" aria-pressed="true">Qua</button>
+                      <button type="button" class="sim-day-btn active" data-day="4" aria-pressed="true">Qui</button>
+                      <button type="button" class="sim-day-btn active" data-day="5" aria-pressed="true">Sex</button>
+                      <button type="button" class="sim-day-btn" data-day="6" aria-pressed="false">Sáb</button>
+                      <button type="button" class="sim-day-btn" data-day="7" aria-pressed="false">Dom</button>
+                    </div>
+
+                    <div class="sim-calc-result-box">
+                      <div style="font-size: 0.7rem; font-weight: 700; color: var(--emerald-text);">Meta semanal calculada (exemplo)</div>
+                      <div class="sim-calc-result-val" id="sim-weekly-display">15,0h líquidas / semana</div>
                     </div>
                   </div>
-
-                  <div class="sim-cat-section-head">
-                    <h4>Categorias editáveis</h4>
-                    <p>Arraste para ajustar &bull; Toque no lápis para editar</p>
-                  </div>
-
-                  <div id="sim-categories-list" class="sim-categories-list"></div>
-
-                  <button type="button" id="sim-btn-add-cat" class="sim-add-cat-btn">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-                    <span>Adicionar categoria</span>
-                  </button>
                 </div>
 
-                <!-- Card 2: Sugestão Dinâmica (idêntica a gerarSugestaoRotina do app) -->
-                <div id="sim-suggestion-card" class="sim-suggestion-card">
-                  <div class="sim-suggestion-icon" aria-hidden="true">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
-                  </div>
-                  <div id="sim-suggestion-text" style="flex: 1;"></div>
-                </div>
-
-                <!-- Card 3: Meta de Estudos Semanal + Real vs Ideal -->
-                <div class="sim-card">
-                  <div class="sim-card-title">Meta de Estudos Semanal</div>
-                  <div class="sim-card-sub">Dias da semana selecionados para estudo</div>
-
-                  <div class="sim-days-row" id="sim-days-row">
-                    <button type="button" class="sim-day-btn active" data-day="1">Seg</button>
-                    <button type="button" class="sim-day-btn active" data-day="2">Ter</button>
-                    <button type="button" class="sim-day-btn active" data-day="3">Qua</button>
-                    <button type="button" class="sim-day-btn active" data-day="4">Qui</button>
-                    <button type="button" class="sim-day-btn active" data-day="5">Sex</button>
-                    <button type="button" class="sim-day-btn" data-day="6">Sáb</button>
-                    <button type="button" class="sim-day-btn" data-day="7">Dom</button>
-                  </div>
-
-                  <div class="sim-calc-result-box">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.5" style="flex-shrink: 0;"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                    <div>
-                      <div style="font-size: 0.7rem; color: #166534; font-weight: 700;">Meta Semanal Calculada</div>
-                      <div class="sim-calc-result-val" id="sim-weekly-display">15,0 horas líquidas / semana</div>
-                    </div>
-                  </div>
-
-                  <div class="sim-real-ideal-row">
-                    <span>Rotina Real vs Ideal:</span>
-                    <span>
-                      <strong id="sim-real-label" style="color: #1565C0;">Real 23,5h</strong>
-                      <span style="margin: 0 5px; color: #CBD5E1;">|</span>
-                      <strong style="color: #059669;">Ideal 22h</strong>
-                    </span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Barra de Ação Inferior Oficial (SALVAR ROTINA) -->
-              <div class="sim-actionbar-wrap">
-                <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" class="sim-phone-actionbar btn-play" data-play-url="https://play.google.com/store/apps/details?id=com.meuciclo.app">
-                  <span>SALVAR ROTINA</span>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
-                </a>
-              </div>
-            </div>
-
-            <!-- Modal Inline de Edição/Criação de Categoria -->
-            <div id="sim-inline-editor" class="sim-inline-editor" aria-hidden="true">
-              <div class="sim-editor-sheet">
-                <div style="display: flex; align-items: center; justify-content: space-between;">
-                  <strong id="sim-editor-title" style="font-size: 0.92rem; color: #0F172A;">Editar categoria</strong>
-                  <button type="button" id="sim-editor-close" style="background: none; border: none; font-size: 1.25rem; color: #64748B; cursor: pointer;">&times;</button>
-                </div>
-                <input type="text" id="sim-editor-name" class="sim-editor-input" maxlength="32" placeholder="Nome da categoria (ex.: Treino / TAF)">
-                <div id="sim-editor-colors" class="sim-color-dots"></div>
-                <div style="display: flex; gap: 0.5rem; justify-content: flex-end; margin-top: 0.25rem;">
-                  <button type="button" id="sim-editor-delete" style="margin-right: auto; background: #FEE2E2; color: #B91C1C; border: none; border-radius: 8px; padding: 0.5rem 0.75rem; font-size: 0.78rem; font-weight: 700; cursor: pointer;">Excluir</button>
-                  <button type="button" id="sim-editor-cancel" style="background: #F1F5F9; color: #475569; border: none; border-radius: 8px; padding: 0.5rem 0.85rem; font-size: 0.78rem; font-weight: 700; cursor: pointer;">Cancelar</button>
-                  <button type="button" id="sim-editor-save" style="background: #1565C0; color: #FFFFFF; border: none; border-radius: 8px; padding: 0.5rem 0.95rem; font-size: 0.78rem; font-weight: 800; cursor: pointer;">Aplicar</button>
+                <div class="sim-actionbar-wrap">
+                  <a
+                    href="https://play.google.com/store/apps/details?id=com.meuciclo.app"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="sim-phone-actionbar"
+                  >
+                    Fazer isso no app
+                  </a>
                 </div>
               </div>
             </div>
-          </div>
 
-          <div style="display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin-top: 1rem; width: 100%;">
-            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Anel de Rotina 24h
-            </span>
-            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Categorias Editáveis
-            </span>
-            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Melhor Sequência
-            </span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       3. ESTUDO LIVRE (ESTUDE NO SEU RITMO SEM DEPENDER DE EDITAL)
-       ======================================================================== -->
-  <section id="estudo-livre" class="feature-section bg-white">
-    <div class="container">
-      <div class="feature-layout reverse">
-        <div class="feature-text-block">
-          <div class="section-tag section-tag-gold">Estudo Livre</div>
-          <h2>Estude no seu ritmo. Sem depender de um edital publicado.</h2>
-          <p>
-            Nem toda preparação nasce de uma folha de edital. Se você está na faculdade, no ensino médio, se preparando para vestibulares ou simplesmente quer estudar disciplinas avulsas, o Estudo Livre oferece autonomia total.
-          </p>
-
-          <div style="display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 2rem;">
-            <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--slate-800);">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)"><polyline points="20 6 9 17 4 12"/></svg>
-              Cadastre qualquer disciplina da faculdade, colégio, residência ou projeto
-            </div>
-            <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--slate-800);">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)"><polyline points="20 6 9 17 4 12"/></svg>
-              Liberdade de estudo sem quebrar a rotação do seu ciclo principal
-            </div>
-            <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--slate-800);">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)"><polyline points="20 6 9 17 4 12"/></svg>
-              Revisões automáticas integradas: cada registro gera seu cronograma
-            </div>
-          </div>
-
-          <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" class="btn btn-primary btn-play" data-play-url="https://play.google.com/store/apps/details?id=com.meuciclo.app">
-            Testar Estudo Livre na Google Play
-          </a>
-        </div>
-
-        <!-- Interface Real do Aplicativo: Estudo Livre em Smartphone -->
-        <div class="estudo-livre-phone-container" style="display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 420px; margin: 0 auto;">
-          <div class="estudo-livre-phone-mockup" style="width: 100%; max-width: 330px; background: #0A0F1D; border: 8px solid #1E293B; border-radius: 36px; box-shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.1); overflow: hidden; position: relative;">
-            
-            <!-- Imagem Real da Tela do App -->
-            <img src="/images/estudo-livre-real.png" alt="Tela real do modo Estudo Livre integrado ao Ciclo de Estudos no aplicativo Meu Ciclo v5.0" style="width: 100%; height: auto; display: block; object-fit: cover; border-radius: 28px;" loading="lazy">
-          </div>
-
-          <!-- Legenda de Destaques Comerciais da Tela -->
-          <div style="display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin-top: 1rem; width: 100%;">
-            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Integrado ao Ciclo
-            </span>
-            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Ofensiva &amp; Moedas
-            </span>
-            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Histórico de Registro
-            </span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       4. EDITAL VERTICALIZADO (MARQUE O QUE CAI, ACOMPANHE O QUE FALTA)
-       ======================================================================== -->
-  <section id="edital" class="feature-section">
-    <div class="container">
-      <div class="feature-layout">
-        <div class="feature-text-block">
-          <div class="section-tag">Edital Verticalizado</div>
-          <h2>Marque o que cai. Acompanhe o que falta.</h2>
-          <p>
-            Tópicos, busca instantânea, estudados e restantes. A ordem do dia não precisa ser a do edital. Você pesquisa qualquer termo com agilidade e acompanha exatamente as pendências de cada matéria.
-          </p>
-
-          <div style="display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 2rem;">
-            <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--slate-800);">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)"><polyline points="20 6 9 17 4 12"/></svg>
-              Busca instantânea por assunto, lei ou palavra-chave
-            </div>
-            <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--slate-800);">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)"><polyline points="20 6 9 17 4 12"/></svg>
-              Filtros: Todos, Não estudados, Concluídos e Revisados
-            </div>
-            <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--slate-800);">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)"><polyline points="20 6 9 17 4 12"/></svg>
-              Flexibilidade total: estude na ordem que preferir
-            </div>
-          </div>
-
-          <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" class="btn btn-primary btn-play" data-play-url="https://play.google.com/store/apps/details?id=com.meuciclo.app">
-            Baixar na Google Play e Testar Grátis
-          </a>
-        </div>
-
-        <!-- Interface Real do Aplicativo: Edital Verticalizado (Print Real v5.0) -->
-        <div style="display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 420px; margin: 0 auto;">
-          <div style="width: 100%; max-width: 330px; background: #0A0F1D; border: 8px solid #1E293B; border-radius: 36px; box-shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.1); overflow: hidden;">
-            <img src="/images/edital-app-real.png" alt="Tela real do Edital Verticalizado no aplicativo Meu Ciclo v5.0 - Panorama de tópicos concluídos, busca e progresso por matéria" style="width: 100%; height: auto; display: block; border-radius: 28px;" loading="lazy">
-          </div>
-
-          <div style="display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin-top: 1rem; width: 100%;">
-            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Panorama do Edital
-            </span>
-            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Busca &amp; Filtros
-            </span>
-            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Avanço por Matéria
-            </span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       5. CICLO DE ESTUDOS (TRÊS MODOS COM O NOME DA TELA)
-       ======================================================================== -->
-  <section id="ciclo" class="feature-section bg-white">
-    <div class="container">
-      <div class="feature-layout">
-        <div class="feature-text-block">
-          <div class="section-tag section-tag-gold">Ciclo de Estudos</div>
-          <h2>Três modos de estudo: Edital, Trilha ou Estudo Livre. O controle da sessão é seu.</h2>
-          <p>
-            Na tela do Ciclo, você alterna entre três maneiras comprovadas de estudar, adequadas ao seu momento de preparação:
-          </p>
-
-          <div style="display: flex; flex-direction: column; gap: 0.85rem; margin-bottom: 2rem;">
-            <div style="background: var(--slate-50); border: 1px solid var(--border-subtle); border-left: 4px solid var(--blue-accent); padding: 0.85rem 1.15rem; border-radius: var(--radius-md);">
-              <strong style="color: var(--brand-navy-950); display: block; margin-bottom: 0.2rem;">"Pelo Edital"</strong>
-              <span style="color: var(--slate-600); font-size: 0.92rem;">A matéria da vez segue a árvore e estrutura oficial da banca organizadora.</span>
-            </div>
-
-            <div style="background: var(--slate-50); border: 1px solid var(--border-subtle); border-left: 4px solid var(--gold-primary); padding: 0.85rem 1.15rem; border-radius: var(--radius-md);">
-              <strong style="color: var(--brand-navy-950); display: block; margin-bottom: 0.2rem;">"Pela Trilha"</strong>
-              <span style="color: var(--slate-600); font-size: 0.92rem;">Você estuda na ordem didática do cursinho (PDFs e videoaulas). O app aponta a matéria, você abre o material, liga o timer e registra.</span>
-            </div>
-
-            <div style="background: var(--slate-50); border: 1px solid var(--border-subtle); border-left: 4px solid var(--emerald-500); padding: 0.85rem 1.15rem; border-radius: var(--radius-md);">
-              <strong style="color: var(--brand-navy-950); display: block; margin-bottom: 0.2rem;">"Estudo Livre"</strong>
-              <span style="color: var(--slate-600); font-size: 0.92rem;">Cadastre e estude qualquer disciplina da faculdade, colégio ou tópicos livres, com revisões agendadas automaticamente em torno de cada registro.</span>
-            </div>
-          </div>
-
-          <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" class="btn btn-primary btn-play" data-play-url="https://play.google.com/store/apps/details?id=com.meuciclo.app">
-            Começar 7 Dias Grátis na Google Play
-          </a>
-        </div>
-
-        <!-- Captura Real da Tela: Ciclo de Estudos v5.0 -->
-        <div style="display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 420px; margin: 0 auto;">
-          <div style="width: 100%; max-width: 330px; background: #0A0F1D; border: 8px solid #1E293B; border-radius: 36px; box-shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.1); overflow: hidden;">
-            <img src="/images/ciclo-app-real.png" alt="Tela real do Ciclo de Estudos no aplicativo Meu Ciclo v5.0 - Modos Edital, Trilha e Livre, sequência do dia e ofensiva" style="width: 100%; height: auto; display: block; border-radius: 28px;" loading="lazy">
-          </div>
-
-          <div style="display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin-top: 1rem; width: 100%;">
-            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Edital, Trilha e Livre
-            </span>
-            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Sequência do Dia
-            </span>
-            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Ofensiva &amp; Progresso
-            </span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       6. REVISÕES (REPETIÇÃO ESPAÇADA CIENTÍFICA & CICLOS FLEXÍVEIS)
-       ======================================================================== -->
-  <section id="revisoes" class="feature-section">
-    <div class="container">
-      <div class="feature-layout reverse">
-        <div class="feature-text-block">
-          <div class="section-tag">Revisões &bull; Repetição Espaçada</div>
-          <h2>A repetição espaçada nasce do registro. Sem cronogramas engessados.</h2>
-          <p>
-            Você não perde horas cadastrando cronogramas fixos antes de estudar. Ao concluir sua sessão líquida e registrar o avanço, o ciclo agenda automaticamente os intervalos espaçados ideais para vencer a curva do esquecimento.
-          </p>
-
-          <div style="display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 2rem;">
-            <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--slate-800);">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)"><polyline points="20 6 9 17 4 12"/></svg>
-              Sugestão inteligente com base na data da prova para chegar no ápice da retenção
-            </div>
-            <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--slate-800);">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)"><polyline points="20 6 9 17 4 12"/></svg>
-              Liberdade total: ciclos científicos de 24h, 7d, 15d, 30d, 60d, 120d, 240d e 360d
-            </div>
-            <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--slate-800);">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)"><polyline points="20 6 9 17 4 12"/></svg>
-              Ações diretas &ldquo;Timer&rdquo; e &ldquo;Registrar&rdquo; em cada cartão para manter o ritmo sem engessamento
-            </div>
-          </div>
-
-          <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" class="btn btn-primary btn-play" data-play-url="https://play.google.com/store/apps/details?id=com.meuciclo.app">
-            Testar 7 Dias Grátis na Google Play
-          </a>
-        </div>
-
-        <!-- Apresentação Comercial Oficial: Print Real de Revisões v5.0 -->
-        <div class="revisoes-phone-container" style="display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 420px; margin: 0 auto;">
-          <div class="revisoes-phone-mockup" style="width: 100%; max-width: 330px; background: #0A0F1D; border: 8px solid #1E293B; border-radius: 36px; box-shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.1); overflow: hidden;">
-            <img src="/images/revisoes-app-real.png" alt="Tela real de Revisões Espaçadas no aplicativo Meu Ciclo v5.0 - Painel Para Hoje, Atrasadas, Futuras e Concluídas com botões Timer e Registrar" style="width: 100%; height: auto; display: block; border-radius: 28px;" loading="lazy">
-          </div>
-
-          <!-- Legenda de Destaques Comerciais da Tela -->
-          <div style="display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin-top: 1rem; width: 100%;">
-            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Intervalos de D+1 a D+360
-            </span>
-            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Painel Hoje &amp; Atrasadas
-            </span>
-            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Timer &amp; Registro em 1 Toque
-            </span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       7. TREINO (MUSCULAÇÃO, ACADEMIA & ÍNDICES OFICIAIS DO TAF)
-       ======================================================================== -->
-  <section id="treino" class="feature-section bg-white">
-    <div class="container">
-      <div class="feature-layout reverse">
-        <div class="feature-text-block">
-          <div class="section-tag section-tag-taf">Treino &bull; Musculação &amp; TAF</div>
-          <h2>Do TAF eliminatório à ficha de academia. Sua saúde física no mesmo aplicativo.</h2>
-          <p>
-            Sustentar horas diárias de estudo exige preparo físico. Seja para bater o índice oficial de um concurso policial ou para manter a rotina de musculação que previne o cansaço mental, o Meu Ciclo centraliza seus treinos sem a necessidade de apps extras de academia.
-          </p>
-
-          <div style="display: flex; flex-direction: column; gap: 0.85rem; margin: 1.5rem 0 2rem 0;">
-            <div style="display: flex; align-items: flex-start; gap: 0.6rem; color: var(--slate-800); line-height: 1.45;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--accent-taf)" style="flex-shrink: 0; margin-top: 2px;"><polyline points="20 6 9 17 4 12"/></svg>
-              <div><strong>Edital &amp; Metas do TAF:</strong> acompanhe os índices oficiais de cada prova física (Barra, Shuttle Run, Salto, Abdominal e Corrida) com barras de corte e status em tempo real.</div>
-            </div>
-            <div style="display: flex; align-items: flex-start; gap: 0.6rem; color: var(--slate-800); line-height: 1.45;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--accent-taf)" style="flex-shrink: 0; margin-top: 2px;"><polyline points="20 6 9 17 4 12"/></svg>
-              <div><strong>Fichas de Treino Completas (A a E):</strong> monte divisões com exercícios, séries, repetições, cargas, ritmo e cronômetro de descanso regressivo integrado.</div>
-            </div>
-            <div style="display: flex; align-items: flex-start; gap: 0.6rem; color: var(--slate-800); line-height: 1.45;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--accent-taf)" style="flex-shrink: 0; margin-top: 2px;"><polyline points="20 6 9 17 4 12"/></svg>
-              <div><strong>Mapa de Progresso &amp; Constância:</strong> visualize seu histórico completo e o mapa de frequência anual para manter o corpo e a mente afiados até a aprovação.</div>
-            </div>
-          </div>
-
-          <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" class="btn btn-primary btn-play" data-play-url="https://play.google.com/store/apps/details?id=com.meuciclo.app">
-            Testar Treino &amp; TAF na Google Play
-          </a>
-        </div>
-
-        <!-- Apresentação Oficial: Telas Reais de TAF & Ficha de Musculação (v5.0) -->
-        <div class="questoes-simulados-showcase">
-          <div class="questoes-tabs-nav" role="tablist" aria-label="Telas de Treino e TAF">
-            <button type="button" class="questoes-tab-pill questoes-desktop-both active" id="tab-treino-both" onclick="switchTreinoTab('both')">
-              ⚡ Ver Ambas Lado a Lado
-            </button>
-            <button type="button" class="questoes-tab-pill" id="tab-treino-taf" onclick="switchTreinoTab('taf')">
-              🏅 Edital &amp; Metas TAF
-            </button>
-            <button type="button" class="questoes-tab-pill" id="tab-treino-ficha" onclick="switchTreinoTab('ficha')">
-              🏋️ Ficha de Treino
-            </button>
-          </div>
-
-          <div class="questoes-phones-grid">
-            <!-- Telefone 1: Edital & Metas TAF -->
-            <div class="questoes-phone-col" id="col-phone-taf">
-              <div class="questoes-phone-mockup">
-                <img src="/images/taf-app-real.png" alt="Tela real de Edital e Metas do TAF no aplicativo Meu Ciclo v5.0 - Índices oficiais da Polícia Federal" loading="lazy">
-              </div>
-              <div class="questoes-phone-badge">
-                <span>✓</span> Edital &amp; Índices TAF
-              </div>
-            </div>
-
-            <!-- Telefone 2: Ficha de Treino A a E -->
-            <div class="questoes-phone-col" id="col-phone-ficha">
-              <div class="questoes-phone-mockup">
-                <img src="/images/treino-ficha-app-real.png" alt="Tela real da Ficha de Treino A a E no aplicativo Meu Ciclo v5.0 - Séries, cargas e repetições" loading="lazy">
-              </div>
-              <div class="questoes-phone-badge">
-                <span>✓</span> Ficha de Treino A a E
-              </div>
+            <div id="tm-panel-print" hidden style="margin-top: 1rem; width: 100%;">
+              <figure style="margin: 0;">
+                <button
+                  type="button"
+                  class="phone-zoom-trigger"
+                  aria-label="Ampliar tela real de Tempo e Meta"
+                  data-zoom-src="/images/tempo-meta-app-real.png"
+                  data-zoom-alt="Captura real da tela de Tempo e Meta no aplicativo Meu Ciclo para Android, exibindo o gráfico da rotina diária de 24 horas e ajustes de horas líquidas"
+                  data-zoom-caption="Tela real de Tempo & Meta com gráfico de 24h e meta semanal"
+                >
+                  <div class="app-phone-frame">
+                    <img
+                      src="/images/tempo-meta-app-real.png"
+                      alt="Captura real da tela de Tempo e Meta no aplicativo Meu Ciclo para Android, exibindo o gráfico da rotina diária de 24 horas e ajustes de horas líquidas"
+                      loading="lazy"
+                    >
+                  </div>
+                </button>
+                <figcaption class="phone-caption">
+                  Tela real de Tempo &amp; Meta com gráfico de 24h e meta semanal
+                </figcaption>
+              </figure>
             </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ========================================================================
-       8. TIMER & FOCO (POMODORO, REGRA 52/17 & 3 SONS NEURAIS ANTI-DISTRAÇÃO)
-       ======================================================================== -->
-  <section id="timer" class="feature-section">
-    <div class="container">
-      <div class="feature-layout">
-        <div class="feature-text-block">
-          <div class="section-tag section-tag-gold">Timer &bull; Foco &amp; Contagem Líquida</div>
-          <h2>Timer de Alta Performance com Sons Neurais. Foco total sem sair do app.</h2>
-          <p>
-            Esqueça a tentação de abrir o Spotify ou YouTube para buscar músicas de estudo e acabar se perdendo em notificações e recomendações. O Meu Ciclo integra os métodos de foco mais conceituados e sons nativos anti-distração.
-          </p>
-
-          <div style="display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 2rem;">
-            <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--slate-800);">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)"><polyline points="20 6 9 17 4 12"/></svg>
-              Técnica Pomodoro (25/5): blocos ágeis de 25 min com 5 min de pausa para vencer a procrastinação
-            </div>
-            <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--slate-800);">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)"><polyline points="20 6 9 17 4 12"/></svg>
-              Regra Moderna 52/17: método de produtividade popularizado por estudos de foco (52 min de imersão e 17 min de descanso)
-            </div>
-            <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--slate-800);">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)"><polyline points="20 6 9 17 4 12"/></svg>
-              Cronômetro Progressivo e Regressivo com contagem rigorosa de horas líquidas
-            </div>
-            <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--slate-800);">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)"><polyline points="20 6 9 17 4 12"/></svg>
-              3 Sons Neurais Nativos: Frequência Binaural (40 Hz), Ruído Branco e Ruído Marrom
-            </div>
+    <!-- ====================================================================
+         2. EDITAL (#edital)
+         ==================================================================== -->
+    <section id="edital" class="section section-alt">
+      <div class="container split-grid split-reverse">
+        <div class="split-copy">
+          <div>
+            <span class="section-kicker">2. Edital verticalizado</span>
+            <h2 class="section-title">Acompanhe cada disciplina e tópico sem perder o controle</h2>
           </div>
 
-          <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" class="btn btn-primary btn-play" data-play-url="https://play.google.com/store/apps/details?id=com.meuciclo.app">
-            Experimentar Grátis na Google Play
-          </a>
+          <p class="section-lead">
+            Importe um edital verticalizado do catálogo ou edite os tópicos conforme a sua prova, vestibular ou ementa da faculdade. Filtre abaixo por área para consultar os 25 editais disponíveis no site.
+          </p>
 
-          <div style="margin-top: 0.85rem;">
-            <a href="#planos" style="font-size: 0.82rem; font-weight: 700; color: var(--slate-500); text-decoration: underline; text-underline-offset: 3px; display: inline-flex; align-items: center; gap: 0.35rem; transition: color 0.2s ease;">
-              <span>Ver plano mensal (R$ 9,90/mês com 7 dias grátis)</span>
-              <span>&darr;</span>
+          <div class="filter-row" role="group" aria-label="Filtrar editais por área">
+            <button type="button" class="filter-btn" data-edital-filter="todos" aria-pressed="true">Todos (25)</button>
+            <button type="button" class="filter-btn" data-edital-filter="policial" aria-pressed="false">Policial</button>
+            <button type="button" class="filter-btn" data-edital-filter="fiscal" aria-pressed="false">Fiscal &amp; Controle</button>
+            <button type="button" class="filter-btn" data-edital-filter="tribunais" aria-pressed="false">Tribunais</button>
+            <button type="button" class="filter-btn" data-edital-filter="bancaria" aria-pressed="false">Bancária</button>
+            <button type="button" class="filter-btn" data-edital-filter="administrativa" aria-pressed="false">Administrativa</button>
+          </div>
+
+          <div class="editais-list-grid">
+            <a href="/editais/policia-federal-agente" class="edital-mini-card" data-edital-area="policial">
+              <span class="edital-mini-title">Polícia Federal — Agente</span>
+              <span class="edital-mini-meta">Catálogo Meu Ciclo · Revisado em 29/12/2026</span>
+            </a>
+            <a href="/editais/policia-federal-escrivao" class="edital-mini-card" data-edital-area="policial">
+              <span class="edital-mini-title">Polícia Federal — Escrivão</span>
+              <span class="edital-mini-meta">Catálogo Meu Ciclo · Revisado em 29/12/2026</span>
+            </a>
+            <a href="/editais/policia-federal-administrativo" class="edital-mini-card" data-edital-area="administrativa">
+              <span class="edital-mini-title">Polícia Federal — Agente Administrativo</span>
+              <span class="edital-mini-meta">Catálogo Meu Ciclo · Revisado em 29/12/2026</span>
+            </a>
+            <a href="/editais/prf-policial-rodoviario-federal" class="edital-mini-card" data-edital-area="policial">
+              <span class="edital-mini-title">PRF — Policial Rodoviário Federal</span>
+              <span class="edital-mini-meta">Catálogo Meu Ciclo · Revisado em 29/12/2026</span>
+            </a>
+            <a href="/editais/policia-penal-federal" class="edital-mini-card" data-edital-area="policial">
+              <span class="edital-mini-title">Polícia Penal Federal (SENAPPEN)</span>
+              <span class="edital-mini-meta">Cebraspe · 2020 · Revisado em 29/12/2026</span>
+            </a>
+            <a href="/editais/pc-df-agente" class="edital-mini-card" data-edital-area="policial">
+              <span class="edital-mini-title">PC-DF — Agente de Polícia</span>
+              <span class="edital-mini-meta">Catálogo Meu Ciclo · Revisado em 29/12/2026</span>
+            </a>
+            <a href="/editais/pc-sp-investigador" class="edital-mini-card" data-edital-area="policial">
+              <span class="edital-mini-title">PC-SP — Investigador de Polícia</span>
+              <span class="edital-mini-meta">Fundação VUNESP · 2023 · Revisado em 29/12/2026</span>
+            </a>
+            <a href="/editais/pc-mg-investigador" class="edital-mini-card" data-edital-area="policial">
+              <span class="edital-mini-title">PC-MG — Investigador de Polícia</span>
+              <span class="edital-mini-meta">Catálogo Meu Ciclo · Revisado em 29/12/2026</span>
+            </a>
+            <a href="/editais/pm-mg-soldado" class="edital-mini-card" data-edital-area="policial">
+              <span class="edital-mini-title">PM-MG — Soldado</span>
+              <span class="edital-mini-meta">CRS PMMG · 2024 · Revisado em 29/12/2026</span>
+            </a>
+            <a href="/editais/pm-sp-soldado" class="edital-mini-card" data-edital-area="policial">
+              <span class="edital-mini-title">PM-SP — Aluno-Soldado</span>
+              <span class="edital-mini-meta">Catálogo Meu Ciclo · Revisado em 29/12/2026</span>
+            </a>
+            <a href="/editais/receita-federal-auditor-fiscal" class="edital-mini-card" data-edital-area="fiscal">
+              <span class="edital-mini-title">Receita Federal — Auditor-Fiscal</span>
+              <span class="edital-mini-meta">Catálogo Meu Ciclo · Revisado em 29/12/2026</span>
+            </a>
+            <a href="/editais/receita-federal-analista-tributario" class="edital-mini-card" data-edital-area="fiscal">
+              <span class="edital-mini-title">Receita Federal — Analista-Tributário</span>
+              <span class="edital-mini-meta">FGV · 2022 · Revisado em 29/12/2026</span>
+            </a>
+            <a href="/editais/sefaz-mg-auditor-fiscal" class="edital-mini-card" data-edital-area="fiscal">
+              <span class="edital-mini-title">SEFAZ-MG — Auditor Fiscal</span>
+              <span class="edital-mini-meta">Catálogo Meu Ciclo · Revisado em 29/12/2026</span>
+            </a>
+            <a href="/editais/sefaz-sp-auditor-fiscal" class="edital-mini-card" data-edital-area="fiscal">
+              <span class="edital-mini-title">SEFAZ-SP — Auditor Fiscal</span>
+              <span class="edital-mini-meta">Catálogo Meu Ciclo · Revisado em 29/12/2026</span>
+            </a>
+            <a href="/editais/tcu-auditor-controle-externo" class="edital-mini-card" data-edital-area="fiscal">
+              <span class="edital-mini-title">TCU — Auditor de Controle Externo</span>
+              <span class="edital-mini-meta">Catálogo Meu Ciclo · Revisado em 29/12/2026</span>
+            </a>
+            <a href="/editais/cgu-auditor-federal" class="edital-mini-card" data-edital-area="fiscal">
+              <span class="edital-mini-title">CGU — Auditor Federal</span>
+              <span class="edital-mini-meta">Catálogo Meu Ciclo · Revisado em 29/12/2026</span>
+            </a>
+            <a href="/editais/tj-sp-escrevente" class="edital-mini-card" data-edital-area="tribunais">
+              <span class="edital-mini-title">TJ-SP — Escrevente Técnico Judiciário</span>
+              <span class="edital-mini-meta">Edital · 2025 · Revisado em 29/12/2026</span>
+            </a>
+            <a href="/editais/tj-mg-oficial-judiciario" class="edital-mini-card" data-edital-area="tribunais">
+              <span class="edital-mini-title">TJ-MG — Oficial Judiciário</span>
+              <span class="edital-mini-meta">IBFC · 2022 · Revisado em 29/12/2026</span>
+            </a>
+            <a href="/editais/mpu-tecnico-administrativo" class="edital-mini-card" data-edital-area="tribunais">
+              <span class="edital-mini-title">MPU — Técnico / Administração</span>
+              <span class="edital-mini-meta">Catálogo Meu Ciclo · Revisado em 29/12/2026</span>
+            </a>
+            <a href="/editais/banco-do-brasil-escriturario" class="edital-mini-card" data-edital-area="bancaria">
+              <span class="edital-mini-title">Banco do Brasil — Escriturário</span>
+              <span class="edital-mini-meta">Catálogo Meu Ciclo · Revisado em 29/12/2026</span>
+            </a>
+            <a href="/editais/caixa-economica-tecnico-bancario" class="edital-mini-card" data-edital-area="bancaria">
+              <span class="edital-mini-title">Caixa Econômica — Técnico Bancário</span>
+              <span class="edital-mini-meta">Catálogo Meu Ciclo · Revisado em 29/12/2026</span>
+            </a>
+            <a href="/editais/bacen-analista" class="edital-mini-card" data-edital-area="bancaria">
+              <span class="edital-mini-title">Banco Central — Analista</span>
+              <span class="edital-mini-meta">Catálogo Meu Ciclo · Revisado em 29/12/2026</span>
+            </a>
+            <a href="/editais/inss-tecnico-seguro-social" class="edital-mini-card" data-edital-area="administrativa">
+              <span class="edital-mini-title">INSS — Técnico do Seguro Social</span>
+              <span class="edital-mini-meta">Catálogo Meu Ciclo · Revisado em 29/12/2026</span>
+            </a>
+            <a href="/editais/correios-agente-correios" class="edital-mini-card" data-edital-area="administrativa">
+              <span class="edital-mini-title">Correios — Agente de Correios</span>
+              <span class="edital-mini-meta">IBFC · 2024 · Revisado em 29/12/2026</span>
+            </a>
+            <a href="/editais/ibge-tecnico-informacoes" class="edital-mini-card" data-edital-area="administrativa">
+              <span class="edital-mini-title">IBGE — Técnico em Informações</span>
+              <span class="edital-mini-meta">Cesgranrio · 2024 · Revisado em 29/12/2026</span>
             </a>
           </div>
 
-          <div style="margin-top: 0.85rem; display: flex; align-items: center; gap: 0.5rem; font-size: 0.82rem; color: var(--slate-600);">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1976D2" stroke-width="2.5"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
-            <span>Teste os 3 sons neurais de 4 segundos direto no smartphone interativo ao lado.</span>
+          <a href="/editais" class="inline-link">Ver todos os 25 editais verticalizados &rarr;</a>
+        </div>
+
+        <div class="split-media">
+          <figure style="margin: 0; width: 100%;">
+            <button
+              type="button"
+              class="phone-zoom-trigger"
+              aria-label="Ampliar tela real de Edital Verticalizado"
+              data-zoom-src="/images/edital-app-real.png"
+              data-zoom-alt="Captura real da tela de Edital Verticalizado no aplicativo Meu Ciclo para Android, mostrando disciplinas e marcação de tópicos estudados"
+              data-zoom-caption="Edital Verticalizado: progresso por disciplina e tópico"
+            >
+              <div class="app-phone-frame">
+                <img
+                  src="/images/edital-app-real.png"
+                  alt="Captura real da tela de Edital Verticalizado no aplicativo Meu Ciclo para Android, mostrando disciplinas e marcação de tópicos estudados"
+                  loading="lazy"
+                >
+              </div>
+            </button>
+            <figcaption class="phone-caption">Tela real do Edital Verticalizado no Android</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. CICLO COM ESTUDO LIVRE UNIFICADO (#ciclo + #estudo-livre)
+         ==================================================================== -->
+    <section id="ciclo" class="section">
+      <span id="estudo-livre" aria-hidden="true"></span>
+      <div class="container split-grid">
+        <div class="split-copy">
+          <div>
+            <span class="section-kicker">3. Ciclo e Estudo livre</span>
+            <h2 class="section-title">Organize seus estudos em sequência contínua, sem cronogramas engessados</h2>
+          </div>
+
+          <p class="section-lead">
+            Se surgir um imprevisto no trabalho, na faculdade ou em casa, seu plano não quebra. Você simplesmente retoma da próxima matéria da fila — tanto para um edital completo quanto para matérias cadastradas livremente.
+          </p>
+
+          <div class="segmented-tabs" role="tablist" aria-label="Modos de ciclo de estudos">
+            <button
+              type="button"
+              class="segmented-tab"
+              role="tab"
+              aria-selected="true"
+              data-ciclo-tab="edital"
+              data-img-target="ciclo-screen-img"
+              data-img-src="/images/ciclo-app-real.png"
+              data-img-alt="Captura real da tela de Ciclo por edital no aplicativo Meu Ciclo para Android, mostrando a sequência de matérias do dia"
+              data-img-caption="Ciclo por edital: sequência ordenada com base no peso das matérias"
+            >
+              Ciclo por edital
+            </button>
+            <button
+              type="button"
+              class="segmented-tab"
+              role="tab"
+              aria-selected="false"
+              data-ciclo-tab="livre"
+              data-img-target="ciclo-screen-img"
+              data-img-src="/images/estudo-livre-real.png"
+              data-img-alt="Captura real da tela de Estudo Livre no aplicativo Meu Ciclo para Android, para cadastrar matérias próprias e metas personalizadas"
+              data-img-caption="Estudo livre: crie disciplinas próprias para ENEM, faculdade, residência ou certificações"
+            >
+              Estudo livre
+            </button>
+          </div>
+
+          <div id="ciclo-panel-edital" class="info-card">
+            <h3>Ciclo por edital</h3>
+            <p>
+              As disciplinas do seu edital entram em rodízio contínuo conforme sua carga horária semanal. Ao concluir um bloco, o aplicativo avança automaticamente para a próxima matéria e registra o progresso.
+            </p>
+          </div>
+
+          <div id="ciclo-panel-livre" class="info-card" hidden>
+            <h3>Estudo livre</h3>
+            <p>
+              Não precisa seguir um edital pronto. Cadastre suas próprias matérias, defina pesos e tempo de cada sessão e mantenha o mesmo controle de revisões, questões e horas líquidas para qualquer prova ou curso.
+            </p>
+          </div>
+
+          <details class="clean-details">
+            <summary>
+              <span>Quem usa o Meu Ciclo na prática (todos os perfis atendidos)</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="clean-details-body">
+              <ul class="profiles-list">
+                <li>Concursos públicos (federais, estaduais e municipais)</li>
+                <li>ENEM, Fuvest, PISM e vestibulares</li>
+                <li>Graduação, pós-graduação e faculdade</li>
+                <li>Residência médica e multiprofissional</li>
+                <li>Certificações financeiras e de tecnologia</li>
+                <li>Estudo livre (idiomas, leitura técnica e projetos)</li>
+                <li>Preparação física para TAF</li>
+                <li>Rotina de musculação (fichas A–E)</li>
+              </ul>
+            </div>
+          </details>
+
+          <a href="/ciclo" class="inline-link">Explorar guias de ciclo de estudos (ENEM, Fuvest, 2h e 4h/dia) &rarr;</a>
+        </div>
+
+        <div class="split-media">
+          <figure style="margin: 0; width: 100%;">
+            <button
+              type="button"
+              id="ciclo-screen-img-zoom"
+              class="phone-zoom-trigger"
+              aria-label="Ampliar captura de tela do Ciclo de Estudos"
+              data-zoom-src="/images/ciclo-app-real.png"
+              data-zoom-alt="Captura real da tela de Ciclo por edital no aplicativo Meu Ciclo para Android, mostrando a sequência de matérias do dia"
+              data-zoom-caption="Ciclo por edital: sequência ordenada com base no peso das matérias"
+            >
+              <div class="app-phone-frame">
+                <img
+                  id="ciclo-screen-img"
+                  src="/images/ciclo-app-real.png"
+                  alt="Captura real da tela de Ciclo por edital no aplicativo Meu Ciclo para Android, mostrando a sequência de matérias do dia"
+                  loading="lazy"
+                >
+              </div>
+            </button>
+            <figcaption id="ciclo-screen-img-caption" class="phone-caption">
+              Ciclo por edital: sequência ordenada com base no peso das matérias
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. REVISÕES (#revisoes)
+         ==================================================================== -->
+    <section id="revisoes" class="section section-alt">
+      <div class="container split-grid split-reverse">
+        <div class="split-copy">
+          <div>
+            <span class="section-kicker">4. Revisões espaçadas</span>
+            <h2 class="section-title">Revisões programadas automaticamente após cada sessão</h2>
+          </div>
+
+          <p class="section-lead">
+            Quando você conclui um assunto, o Meu Ciclo agenda suas revisões futuras sem você precisar montar planilhas manuais. O que está atrasado, agendado para hoje ou programado para os próximos dias aparece separado por prioridade.
+          </p>
+
+          <div>
+            <div style="font-size: 0.82rem; font-weight: 700; color: var(--text-heading); margin-bottom: 0.45rem;">
+              Padrão ativo no aplicativo (você pode ajustar):
+            </div>
+            <div class="intervals-row">
+              <span class="interval-chip interval-chip-default">D+1</span>
+              <span class="interval-chip interval-chip-default">D+7</span>
+              <span class="interval-chip interval-chip-default">D+15</span>
+              <span class="interval-chip interval-chip-default">D+30</span>
+              <span class="interval-chip">D+60 (opcional)</span>
+              <span class="interval-chip">D+120 (opcional)</span>
+              <span class="interval-chip">D+240 (opcional)</span>
+              <span class="interval-chip">D+360 (opcional)</span>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <h3>Integração com o histórico</h3>
+            <p>Ao concluir uma revisão D+1, D+7 ou D+30, você pode registrar o tempo estudado e a bateria de questões feita durante a revisão no mesmo fluxo.</p>
           </div>
         </div>
 
-        <!-- Interface Real do Aplicativo: Timer v5.0 + Player Interativo de Sons Neurais -->
-        <div class="timer-phone-wrapper">
-          <!-- Seletor de Telas do Mockup -->
-          <div class="timer-screens-nav" role="tablist" aria-label="Telas do Timer">
-            <button type="button" class="timer-screen-tab active" id="btn-timer-real" role="tab" aria-selected="true">
-              📱 Tela Real do App
+        <div class="split-media">
+          <figure style="margin: 0; width: 100%;">
+            <button
+              type="button"
+              class="phone-zoom-trigger"
+              aria-label="Ampliar tela real de Revisões Espaçadas"
+              data-zoom-src="/images/revisoes-app-real.png"
+              data-zoom-alt="Captura real da tela de Revisões no aplicativo Meu Ciclo para Android, mostrando revisões D+1, D+7, D+15 e D+30 organizadas por status"
+              data-zoom-caption="Tela real de Revisões: pendentes, atrasadas e concluídas"
+            >
+              <div class="app-phone-frame">
+                <img
+                  src="/images/revisoes-app-real.png"
+                  alt="Captura real da tela de Revisões no aplicativo Meu Ciclo para Android, mostrando revisões D+1, D+7, D+15 e D+30 organizadas por status"
+                  loading="lazy"
+                >
+              </div>
             </button>
-            <button type="button" class="timer-screen-tab" id="btn-timer-screen2" role="tab" aria-selected="false" aria-controls="accordion-som">
-              🎧 Ouvir 3 Sons Neurais
-            </button>
-            <button type="button" class="timer-screen-tab" id="btn-timer-screen1" role="tab" aria-selected="false" aria-controls="accordion-metodo">
-              📖 Testar Métodos
-            </button>
+            <figcaption class="phone-caption">Tela real de Revisões no Android</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. TIMER (#timer)
+         ==================================================================== -->
+    <section id="timer" class="section">
+      <div class="container split-grid">
+        <div class="split-copy">
+          <div>
+            <span class="section-kicker">5. Timer e Sons de foco</span>
+            <h2 class="section-title">Cronometre suas horas líquidas e ouça sons gerados no próprio app</h2>
           </div>
 
-          <!-- Print Real do Timer v5.0 -->
-          <div id="timer-real-panel" style="width: 100%; max-width: 330px; aspect-ratio: 330 / 696; margin: 0 auto; background: #0A0F1D; border: 8px solid #1E293B; border-radius: 36px; box-shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.1); overflow: hidden; box-sizing: border-box;">
-            <img src="/images/timer-app-real.png" alt="Tela real do Timer de Foco no aplicativo Meu Ciclo v5.0 - Regra 52/17, Modo Foco e 40 Hz binaural" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 28px;" loading="lazy">
-          </div>
+          <p class="section-lead">
+            Escolha entre Pomodoro (25/5), regra 52/17 — baseada em um levantamento interno do aplicativo DeskTime, não em pesquisa científica controlada —, cronômetro progressivo ou regressivo. Ao encerrar, o tempo entra direto no seu histórico.
+          </p>
 
-          <!-- Smartphone Frame Oficial -->
-          <div class="timer-phone-frame" id="timer-interactive-panel" style="display: none;">
-            <!-- Barra de Status Android Oficial (8:40, Shield, Câmera Central, Wifi, Sinal, Bateria) -->
-            <div class="sim-phone-statusbar" style="background: #1976D2; color: #FFFFFF; padding: 0.5rem 1.15rem 0.25rem 1.15rem; display: flex; align-items: center; justify-content: space-between; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.02em;">
-              <div style="display: flex; align-items: center; gap: 0.35rem;">
-                <span>8:40</span>
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-              </div>
-              <!-- Câmera Frontal Punch-hole -->
-              <div style="width: 11px; height: 11px; border-radius: 50%; background: #0A0F1D; box-shadow: inset 0 0 2px rgba(255,255,255,0.2);"></div>
-              <!-- Ícones de Conectividade e Energia -->
-              <div style="display: flex; align-items: center; gap: 0.4rem;">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20" stroke-width="3"/></svg>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 20h20L22 4z"/></svg>
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="6" width="18" height="12" rx="2"/><line x1="23" y1="10" x2="23" y2="14"/><rect x="3" y="8" width="12" height="8" fill="currentColor"/></svg>
-              </div>
+          <div>
+            <div style="font-size: 0.84rem; font-weight: 800; color: var(--text-heading); margin-bottom: 0.55rem;">
+              3 Sons de foco nativos (gerados localmente, sem download):
             </div>
-
-            <!-- Top App Bar Oficial (Padrão Android do App) -->
-            <div class="sim-phone-topbar" style="background: #1976D2; color: #FFFFFF; padding: 0.75rem 1.15rem 0.95rem 1.15rem; display: flex; align-items: center; justify-content: space-between;">
-              <div style="display: flex; align-items: center; gap: 0.85rem;">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            <div class="sound-cards">
+              <div class="sound-card">
                 <div>
-                  <div style="font-weight: 800; font-size: 1.05rem; line-height: 1.2;">Timer</div>
-                  <div style="font-size: 0.74rem; opacity: 0.92;">Foco e contagem líquida</div>
+                  <h3>40 Hz binaural</h3>
+                  <p>Batimento estéreo com diferença de 40 Hz entre os canais. Indicado para uso com fone estéreo; mascara menos conversas do que os ruídos contínuos.</p>
                 </div>
-              </div>
-              <div style="font-size: 1.25rem; font-weight: 800; line-height: 1; cursor: default;">&#8942;</div>
-            </div>
-
-            <!-- Corpo do Smartphone -->
-            <div class="sim-phone-body" style="background: #F4F6F8; padding: 1rem;">
-              
-              <!-- Card Superior: Display Digital e Controles Principais -->
-              <div class="timer-main-card">
-                <div class="timer-digits-display" id="timer-digits">00:52:00</div>
-
-                <!-- Linha dos 3 Botões de Ação do App: RESETAR, PLAY, PULAR -->
-                <div class="timer-actions-row">
-                  <!-- Botão RESETAR -->
-                  <button type="button" class="timer-subtle-btn" id="btn-timer-reset" title="Resetar Timer">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
-                    <span>RESETAR</span>
-                  </button>
-
-                  <!-- Botão Central PLAY (Primário Circular) -->
-                  <button type="button" class="timer-primary-play-btn" id="btn-timer-play" title="Iniciar Sessão">
-                    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" id="timer-play-icon"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-                    <span id="timer-play-label">PLAY</span>
-                  </button>
-
-                  <!-- Botão PULAR -->
-                  <button type="button" class="timer-subtle-btn" id="btn-timer-skip" title="Pular para Pausa">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19" stroke="currentColor" stroke-width="2.5"/></svg>
-                    <span>PULAR</span>
-                  </button>
-                </div>
-              </div>
-
-              <!-- Link Ativar Modo Foco -->
-              <div style="text-align: center; margin: 1.15rem 0 1rem;">
-                <button type="button" class="timer-link-focus" id="btn-toggle-modo-foco">
-                  Ativar Modo Foco
+                <button type="button" class="btn-sound-play" data-sound-src="/audio/40hz-binaural.mp3" aria-pressed="false">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                  <span>Ouvir 4s</span>
                 </button>
-                <div id="modo-foco-toast" class="modo-foco-toast" style="display: none;">
-                  ✓ Modo Foco ativado: notificações bloqueadas e tela imersiva
-                </div>
               </div>
 
-              <!-- =============================================================
-                   ACCORDION 1: Configurar Método (Aberto na Tela 1)
-                   ============================================================= -->
-              <div class="timer-accordion-card open" id="accordion-metodo">
-                <div class="timer-accordion-header" id="header-metodo">
-                  <div style="display: flex; align-items: center; gap: 0.65rem;">
-                    <span style="font-size: 1.15rem; line-height: 1;">📖</span>
-                    <span style="font-weight: 800; font-size: 0.95rem; color: #1E293B;">Configurar Método</span>
-                  </div>
-                  <svg class="accordion-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#64748B" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              <div class="sound-card">
+                <div>
+                  <h3>Ruído branco</h3>
+                  <p>Espectro uniforme entre graves e agudos. Útil para mascarar conversas, teclado, notificações e sons pontuais do ambiente.</p>
                 </div>
-
-                <div class="timer-accordion-content" id="body-metodo">
-                  <div style="font-weight: 800; font-size: 0.95rem; color: #0F172A; margin: 0.5rem 0 0.65rem;">
-                    Tipo de cronômetro
-                  </div>
-
-                  <!-- Opção 1: Regra 52/17 (Ativa por padrão) -->
-                  <div class="timer-method-item active" data-method="52-17" data-time="00:52:00">
-                    <div style="display: flex; align-items: center; gap: 0.75rem;">
-                      <div class="timer-radio-circle selected"></div>
-                      <div>
-                        <div class="timer-method-title">Regra 52/17</div>
-                        <div class="timer-method-subtitle">52 min, pausa de 17 min</div>
-                      </div>
-                    </div>
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#334155" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-                  </div>
-
-                  <!-- Opção 2: Pomodoro -->
-                  <div class="timer-method-item" data-method="pomodoro" data-time="00:25:00">
-                    <div style="display: flex; align-items: center; gap: 0.75rem;">
-                      <div class="timer-radio-circle"></div>
-                      <div>
-                        <div class="timer-method-title">Pomodoro</div>
-                        <div class="timer-method-subtitle">25 min, pausa de 5 min</div>
-                      </div>
-                    </div>
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#334155" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-                  </div>
-
-                  <!-- Opção 3: Cronômetro progressivo -->
-                  <div class="timer-method-item" data-method="progressivo" data-time="00:00:00">
-                    <div style="display: flex; align-items: center; gap: 0.75rem;">
-                      <div class="timer-radio-circle"></div>
-                      <div>
-                        <div class="timer-method-title">Cronômetro progressivo</div>
-                        <div class="timer-method-subtitle">Conta a partir de zero</div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <!-- Opção 4: Cronômetro regressivo -->
-                  <div class="timer-method-item" data-method="regressivo" data-time="01:00:00">
-                    <div style="display: flex; align-items: center; gap: 0.75rem;">
-                      <div class="timer-radio-circle"></div>
-                      <div>
-                        <div class="timer-method-title">Cronômetro regressivo</div>
-                        <div class="timer-method-subtitle">01:00:00</div>
-                      </div>
-                    </div>
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#334155" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-                  </div>
-
-                  <!-- Seção Pausas -->
-                  <div style="font-weight: 800; font-size: 0.95rem; color: #0F172A; margin: 1rem 0 0.5rem;">
-                    Pausas
-                  </div>
-                  <div style="display: flex; gap: 0.65rem;">
-                    <div class="timer-pause-pill" id="pause-5min">
-                      <span>5 min</span>
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#334155" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-                    </div>
-                    <div class="timer-pause-pill active" id="pause-17min">
-                      <span>17 min</span>
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1976D2" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-                    </div>
-                  </div>
-                </div>
+                <button type="button" class="btn-sound-play" data-sound-src="/audio/ruido-branco.mp3" aria-pressed="false">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                  <span>Ouvir 4s</span>
+                </button>
               </div>
 
-              <!-- =============================================================
-                   ACCORDION 2: Configurar Som para Foco (Aberto na Tela 2)
-                   ============================================================= -->
-              <div class="timer-accordion-card" id="accordion-som">
-                <div class="timer-accordion-header" id="header-som">
-                  <div style="display: flex; align-items: center; gap: 0.65rem;">
-                    <span style="font-size: 1.15rem; line-height: 1;">🎧</span>
-                    <span style="font-weight: 800; font-size: 0.95rem; color: #1E293B;">Configurar Som para Foco</span>
-                  </div>
-                  <svg class="accordion-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#64748B" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              <div class="sound-card">
+                <div>
+                  <h3>Ruído marrom</h3>
+                  <p>Som contínuo com ênfase em frequências graves. Mais suave aos ouvidos em sessões prolongadas de leitura com poucos ruídos agudos.</p>
                 </div>
-
-                <div class="timer-accordion-content" id="body-som">
-                  <div style="font-weight: 800; font-size: 0.95rem; color: #0F172A; margin: 0.5rem 0 0.75rem;">
-                    Som para foco
-                  </div>
-
-                  <!-- Toggle Som Ligado -->
-                  <div class="timer-toggle-row">
-                    <span style="font-size: 0.9rem; color: #334155; font-weight: 600;">Som ligado</span>
-                    <button type="button" class="timer-toggle-btn active" id="btn-toggle-sound" aria-pressed="true" title="Ligar / Desligar som">
-                      <span class="timer-toggle-knob"></span>
-                    </button>
-                  </div>
-
-                  <div id="sound-options-group">
-                    <!-- Opção 1: 40 Hz binaural -->
-                    <div class="timer-sound-item active" data-sound="40hz" data-audio="/audio/40hz-binaural.mp3">
-                      <div style="display: flex; align-items: center; gap: 0.75rem;">
-                        <div class="timer-radio-circle selected"></div>
-                        <div>
-                          <div class="timer-sound-title">40 Hz binaural</div>
-                          <div class="timer-sound-badge">Ondas Gama &bull; Hiperfoco</div>
-                        </div>
-                      </div>
-                      <button type="button" class="btn-play-sample" data-audio="/audio/40hz-binaural.mp3" data-name="40 Hz Binaural">
-                        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-                        <span>Ouvir 4s</span>
-                      </button>
-                    </div>
-
-                    <!-- Opção 2: Ruído branco -->
-                    <div class="timer-sound-item" data-sound="branco" data-audio="/audio/ruido-branco.mp3">
-                      <div style="display: flex; align-items: center; gap: 0.75rem;">
-                        <div class="timer-radio-circle"></div>
-                        <div>
-                          <div class="timer-sound-title">Ruído branco</div>
-                          <div class="timer-sound-badge">Anti-distração ambiental</div>
-                        </div>
-                      </div>
-                      <button type="button" class="btn-play-sample" data-audio="/audio/ruido-branco.mp3" data-name="Ruído Branco">
-                        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-                        <span>Ouvir 4s</span>
-                      </button>
-                    </div>
-
-                    <!-- Opção 3: Ruído marrom -->
-                    <div class="timer-sound-item" data-sound="marrom" data-audio="/audio/ruido-marrom.mp3">
-                      <div style="display: flex; align-items: center; gap: 0.75rem;">
-                        <div class="timer-radio-circle"></div>
-                        <div>
-                          <div class="timer-sound-title">Ruído marrom</div>
-                          <div class="timer-sound-badge">Graves densos anti-ansiedade</div>
-                        </div>
-                      </div>
-                      <button type="button" class="btn-play-sample" data-audio="/audio/ruido-marrom.mp3" data-name="Ruído Marrom">
-                        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-                        <span>Ouvir 4s</span>
-                      </button>
-                    </div>
-                  </div>
-
-                  <!-- Status de Reprodução Atual -->
-                  <div id="audio-playback-status" class="audio-playback-status" style="display: none;">
-                    <div class="audio-wave-bars">
-                      <span class="bar"></span>
-                      <span class="bar"></span>
-                      <span class="bar"></span>
-                      <span class="bar"></span>
-                    </div>
-                    <span id="audio-status-text">Reproduzindo demonstração de 4 segundos...</span>
-                  </div>
-
-                  <!-- Link Ver Explicação -->
-                  <div style="margin-top: 0.85rem;">
-                    <button type="button" class="timer-link-explanation" id="btn-toggle-sound-explanation">
-                      Ver explicação
-                    </button>
-                    <div id="sound-explanation-card" class="sound-explanation-box" style="display: none;">
-                      <div style="margin-bottom: 0.5rem;">
-                        <strong style="color: #1976D2;">40 Hz Binaural:</strong> Áudio estéreo com batimento de 40 Hz, amplamente explorado em sessões de concentração analítica. (Use fones estéreo).
-                      </div>
-                      <div style="margin-bottom: 0.5rem;">
-                        <strong style="color: #1976D2;">Ruído Branco:</strong> Distribui frequências uniformes para mascarar conversas e barulhos repentinos no ambiente de estudo.
-                      </div>
-                      <div>
-                        <strong style="color: #1976D2;">Ruído Marrom:</strong> Enfatiza frequências graves mais profundas, proporcionando sensação de aconchego, relaxamento e blindagem mental.
-                      </div>
-                    </div>
-                  </div>
-                </div>
+                <button type="button" class="btn-sound-play" data-sound-src="/audio/ruido-marrom.mp3" aria-pressed="false">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                  <span>Ouvir 4s</span>
+                </button>
               </div>
-
-              <!-- Barra Inferior de Navegação Android Oficial -->
-              <div style="width: 100px; height: 4px; background: #94A3B8; border-radius: 999px; margin: 1rem auto 0.25rem;"></div>
             </div>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- ========================================================================
-       9. QUESTÕES & SIMULADOS (SHOWCASE DUAL & SEM BANCO PRÓPRIO)
-       ======================================================================== -->
-  <section id="questoes" class="feature-section bg-white" style="padding: 3rem 0;">
-    <div class="container">
-      <div class="feature-layout reverse">
-        <div class="feature-text-block">
-          <div class="section-tag section-tag-gold">Questões &amp; Simulados &bull; Inteligência Analítica</div>
-          <h2>Você resolve onde preferir. O Meu Ciclo analisa onde você erra.</h2>
-          <p>
-            <strong>O Meu Ciclo não tem banco próprio de questões e simulados</strong> — e isso é uma decisão deliberada para lhe dar total autonomia. Você continua praticando onde quiser (QConcursos, Tec Concursos, simulados do cursinho, PDFs ou livros impressos). O Meu Ciclo atua como a sua <strong>central de inteligência analítica</strong> para auditar a sua preparação real.
+        <div class="split-media">
+          <figure style="margin: 0; width: 100%;">
+            <button
+              type="button"
+              class="phone-zoom-trigger"
+              aria-label="Ampliar tela real do Timer"
+              data-zoom-src="/images/timer-app-real.png"
+              data-zoom-alt="Captura real da tela do Timer no aplicativo Meu Ciclo para Android, com contagem líquida, seleção de método 52/17 e sons de foco"
+              data-zoom-caption="Tela real do Timer com contagem líquida e sons de foco"
+            >
+              <div class="app-phone-frame">
+                <img
+                  src="/images/timer-app-real.png"
+                  alt="Captura real da tela do Timer no aplicativo Meu Ciclo para Android, com contagem líquida, seleção de método 52/17 e sons de foco"
+                  loading="lazy"
+                >
+              </div>
+            </button>
+            <figcaption class="phone-caption">Tela real do Timer no Android</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. QUESTÕES & SIMULADOS (#questoes)
+         ==================================================================== -->
+    <section id="questoes" class="section section-alt">
+      <div class="container split-grid split-reverse">
+        <div class="split-copy">
+          <div>
+            <span class="section-kicker">6. Questões &amp; Simulados</span>
+            <h2 class="section-title">Centralize seus acertos e erros em um histórico claro</h2>
+          </div>
+
+          <p class="section-lead">
+            Registre quantas questões você resolveu, quantas acertou e qual foi o seu resultado em simulados completos por disciplina e assunto.
           </p>
 
-          <div style="display: flex; flex-direction: column; gap: 0.75rem; margin: 1.25rem 0 1.5rem 0;">
-            <div style="display: flex; align-items: flex-start; gap: 0.6rem; color: var(--slate-800); line-height: 1.45; font-size: 0.95rem;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)" style="flex-shrink: 0; margin-top: 2px;"><polyline points="20 6 9 17 4 12"/></svg>
-              <div><strong>Precisão &amp; Zona de Corte:</strong> registre baterias com acertos e erros sem truncamento, comparando seu aproveitamento em barra segmentada direto contra a linha da nota de corte.</div>
-            </div>
-            <div style="display: flex; align-items: flex-start; gap: 0.6rem; color: var(--slate-800); line-height: 1.45; font-size: 0.95rem;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)" style="flex-shrink: 0; margin-top: 2px;"><polyline points="20 6 9 17 4 12"/></svg>
-              <div><strong>Ritmo de Resolução (Minutos por Questão):</strong> acompanhe no gráfico de tendência a sua velocidade média por questão comparada à <em>Meta de 2 min</em> para nunca faltar tempo na prova.</div>
-            </div>
-            <div style="display: flex; align-items: flex-start; gap: 0.6rem; color: var(--slate-800); line-height: 1.45; font-size: 0.95rem;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)" style="flex-shrink: 0; margin-top: 2px;"><polyline points="20 6 9 17 4 12"/></svg>
-              <div><strong>Evolução em Simulados &amp; Comparativo:</strong> monitore o histórico persistente dos seus simulados com curva evolutiva, ritmo real e comparativo automático frente ao desempenho em questões.</div>
-            </div>
+          <div class="callout-box">
+            <strong>Transparência:</strong> o Meu Ciclo registra questões feitas nos seus materiais externos (PDFs, livros, apostilas ou plataformas de questões) e não possui banco de questões próprio.
           </div>
 
-          <div style="background: rgba(37, 99, 235, 0.06); border: 1px solid rgba(37, 99, 235, 0.2); border-radius: var(--radius-md); padding: 0.65rem 0.85rem; font-size: 0.82rem; color: var(--brand-navy-950); margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.5rem;">
-            <span>💡</span>
-            <span><strong>Aviso importante:</strong> O Meu Ciclo não possui banco de questões ou simulados. Você estuda no Tec, QConcursos ou cursinho e nós cuidamos da análise do seu ritmo, corte e revisões.</span>
-          </div>
-
-          <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" class="btn btn-primary btn-play" data-play-url="https://play.google.com/store/apps/details?id=com.meuciclo.app">
-            Começar 7 Dias Grátis na Google Play
-          </a>
-        </div>
-
-        <!-- Apresentação Oficial: Telas Reais de Questões & Simulados -->
-        <div class="questoes-simulados-showcase">
-          <div class="questoes-tabs-nav" role="tablist" aria-label="Telas de Questões e Simulados">
-            <button type="button" class="questoes-tab-pill questoes-desktop-both active" id="tab-btn-both" onclick="switchQuestoesTab('both')">
-              ⚡ Ver Ambas Lado a Lado
+          <div class="segmented-tabs" role="tablist" aria-label="Telas de Questões e Simulados">
+            <button
+              type="button"
+              class="segmented-tab"
+              role="tab"
+              aria-selected="true"
+              data-questoes-tab="baterias"
+              data-img-target="questoes-screen-img"
+              data-img-src="/images/questoes-app-real.png"
+              data-img-alt="Captura real da tela de registro de Questões no aplicativo Meu Ciclo para Android, com acertos, erros e percentual por disciplina"
+              data-img-caption="Registro de baterias de questões por disciplina e assunto"
+            >
+              Questões
             </button>
-            <button type="button" class="questoes-tab-pill" id="tab-btn-questoes" onclick="switchQuestoesTab('questoes')">
-              📊 Baterias de Questões
-            </button>
-            <button type="button" class="questoes-tab-pill" id="tab-btn-simulados" onclick="switchQuestoesTab('simulados')">
-              🎯 Raio-X de Simulados
+            <button
+              type="button"
+              class="segmented-tab"
+              role="tab"
+              aria-selected="false"
+              data-questoes-tab="simulados"
+              data-img-target="questoes-screen-img"
+              data-img-src="/images/simulados-app-real.png"
+              data-img-alt="Captura real da tela de Simulados no aplicativo Meu Ciclo para Android, com acompanhamento de pontuação e evolução"
+              data-img-caption="Histórico de simulados com evolução da nota ao longo do tempo"
+            >
+              Simulados
             </button>
           </div>
 
-          <div class="questoes-phones-grid">
-            <!-- Telefone 1: Questões -->
-            <div class="questoes-phone-col" id="col-phone-questoes">
-              <div class="questoes-phone-mockup">
-                <img src="/images/questoes-app-real.png" alt="Tela real de Questões no aplicativo Meu Ciclo - Acertos, erros e ritmo" loading="lazy">
+          <div id="questoes-panel-baterias" class="info-card">
+            <h3>Registro rápido por matéria e assunto</h3>
+            <p>Informe total de questões e acertos após cada bateria para acompanhar sua taxa de acerto por disciplina e identificar lacunas antes da prova.</p>
+          </div>
+
+          <div id="questoes-panel-simulados" class="info-card" hidden>
+            <h3>Evolução em simulados completos</h3>
+            <p>Salve a data, o tempo gasto e o desempenho em cada simulado para comparar sua evolução real semana após semana.</p>
+          </div>
+        </div>
+
+        <div class="split-media">
+          <figure style="margin: 0; width: 100%;">
+            <button
+              type="button"
+              id="questoes-screen-img-zoom"
+              class="phone-zoom-trigger"
+              aria-label="Ampliar tela real de Questões e Simulados"
+              data-zoom-src="/images/questoes-app-real.png"
+              data-zoom-alt="Captura real da tela de registro de Questões no aplicativo Meu Ciclo para Android, com acertos, erros e percentual por disciplina"
+              data-zoom-caption="Registro de baterias de questões por disciplina e assunto"
+            >
+              <div class="app-phone-frame">
+                <img
+                  id="questoes-screen-img"
+                  src="/images/questoes-app-real.png"
+                  alt="Captura real da tela de registro de Questões no aplicativo Meu Ciclo para Android, com acertos, erros e percentual por disciplina"
+                  loading="lazy"
+                >
               </div>
-              <div class="questoes-phone-badge">
-                <span>✓</span> Baterias &amp; Ritmo
-              </div>
-            </div>
-
-            <!-- Telefone 2: Simulados -->
-            <div class="questoes-phone-col" id="col-phone-simulados">
-              <div class="questoes-phone-mockup">
-                <img src="/images/simulados-app-real.png" alt="Tela real de Simulados no aplicativo Meu Ciclo - Raio-x de provas e evolução" loading="lazy">
-              </div>
-              <div class="questoes-phone-badge">
-                <span>✓</span> Raio-X de Prova
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       10. DESEMPENHO & RELATÓRIOS (CURVA DE HORAS & PARETO DE ERROS 80/20)
-       ======================================================================== -->
-  <section id="relatorios" class="feature-section">
-    <div class="container">
-      <div class="feature-layout reverse">
-        <div class="feature-text-block">
-          <div class="section-tag section-tag-gold">Desempenho &bull; Diagnóstico Real &bull; Pareto 80/20</div>
-          <h2>Métricas reais do seu esforço. Da curva de horas ao Pareto de erros.</h2>
-          <p>
-            O Meu Ciclo não fabrica números inventados nem simula taxas irreais. No novo painel unificado de <strong>Desempenho</strong>, todas as análises são extraídas diretamente do seu estudo diário por Dia, Mês e Ano.
-          </p>
-
-          <div style="display: flex; flex-direction: column; gap: 0.85rem; margin: 1.5rem 0 2rem 0;">
-            <div style="display: flex; align-items: flex-start; gap: 0.6rem; color: var(--slate-800); line-height: 1.45;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)" style="flex-shrink: 0; margin-top: 2px;"><polyline points="20 6 9 17 4 12"/></svg>
-              <div><strong>Curva de Horas de Estudo vs. Meta:</strong> compare em tempo real o acumulado de horas líquidas realizadas contra a linha da sua meta em recortes por Dia, Mês ou Ano com seletor de calendário.</div>
-            </div>
-            <div style="display: flex; align-items: flex-start; gap: 0.6rem; color: var(--slate-800); line-height: 1.45;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)" style="flex-shrink: 0; margin-top: 2px;"><polyline points="20 6 9 17 4 12"/></svg>
-              <div><strong>Pareto de Erros por Disciplina (80/20):</strong> descubra quais matérias concentram 80% das suas falhas e toque em qualquer disciplina para expandir exatamente os assuntos que precisam de reforço imediato.</div>
-            </div>
-            <div style="display: flex; align-items: flex-start; gap: 0.6rem; color: var(--slate-800); line-height: 1.45;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="var(--emerald-500)" style="flex-shrink: 0; margin-top: 2px;"><polyline points="20 6 9 17 4 12"/></svg>
-              <div><strong>Central Unificada (Geral, Questões e Simulados):</strong> navegue pelas três abas analíticas mantendo o mesmo filtro de período e audite revisões, precisão e ritmo em um só lugar.</div>
-            </div>
-          </div>
-
-          <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" class="btn btn-primary btn-play" data-play-url="https://play.google.com/store/apps/details?id=com.meuciclo.app">
-            Começar 7 Dias Grátis na Google Play
-          </a>
-        </div>
-
-        <!-- Apresentação Comercial Oficial: Print Real de Desempenho Geral v5.0 -->
-        <div class="relatorios-phone-container" style="display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 420px; margin: 0 auto;">
-          <div class="relatorios-phone-mockup" style="width: 100%; max-width: 330px; background: #0A0F1D; border: 8px solid #1E293B; border-radius: 36px; box-shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.1); overflow: hidden;">
-            <img src="/images/desempenho-app-real.png" alt="Tela real de Desempenho Geral no aplicativo Meu Ciclo v5.0 - Gráfico de Horas de Estudo vs Meta e Pareto de Erros 80/20" style="width: 100%; height: auto; display: block; border-radius: 28px;" loading="lazy">
-          </div>
-
-          <!-- Legenda de Destaques Comerciais da Tela -->
-          <div style="display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin-top: 1rem; width: 100%;">
-            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Horas vs. Meta
-            </span>
-            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Pareto de Erros 80/20
-            </span>
-            <span style="font-size: 0.74rem; font-weight: 700; color: var(--slate-700); background: var(--slate-100); padding: 0.3rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-subtle);">
-              ✓ Filtro Dia, Mês e Ano
-            </span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       11. AVALIAÇÕES REAIS & RELATOS MODERADOS (MODELO HÍBRIDO)
-       ======================================================================== -->
-  <section id="avaliacoes" class="feature-section bg-white">
-    <div class="container">
-      <div style="text-align: center; max-width: 760px; margin: 0 auto;">
-        <div class="section-tag section-tag-gold">Avaliações Reais &amp; Transparência</div>
-        <h2>Experiência real de quem estuda com o Meu Ciclo</h2>
-        <p class="lead-text" style="margin: 0.5rem auto 0 auto;">
-          Valorizamos avaliações verificadas na Google Play e relatos genuínos enviados por estudantes — publicados aqui somente após moderação, sem notas artificiais.
-        </p>
-      </div>
-
-      <!-- Barra Híbrida: Google Play (prioridade) + Formulário Moderado -->
-      <div class="avaliacoes-hub-banner">
-        <div class="avaliacoes-hub-copy">
-          <h3>Já utiliza o Meu Ciclo na sua rotina de estudos?</h3>
-          <p>
-            Avalie diretamente na Google Play (prova verificada de instalação) ou envie seu relato pelo site para ajudar outros estudantes.
-          </p>
-        </div>
-        <div class="avaliacoes-hub-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" target="_blank" rel="noopener noreferrer" class="btn btn-gold" style="height: 48px; padding: 0 1.4rem; font-size: 0.9rem;">
-            Avaliar na Google Play &rarr;
-          </a>
-          <button type="button" id="btn-toggle-review-form" class="btn-outline-light" aria-expanded="false" aria-controls="avaliacao-form-wrapper">
-            Escrever relato pelo site
-          </button>
-        </div>
-      </div>
-
-      <!-- Resumo real (exibido somente quando houver relatos aprovados no Firestore) -->
-      <div id="avaliacoes-summary" class="avaliacoes-summary-bar" aria-live="polite"></div>
-
-      <!-- Lista dinâmica de relatos aprovados -->
-      <div id="avaliacoes-list" aria-live="polite">
-        <div class="avaliacoes-empty">
-          <div class="avaliacoes-empty-icon" aria-hidden="true">&#9733;</div>
-          <h3>Carregando relatos aprovados...</h3>
-          <p>Buscando experiências reais publicadas após moderação.</p>
-        </div>
-      </div>
-
-      <!-- Formulário Moderado (grava no Firestore com status: "pendente") -->
-      <div id="avaliacao-form-wrapper" class="avaliacao-form-card" hidden>
-        <h3>Compartilhe sua experiência com o Meu Ciclo</h3>
-        <p style="font-size: 0.88rem; color: var(--slate-600); margin: 0;">
-          Seu relato é registrado com status pendente e passa por revisão manual antes de aparecer nesta página.
-        </p>
-
-        <form id="avaliacao-form" novalidate>
-          <!-- Honeypot anti-bot -->
-          <div class="rev-hp-field" aria-hidden="true">
-            <label for="rev-website">Website</label>
-            <input type="text" id="rev-website" name="website" tabindex="-1" autocomplete="off">
-          </div>
-
-          <div class="avaliacao-form-grid">
-            <div class="rev-field">
-              <label for="rev-nome">Seu nome ou iniciais *</label>
-              <input type="text" id="rev-nome" name="nome" required minlength="2" maxlength="60" placeholder="Ex.: Rafael S.">
-            </div>
-
-            <div class="rev-field">
-              <label for="rev-objetivo">Seu foco de estudo *</label>
-              <select id="rev-objetivo" name="objetivo" required>
-                <option value="Concursos Policiais">Concursos Policiais</option>
-                <option value="Concursos Fiscais / Controle">Concursos Fiscais / Controle</option>
-                <option value="Tribunais / Área Jurídica">Tribunais / Área Jurídica</option>
-                <option value="Carreiras Militares">Carreiras Militares</option>
-                <option value="Concursos Administrativos / Bancários">Concursos Administrativos / Bancários</option>
-                <option value="ENEM / Vestibulares">ENEM / Vestibulares</option>
-                <option value="Graduação / Residência / Certificações">Graduação / Residência / Certificações</option>
-                <option value="Estudo Livre">Estudo Livre</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="rev-field" style="margin-top: 1rem;">
-            <label>Sua avaliação (1 a 5 estrelas) *</label>
-            <input type="hidden" id="rev-nota" name="nota" value="5">
-            <div class="star-picker" role="radiogroup" aria-label="Nota de 1 a 5 estrelas">
-              <button type="button" class="star-picker-btn active" data-value="1" role="radio" aria-checked="false" aria-label="1 estrela">&#9733;</button>
-              <button type="button" class="star-picker-btn active" data-value="2" role="radio" aria-checked="false" aria-label="2 estrelas">&#9733;</button>
-              <button type="button" class="star-picker-btn active" data-value="3" role="radio" aria-checked="false" aria-label="3 estrelas">&#9733;</button>
-              <button type="button" class="star-picker-btn active" data-value="4" role="radio" aria-checked="false" aria-label="4 estrelas">&#9733;</button>
-              <button type="button" class="star-picker-btn active" data-value="5" role="radio" aria-checked="true" aria-label="5 estrelas">&#9733;</button>
-            </div>
-          </div>
-
-          <div class="rev-field" style="margin-top: 1rem;">
-            <div style="display: flex; justify-content: space-between; align-items: center;">
-              <label for="rev-relato">Como o Meu Ciclo tem ajudado sua rotina? *</label>
-              <span id="rev-char-count" style="font-size: 0.76rem; color: var(--slate-500);">0/600</span>
-            </div>
-            <textarea id="rev-relato" name="relato" rows="4" required minlength="20" maxlength="600" placeholder="Conte de forma objetiva como organiza seu ciclo, edital, revisões ou treino para o TAF..."></textarea>
-          </div>
-
-          <label class="rev-consent-row">
-            <input type="checkbox" id="rev-consentimento" name="consentimento" required>
-            <span>Autorizo a publicação do meu nome/iniciais, foco de estudo e relato no site <strong>meuciclo.app.br</strong> após moderação.</span>
-          </label>
-
-          <div style="margin-top: 1.25rem; display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;">
-            <button type="submit" id="btn-submit-review" class="btn btn-primary" style="height: 46px; padding: 0 1.6rem; font-size: 0.92rem;">
-              Enviar relato para moderação
             </button>
-            <span style="font-size: 0.78rem; color: var(--slate-500);">
-              Protegido por moderação prévia no servidor.
-            </span>
-          </div>
-
-          <div id="avaliacao-feedback" class="avaliacao-feedback" role="status" aria-live="polite"></div>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       12. PREÇOS (PLANO ÚNICO MENSAL: R$ 9,90/MÊS)
-       ======================================================================== -->
-  <section id="planos" class="feature-section">
-    <div class="container">
-      <div style="text-align: center; max-width: 760px; margin: 0 auto;">
-        <div class="section-tag section-tag-gold">Assinatura Transparente</div>
-        <h2>Um único plano. Acesso completo.</h2>
-        <p class="lead-text" style="margin: 0.5rem auto 0 auto;">
-          Todas as ferramentas liberadas sem pegadinhas. Teste grátis por 7 dias via Google Play e cancele quando quiser em 1 clique.
-        </p>
-      </div>
-
-      <!-- Banner de Ancoragem de Valor (CRO) -->
-      <div class="pricing-anchor-banner">
-        <span style="font-size: 1.15rem; line-height: 1;">💡</span>
-        <span>
-          <strong>Apenas R$ 0,33 por dia</strong> — valor muito inferior a uma taxa de inscrição de concurso para organizar toda a sua aprovação.
-        </span>
-      </div>
-
-      <div class="pricing-matrix">
-        <!-- Plano Único: Mensal -->
-        <div class="price-tile price-tile-featured">
-          <span class="plan-top-badge plan-top-badge-popular">ACESSO COMPLETO &bull; 7 DIAS GRÁTIS</span>
-          <div style="text-align: center;">
-            <div class="price-plan-name" style="color: var(--brand-navy-950); margin-bottom: 0.35rem;">Plano Mensal</div>
-            <div style="font-size: 0.8rem; font-weight: 800; color: var(--gold-primary); letter-spacing: 0.05em;">ASSINATURA ÚNICA SEM FIDELIDADE</div>
-            <div class="price-value-box" style="margin-top: 0.65rem;">
-              <span class="price-val-big">R$ 9,90</span>
-              <span class="price-val-period">/mês</span>
-            </div>
-            <div class="price-val-total" style="font-size: 0.85rem; font-weight: 600; color: var(--slate-600); line-height: 1.4;">
-              Cobrança iniciada apenas após os 7 dias grátis na Google Play.
-            </div>
-
-            <ul class="plan-benefits-list">
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Editais verticalizados, Trilha do cursinho e Estudo Livre</span>
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Tempo &amp; Meta, Ciclo automático e Revisão Espaçada científica</span>
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Timer de foco com 3 sons neurais, Desempenho, Questões e Simulados</span>
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Fichas de Treino (musculação) e índices oficiais do TAF</span>
-              </li>
-            </ul>
-
-            <div class="plan-desc" style="margin-bottom: 1.25rem; text-align: center;">
-              Liberdade para estudar mês a mês e cancelar quando quiser. Renovação automática de R$ 9,90/mês iniciada apenas após o período gratuito de 7 dias.
-            </div>
-          </div>
-          <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" class="btn btn-gold btn-play" data-play-url="https://play.google.com/store/apps/details?id=com.meuciclo.app">
-            COMEÇAR 7 DIAS GRÁTIS NA GOOGLE PLAY
-          </a>
+            <figcaption id="questoes-screen-img-caption" class="phone-caption">
+              Registro de baterias de questões por disciplina e assunto
+            </figcaption>
+          </figure>
         </div>
       </div>
+    </section>
 
-      <!-- Bloco de Transparência e Conformidade Regulatória (CDC & Google Play) -->
-      <div class="pricing-compliance-block" style="max-width: 820px; margin: 2.25rem auto 0 auto; padding: 1.15rem 1.5rem; background: var(--slate-50); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); font-size: 0.82rem; line-height: 1.6; color: var(--slate-600); text-align: left; box-shadow: 0 1px 3px rgba(15, 23, 42, 0.03);">
-        <p style="margin: 0;">
-          <strong style="color: var(--brand-navy-950); display: inline-flex; align-items: center; gap: 0.35rem; margin-bottom: 0.25rem;">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="color: var(--emerald-600);"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            Transparência e Conformidade:
-          </strong>
-          No plano Mensal (R$ 9,90/mês), você não será cobrado se cancelar antes do término dos 7 dias de avaliação gratuita; após o teste, a assinatura renova-se automaticamente por R$ 9,90/mês, podendo ser cancelada a qualquer momento em 1 clique na seção &ldquo;Pagamentos e assinaturas&rdquo; da Google Play, sem fidelidade ou multa.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       14A. CENTRAIS GRATUITAS DE PREPARAÇÃO (HUBS SEO — 60 PÁGINAS OFICIAIS)
-       ======================================================================== -->
-  <section id="centrais-preparacao" class="feature-section bg-white" style="padding: 4.5rem 0 4.25rem 0;">
-    <div class="container">
-      <div class="section-header-center" style="text-align: center; max-width: 780px; margin: 0 auto 2.75rem auto;">
-        <div class="section-tag section-tag-gold" style="margin-bottom: 0.75rem;">
-          CENTRAIS GRATUITAS DE PREPARAÇÃO
+    <!-- FAIXA DE CTA DO MEIO -->
+    <div class="mid-cta-banner">
+      <div class="container mid-cta-inner">
+        <div>
+          <h2>Teste o Meu Ciclo na sua rotina de estudos</h2>
+          <p>7 dias grátis, depois R$ 9,90/mês. Cancele quando quiser pela Google Play.</p>
         </div>
-        <h2 style="font-size: 2.15rem; font-weight: 900; color: var(--brand-navy-950); letter-spacing: -0.02em; margin-bottom: 0.75rem;">
-          Editais, Índices de TAF, Ciclos e Radar em um só lugar
-        </h2>
-        <p style="font-size: 1.05rem; color: var(--slate-600); line-height: 1.6; margin: 0;">
-          Consulte gratuitamente 60 páginas técnicas baseadas em editais oficiais para planejar seus estudos e simulados físicos antes de levar tudo para o app.
-        </p>
-      </div>
-
-      <div class="centrais-grid">
-        <!-- Card 1: Editais -->
-        <article class="central-card">
-          <div>
-            <div class="central-card-top">
-              <span class="central-badge central-badge-gold">25 Editais</span>
-              <span class="central-route">/editais</span>
-            </div>
-            <h3>Editais Verticalizados</h3>
-            <p>
-              PF, PRF, Receita Federal, INSS, Banco do Brasil, TCU, TJ-SP, PC-DF e mais — com filtro de tópicos estudados.
-            </p>
-          </div>
-          <div class="central-card-bottom">
-            <div class="central-chips">
-              <a href="/editais/policia-federal-agente" class="central-chip">PF Agente</a>
-              <a href="/editais/prf-policial-rodoviario-federal" class="central-chip">PRF</a>
-              <a href="/editais/inss-tecnico-seguro-social" class="central-chip">INSS</a>
-            </div>
-            <a href="/editais" class="central-cta-link">Explorar 25 editais &rarr;</a>
-          </div>
-        </article>
-
-        <!-- Card 2: TAF -->
-        <article class="central-card">
-          <div>
-            <div class="central-card-top">
-              <span class="central-badge central-badge-emerald">20 Tabelas</span>
-              <span class="central-route">/taf</span>
-            </div>
-            <h3>Índices Oficiais de TAF</h3>
-            <p>
-              Cortes masculino e feminino (PF, PRF, EsPCEx, ESA, AFA, Escola Naval, PMs e PCs) com simulador imediato.
-            </p>
-          </div>
-          <div class="central-card-bottom">
-            <div class="central-chips">
-              <a href="/taf/policia-federal" class="central-chip">TAF PF</a>
-              <a href="/taf/espcex" class="central-chip">EsPCEx</a>
-              <a href="/taf/pm-mg" class="central-chip">PM-MG</a>
-            </div>
-            <a href="/taf" class="central-cta-link">Simular meu TAF &rarr;</a>
-          </div>
-        </article>
-
-        <!-- Card 3: Ciclos -->
-        <article class="central-card">
-          <div>
-            <div class="central-card-top">
-              <span class="central-badge central-badge-blue">8 Guias</span>
-              <span class="central-route">/ciclo</span>
-            </div>
-            <h3>Ciclos &amp; Rotinas</h3>
-            <p>
-              ENEM, FUVEST, PISM, Residência Médica, Certificações e rotinas prontas de 2h ou 4h líquidas com 52/17.
-            </p>
-          </div>
-          <div class="central-card-bottom">
-            <div class="central-chips">
-              <a href="/ciclo/enem" class="central-chip">ENEM</a>
-              <a href="/ciclo/fuvest" class="central-chip">FUVEST</a>
-              <a href="/ciclo/rotina-2h-liquidas" class="central-chip">2h/dia</a>
-            </div>
-            <a href="/ciclo" class="central-cta-link">Montar meu ciclo &rarr;</a>
-          </div>
-        </article>
-
-        <!-- Card 4: Radar Hubs -->
-        <article class="central-card">
-          <div>
-            <div class="central-card-top">
-              <span class="central-badge central-badge-orange">7 Hubs 72h</span>
-              <span class="central-route">7 hubs ativos</span>
-            </div>
-            <h3>Radar por Área e Estado</h3>
-            <p>
-              Editais e provas filtrados a cada 72h para Policiais, Fiscais, Tribunais, Militares, MG, SP e DF/Federais.
-            </p>
-          </div>
-          <div class="central-card-bottom">
-            <div class="central-chips">
-              <a href="/radar/policiais" class="central-chip">Policiais</a>
-              <a href="/radar/fiscais" class="central-chip">Fiscais</a>
-              <a href="/radar/minas-gerais" class="central-chip">MG</a>
-            </div>
-            <a href="/concursos" class="central-cta-link">Abrir hubs do Radar &rarr;</a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       14B. ARTIGOS & GUIAS PRÁTICOS (VITRINE EDITORIAL)
-       ======================================================================== -->
-  <section id="artigos" class="feature-section bg-subtle" style="padding: 5rem 0 4.5rem 0;">
-    <div class="container">
-      <div class="section-header-center" style="text-align: center; max-width: 760px; margin: 0 auto 3rem auto;">
-        <div class="section-tag section-tag-gold" style="margin-bottom: 0.75rem;">
-          ENGENHARIA DO ESTUDO
-        </div>
-        <h2 style="font-size: 2.25rem; font-weight: 900; color: var(--brand-navy-950); letter-spacing: -0.02em; margin-bottom: 0.75rem;">
-          Artigos &amp; Guias Práticos
-        </h2>
-        <p style="font-size: 1.1rem; color: var(--slate-600); line-height: 1.6; margin: 0;">
-          Reflexões técnicas sobre ciência da aprendizagem, memória ativa e preparação de longo prazo.
-        </p>
-      </div>
-
-      <!-- Grid Editorial (Preparo para 3 colunas, Card Horizontal de Destaque no lançamento) -->
-      <div class="editorial-grid">
-        <!-- Artigo 03 (Mais recente / Destaque) -->
-        <article class="editorial-featured-card">
-          <div class="editorial-card-thumb">
-            <img src="/images/artigo-perigo-estudar-palpites.jpg" alt="Comparativo entre a ilusão do palpite com leitura passiva e o estudo ativo baseado em evidências científicas" loading="lazy" width="600" height="340">
-          </div>
-          <div class="editorial-card-body">
-            <div class="editorial-card-tag">
-              CIÊNCIA DA APRENDIZAGEM &bull; 5 MIN DE LEITURA
-            </div>
-            <h3 class="editorial-card-title">
-              <a href="/artigos/perigo-estudar-baseado-em-palpites">
-                O perigo de estudar baseado em palpites: por que a intuição do seu filho está falhando com ele
-              </a>
-            </h3>
-            <p class="editorial-card-excerpt">
-              Confiar na intuição para estudar é uma péssima escolha. Entenda por que teorias sem comprovação como estilos de aprendizagem e leitura passiva sabotam o desempenho e como o estudo ativo baseado em evidências constrói retenção duradoura.
-            </p>
-            <div class="editorial-card-footer">
-              <a href="/artigos/perigo-estudar-baseado-em-palpites" class="editorial-read-btn">
-                Ler artigo completo &rarr;
-              </a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Artigo 02 -->
-        <article class="editorial-featured-card">
-          <div class="editorial-card-thumb">
-            <img src="/images/artigo-releitura-marca-texto.jpg" alt="Estudante com resumos e livros sublinhados com marca-textos coloridos" loading="lazy" width="600" height="340">
-          </div>
-          <div class="editorial-card-body">
-            <div class="editorial-card-tag">
-              CIÊNCIA DA APRENDIZAGEM &bull; 5 MIN DE LEITURA
-            </div>
-            <h3 class="editorial-card-title">
-              <a href="/artigos/releitura-marca-texto-sabotando-estudos">
-                Por que horas de releitura e marca-texto estão sabotando os estudos do seu filho
-              </a>
-            </h3>
-            <p class="editorial-card-excerpt">
-              A insistência mecânica na releitura dá uma falsa sensação de domínio. Entenda por que a ilusão de fluência engana o cérebro e como a prática de resgate e o estudo intercalado constroem retenção duradoura.
-            </p>
-            <div class="editorial-card-footer">
-              <a href="/artigos/releitura-marca-texto-sabotando-estudos" class="editorial-read-btn">
-                Ler artigo completo &rarr;
-              </a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Artigo 01 -->
-        <article class="editorial-featured-card">
-          <div class="editorial-card-thumb">
-            <img src="/images/artigo-terceirizar-mente-ia.jpg" alt="Ilustração do artigo: Piloto Matt Brown em cabine noturna com representação do cérebro e livros" loading="lazy" width="600" height="340">
-          </div>
-          <div class="editorial-card-body">
-            <div class="editorial-card-tag">
-              CIÊNCIA DA APRENDIZAGEM &bull; 5 MIN DE LEITURA
-            </div>
-            <h3 class="editorial-card-title">
-              <a href="/artigos/terceirizar-mente-inteligencia-artificial">
-                O perigo silencioso de terceirizar a mente do seu filho para a inteligência artificial
-              </a>
-            </h3>
-            <p class="editorial-card-excerpt">
-              Ao receber a informação mastigada por um chat, o estudante perde o hábito da leitura, a retenção na memória e o julgamento crítico. Entenda por que o verdadeiro improviso exige repertório.
-            </p>
-            <div class="editorial-card-footer">
-              <a href="/artigos/terceirizar-mente-inteligencia-artificial" class="editorial-read-btn">
-                Ler artigo completo &rarr;
-              </a>
-            </div>
-          </div>
-        </article>
-      </div>
-
-      <div style="text-align: center; margin-top: 2.5rem;">
-        <a href="/artigos/" class="btn btn-secondary" style="height: 46px; padding: 0 1.75rem; font-size: 0.92rem; display: inline-flex; align-items: center; gap: 0.4rem;">
-          Ver central de artigos &rarr;
+        <a
+          href="https://play.google.com/store/apps/details?id=com.meuciclo.app"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-gold"
+        >
+          Começar 7 dias grátis
         </a>
       </div>
     </div>
-  </section>
 
-  <!-- ========================================================================
-       15. CONCURSOS (BLOCO CURTO: "ISSO FICA NO SITE. NO APP, VOCÊ ESTUDA.")
-       ======================================================================== -->
-  <section id="concursos" class="feature-section bg-white">
-    <div class="container">
-      <div class="radar-feature-card">
-        <div class="radar-short-content">
-          <div class="section-tag section-tag-gold" style="margin-bottom: 0.5rem;">
-            Radar 72h • Central Web Dedicada
+    <!-- ====================================================================
+         7. DESEMPENHO (#relatorios)
+         ==================================================================== -->
+    <section id="relatorios" class="section">
+      <div class="container split-grid">
+        <div class="split-copy">
+          <div>
+            <span class="section-kicker">7. Desempenho</span>
+            <h2 class="section-title">Veja quais matérias concentram mais erros</h2>
           </div>
-          <h3>Editais, bancas e inscrições das últimas 72 horas.</h3>
-          <p style="color: var(--slate-600); margin-bottom: 0.5rem; font-size: 1.05rem;">
-            Acompanhe em tempo real os editais publicados, bancas definidas e inscrições abertas em todo o país com atualização periódica a cada 6 horas.
+
+          <p class="section-lead">
+            A tela de Desempenho cruza suas horas líquidas e os registros de questões para aplicar o princípio de Pareto na prática: você enxerga rapidamente quais matérias concentram mais erros e merecem mais tempo no próximo ciclo.
           </p>
-          <div class="radar-contrast-phrase">
-            “Isso fica no site. No app, você estuda.”
+
+          <div class="pareto-table-wrap">
+            <table class="pareto-table">
+              <caption>Exemplo ilustrativo de leitura de prioridades por erro</caption>
+              <thead>
+                <tr>
+                  <th>Matéria</th>
+                  <th>Questões</th>
+                  <th>Erros</th>
+                  <th>Participação nos erros</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Contabilidade</td>
+                  <td>120</td>
+                  <td>42</td>
+                  <td>44%</td>
+                </tr>
+                <tr>
+                  <td>Direito Administrativo</td>
+                  <td>110</td>
+                  <td>26</td>
+                  <td>27%</td>
+                </tr>
+                <tr>
+                  <td>Informática</td>
+                  <td>95</td>
+                  <td>17</td>
+                  <td>18%</td>
+                </tr>
+                <tr>
+                  <td>Língua Portuguesa</td>
+                  <td>140</td>
+                  <td>10</td>
+                  <td>11%</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
         </div>
 
-        <div>
-          <a href="/concursos" class="btn btn-primary" style="height: 50px; padding: 0 2rem; font-size: 0.95rem; white-space: nowrap;">
-            Ver Concursos
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        <div class="split-media">
+          <figure style="margin: 0; width: 100%;">
+            <button
+              type="button"
+              class="phone-zoom-trigger"
+              aria-label="Ampliar tela real de Desempenho"
+              data-zoom-src="/images/desempenho-app-real.png"
+              data-zoom-alt="Captura real da tela de Desempenho no aplicativo Meu Ciclo para Android, mostrando acertos, horas estudadas e disciplinas prioritárias"
+              data-zoom-caption="Tela real de Desempenho no Android"
+            >
+              <div class="app-phone-frame">
+                <img
+                  src="/images/desempenho-app-real.png"
+                  alt="Captura real da tela de Desempenho no aplicativo Meu Ciclo para Android, mostrando acertos, horas estudadas e disciplinas prioritárias"
+                  loading="lazy"
+                >
+              </div>
+            </button>
+            <figcaption class="phone-caption">Tela real de Desempenho no Android</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         8. TREINO & TAF (#treino)
+         ==================================================================== -->
+    <section id="treino" class="section section-alt">
+      <div class="container split-grid split-reverse">
+        <div class="split-copy">
+          <div>
+            <span class="section-kicker section-kicker-taf">8. Treino &amp; TAF</span>
+            <h2 class="section-title">Acompanhe seus índices do TAF e sua ficha de musculação A–E</h2>
+          </div>
+
+          <p class="section-lead">
+            Estudo e preparo físico fazem parte da mesma rotina. O módulo de Treino &amp; TAF reúne metas oficiais de provas físicas (corrida, barra fixa, flexão, abdominal, natação) e fichas de musculação A–E com registro de cargas e séries.
+          </p>
+
+          <div class="segmented-tabs" role="tablist" aria-label="Telas de Treino e TAF">
+            <button
+              type="button"
+              class="segmented-tab segmented-tab-taf"
+              role="tab"
+              aria-selected="true"
+              data-treino-tab="taf"
+              data-img-target="treino-screen-img"
+              data-img-src="/images/taf-app-real.png"
+              data-img-alt="Captura real da tela de Metas do TAF no aplicativo Meu Ciclo para Android, mostrando índices físicos mínimos e evolução"
+              data-img-caption="Metas do TAF: acompanhe distância, tempo e repetições frente ao índice"
+            >
+              Metas do TAF
+            </button>
+            <button
+              type="button"
+              class="segmented-tab segmented-tab-taf"
+              role="tab"
+              aria-selected="false"
+              data-treino-tab="ficha"
+              data-img-target="treino-screen-img"
+              data-img-src="/images/treino-ficha-app-real.png"
+              data-img-alt="Captura real da tela de Ficha de Treino A a E no aplicativo Meu Ciclo para Android, com exercícios, séries e cargas"
+              data-img-caption="Ficha de Treino A–E: organize divisões de musculação, séries e cargas"
+            >
+              Ficha de Treino A–E
+            </button>
+          </div>
+
+          <div id="treino-panel-taf" class="callout-box callout-box-taf">
+            <strong>Metas do TAF:</strong> compare sua marca atual com os cortes masculino e feminino de carreiras policiais, militares e bombeiros, registrando cada treino.
+          </div>
+
+          <div id="treino-panel-ficha" class="callout-box callout-box-taf" hidden>
+            <strong>Ficha de Treino A–E:</strong> monte suas divisões de musculação ou condicionamento geral, acompanhe séries, repetições e evolução de carga no mesmo aplicativo.
+          </div>
+
+          <a href="/taf" class="inline-link inline-link-taf">Consultar as 20 tabelas oficiais de índices de TAF &rarr;</a>
+        </div>
+
+        <div class="split-media">
+          <figure style="margin: 0; width: 100%;">
+            <button
+              type="button"
+              id="treino-screen-img-zoom"
+              class="phone-zoom-trigger"
+              aria-label="Ampliar tela real de Treino e TAF"
+              data-zoom-src="/images/taf-app-real.png"
+              data-zoom-alt="Captura real da tela de Metas do TAF no aplicativo Meu Ciclo para Android, mostrando índices físicos mínimos e evolução"
+              data-zoom-caption="Metas do TAF: acompanhe distância, tempo e repetições frente ao índice"
+            >
+              <div class="app-phone-frame">
+                <img
+                  id="treino-screen-img"
+                  src="/images/taf-app-real.png"
+                  alt="Captura real da tela de Metas do TAF no aplicativo Meu Ciclo para Android, mostrando índices físicos mínimos e evolução"
+                  loading="lazy"
+                >
+              </div>
+            </button>
+            <figcaption id="treino-screen-img-caption" class="phone-caption">
+              Metas do TAF: acompanhe distância, tempo e repetições frente ao índice
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         9. QUEM CRIOU E POR QUÊ + SEUS DADOS E PRIVACIDADE (#quem-criou)
+         ==================================================================== -->
+    <section id="quem-criou" class="section">
+      <div class="container">
+        <div style="margin-bottom: 1.75rem;">
+          <span class="section-kicker">9. Confiança e transparência</span>
+          <h2 class="section-title">Quem criou o Meu Ciclo e como seus dados são tratados</h2>
+        </div>
+
+        <div class="trust-grid">
+          <article class="trust-card">
+            <div class="author-head">
+              <div class="author-monogram" aria-hidden="true">FJ</div>
+              <div>
+                <h3 style="font-size: 1.05rem;">Frederico Juliano Vieira de Camargo</h3>
+                <p style="font-size: 0.84rem; color: var(--text-muted);">Criador e desenvolvedor do aplicativo Meu Ciclo</p>
+              </div>
+            </div>
+            <p style="font-size: 0.92rem;">
+              Bacharel em Direito pela PUC Minas e pós-graduado com MBA Executivo pelo IBMEC, soma mais de 10 anos de experiência profissional em Telecom e mais de 10 anos de vivência prática na preparação para concursos públicos.
+            </p>
+            <p style="font-size: 0.92rem;">
+              O Meu Ciclo nasceu da necessidade de reunir em um único aplicativo Android simples e direto o que antes ficava espalhado em planilhas: rotina real, ciclo flexível, revisões, controle de questões e treino físico.
+            </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 1rem; margin-top: auto;">
+              <a href="/autor/frederico-juliano" class="inline-link">Perfil completo do autor &rarr;</a>
+              <a href="/sobre" class="inline-link">Sobre o projeto</a>
+              <a href="/depoimentos" class="inline-link">Depoimentos</a>
+            </div>
+          </article>
+
+          <article class="trust-card">
+            <h3 style="font-size: 1.05rem;">Seus dados e privacidade</h3>
+            <p style="font-size: 0.92rem;">
+              Todos os seus registros — matérias, horas líquidas, revisões, questões e treinos — ficam salvos diretamente no seu próprio celular Android. Você pode estudar totalmente offline, sem depender de internet nem de contas obrigatórias em servidores de terceiros.
+            </p>
+            <p style="font-size: 0.92rem;">
+              Quando quiser proteger ou transferir seu histórico para outro aparelho, basta ativar o backup opcional na sua própria conta do Google Drive. Sem anúncios invasivos e com cobrança processada exclusivamente pela Google Play.
+            </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 1rem; margin-top: auto;">
+              <a href="/politica-de-privacidade" class="inline-link">Política de Privacidade &rarr;</a>
+              <a href="/exclusao-de-dados" class="inline-link">Exclusão de Dados</a>
+              <a href="/politica-editorial" class="inline-link">Política Editorial</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         10. PLANOS (#planos)
+         ==================================================================== -->
+    <section id="planos" class="section section-alt">
+      <div class="container">
+        <div style="text-align: center; max-width: 620px; margin: 0 auto 2rem;">
+          <span class="section-kicker section-kicker-gold">10. Planos</span>
+          <h2 class="section-title">Um único plano transparente</h2>
+          <p class="section-lead" style="margin: 0 auto;">
+            Teste todos os módulos na sua rotina real antes de decidir.
+          </p>
+        </div>
+
+        <div class="pricing-card">
+          <div style="font-size: 0.84rem; font-weight: 800; color: #9A7616; text-transform: uppercase; letter-spacing: 0.06em;">
+            Plano Mensal
+          </div>
+          <div class="pricing-amount">7 dias grátis, depois R$ 9,90/mês</div>
+          <p style="font-size: 0.92rem; color: var(--text-body);">
+            Acesso completo a todos os recursos do aplicativo, sem anúncios.
+          </p>
+
+          <ul class="pricing-features">
+            <li>Tempo &amp; Meta com rotina de 24h</li>
+            <li>Editais verticalizados e Estudo livre</li>
+            <li>Ciclo de estudos contínuo</li>
+            <li>Revisões D+1 a D+360</li>
+            <li>Timer com 3 sons de foco nativos</li>
+            <li>Registro de questões e simulados</li>
+            <li>Desempenho e prioridades por erro</li>
+            <li>Treino, metas do TAF e ficha A–E</li>
+          </ul>
+
+          <a
+            href="https://play.google.com/store/apps/details?id=com.meuciclo.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-gold"
+            style="width: 100%;"
+          >
+            Começar 7 dias grátis
+          </a>
+
+          <p style="font-size: 0.82rem; color: var(--text-muted);">
+            Cancele quando quiser pela Google Play · Disponível para Android
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         11. FAQ (#faq)
+         ==================================================================== -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div style="text-align: center; max-width: 640px; margin: 0 auto;">
+          <span class="section-kicker">11. Perguntas frequentes</span>
+          <h2 class="section-title">Dúvidas rápidas sobre o Meu Ciclo</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="clean-details">
+            <summary>
+              <span>Funciona offline?</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="clean-details-body">
+              Sim. Todos os seus dados ficam salvos diretamente no seu celular Android. Você consegue usar o ciclo, o timer, os sons de foco, as revisões, o registro de questões e as fichas de treino mesmo sem conexão com a internet.
+            </div>
+          </details>
+
+          <details class="clean-details">
+            <summary>
+              <span>Tem backup dos meus dados?</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="clean-details-body">
+              Sim. O aplicativo oferece backup opcional diretamente na sua própria conta do Google Drive, mantendo você no controle do seu histórico.
+            </div>
+          </details>
+
+          <details class="clean-details">
+            <summary>
+              <span>Como trocar de celular sem perder meu progresso?</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="clean-details-body">
+              Antes de trocar de aparelho, faça o backup no Google Drive dentro do Meu Ciclo. No novo celular Android, instale o app com a mesma conta Google e restaure a cópia salva.
+            </div>
+          </details>
+
+          <details class="clean-details">
+            <summary>
+              <span>Tem versão para iOS (iPhone)?</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="clean-details-body">
+              No momento, o Meu Ciclo está disponível exclusivamente para Android na Google Play Store.
+            </div>
+          </details>
+
+          <details class="clean-details">
+            <summary>
+              <span>Como cancelar a assinatura?</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="clean-details-body">
+              Você pode cancelar quando quiser pela Google Play, acessando a seção "Pagamentos e assinaturas" da sua conta Google. Se cancelar dentro dos 7 dias grátis, nada é cobrado.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         12. CONCURSOS ABERTOS (#concursos) + ARTIGOS (#artigos)
+         ==================================================================== -->
+    <section id="concursos" class="section section-alt">
+      <div class="container">
+        <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1rem;">
+          <div>
+            <span class="section-kicker section-kicker-gold">Concursos abertos · Atualizado a cada 6 horas</span>
+            <h2 class="section-title">Acompanhe editais publicados e concursos em destaque</h2>
+            <p class="section-lead">
+              Consulte avisos de abertura, bancas e prazos filtrados por área ou estado, atualizados a cada 6 horas.
+            </p>
+          </div>
+          <a href="/concursos" class="btn btn-outline">Ver painel de concursos abertos &rarr;</a>
+        </div>
+
+        <div class="radar-hubs-grid">
+          <a href="/radar/policiais" class="radar-hub-card">
+            <strong>Concursos Policiais</strong>
+            <span>PF, PRF, PCs, PMs e Polícia Penal</span>
+          </a>
+          <a href="/radar/fiscais" class="radar-hub-card">
+            <strong>Fiscais e Controle</strong>
+            <span>Receita, SEFAZ, TCU e CGU</span>
+          </a>
+          <a href="/radar/tribunais" class="radar-hub-card">
+            <strong>Tribunais</strong>
+            <span>TJs, TRFs, TREs e Ministério Público</span>
+          </a>
+          <a href="/radar/militares" class="radar-hub-card">
+            <strong>Carreiras Militares</strong>
+            <span>EsPCEx, ESA, EEAR, AFA e Marinha</span>
+          </a>
+          <a href="/radar/minas-gerais" class="radar-hub-card">
+            <strong>Minas Gerais</strong>
+            <span>Editais e provas no estado de MG</span>
+          </a>
+          <a href="/radar/sao-paulo" class="radar-hub-card">
+            <strong>São Paulo</strong>
+            <span>Editais e provas no estado de SP</span>
+          </a>
+          <a href="/radar/distrito-federal" class="radar-hub-card">
+            <strong>Distrito Federal e Federais</strong>
+            <span>Certames do DF e alcance nacional</span>
           </a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ========================================================================
-       12. RODAPÉ INSTITUCIONAL (INTACTO CONFORME EXIGÊNCIA PLAY CONSOLE)
-       ======================================================================== -->
+    <section id="artigos" class="section">
+      <div class="container">
+        <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1rem;">
+          <div>
+            <span class="section-kicker">Artigos &amp; Guias Práticos</span>
+            <h2 class="section-title">Leituras sobre método, memória ativa e rotina de estudo</h2>
+          </div>
+          <a href="/artigos/" class="inline-link">Ver todos os artigos &rarr;</a>
+        </div>
+
+        <div class="cards-grid-3">
+          <a href="/artigos/perigo-estudar-baseado-em-palpites" class="article-preview-card">
+            <img src="/images/artigo-perigo-estudar-palpites.jpg" alt="Comparativo entre leitura passiva baseada em palpites e estudo ativo com revisão espaçada" loading="lazy">
+            <div class="article-preview-body">
+              <span class="article-preview-meta">Ciência da Aprendizagem · 5 min</span>
+              <h3>Por que estudar por intuição engana — e o que a ciência cognitiva mostra que funciona</h3>
+              <p>Entenda por que métodos confortáveis geram falsa segurança e como estudo ativo, espaçamento e testes melhoram sua retenção.</p>
+            </div>
+          </a>
+
+          <a href="/artigos/releitura-marca-texto-sabotando-estudos" class="article-preview-card">
+            <img src="/images/artigo-releitura-marca-texto.jpg" alt="Estudante em mesa com livros abertos e marca-textos durante sessão de estudo" loading="lazy">
+            <div class="article-preview-body">
+              <span class="article-preview-meta">Ciência da Aprendizagem · 5 min</span>
+              <h3>Por que reler e sublinhar demais reduz sua retenção nos estudos</h3>
+              <p>Conheça a ilusão de fluência e três ajustes simples para transformar horas de leitura passiva em memória de longo prazo.</p>
+            </div>
+          </a>
+
+          <a href="/artigos/terceirizar-mente-inteligencia-artificial" class="article-preview-card">
+            <img src="/images/artigo-terceirizar-mente-ia.jpg" alt="Ilustração editorial sobre leitura ativa, prática de resgate e revisão espaçada frente ao uso passivo da inteligência artificial" loading="lazy">
+            <div class="article-preview-body">
+              <span class="article-preview-meta">Ciência da Aprendizagem · 5 min</span>
+              <h3>O que você perde na memória quando terceiriza seus estudos para a inteligência artificial</h3>
+              <p>Por que receber respostas prontas enfraquece seu repertório próprio e como usar o esforço ativo para realmente aprender.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================================
+       RODAPÉ NAVY (#060D1A)
+       ====================================================================== -->
   <footer class="site-footer">
-    <div class="container footer-flex">
-      <div class="footer-col" style="max-width: 320px;">
-        <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.75rem;">
-          <img src="/icon-192.png" alt="Ícone do aplicativo Meu Ciclo" class="brand-icon-svg" width="24" height="24" style="width: 24px; height: 24px; border-radius: 22%; object-fit: cover;">
-          <span style="font-weight: 800; color: var(--white); font-size: 1.1rem;">Meu Ciclo</span>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="display: flex; align-items: center; gap: 0.55rem; margin-bottom: 0.75rem;">
+            <img src="/icon-192.png" alt="Ícone do aplicativo Meu Ciclo" width="26" height="26" style="border-radius: 22%; object-fit: cover;">
+            <span style="font-weight: 800; color: #FFFFFF; font-size: 1.05rem;">Meu Ciclo</span>
+          </div>
+          <p style="font-size: 0.86rem; color: #94A3B8; line-height: 1.55;">
+            Aplicativo Android para organizar seus estudos, revisões, simulados e treinos físicos em um ciclo que cabe na sua rotina.
+          </p>
         </div>
-        <p style="font-size: 0.85rem; color: var(--slate-400); line-height: 1.5;">
-          A engenharia da sua preparação. Desenvolvido para pessoas de alta performance.
-        </p>
-      </div>
 
-      <div class="footer-col">
-        <h5>Canais &amp; Recursos</h5>
-        <div style="display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.88rem;">
-          <div>Radar: <a href="/concursos" style="color: var(--gold-light); font-weight: 600;">Concursos &amp; Provas (72h)</a></div>
-          <div>Artigos: <a href="/artigos/" style="color: var(--gold-light); font-weight: 600;">Artigos &amp; Guias</a></div>
-          <div>Editais: <a href="/editais" style="color: var(--gold-light); font-weight: 600;">25 Editais Verticalizados</a></div>
-          <div>TAF: <a href="/taf" style="color: var(--gold-light); font-weight: 600;">20 Índices Oficiais de TAF</a></div>
-          <div>Ciclos: <a href="/ciclo" style="color: var(--gold-light); font-weight: 600;">8 Guias de Ciclo de Estudos</a></div>
-          <div>Contato: <a href="mailto:contato@meuciclo.app.br">contato@meuciclo.app.br</a></div>
-          <div>Suporte: <a href="mailto:suporte@meuciclo.app.br">suporte@meuciclo.app.br</a></div>
+        <div>
+          <h5>Conteúdo e Guias</h5>
+          <ul class="footer-links">
+            <li><a href="/concursos">Concursos abertos</a></li>
+            <li><a href="/editais">25 Editais Verticalizados</a></li>
+            <li><a href="/taf">20 Tabelas de TAF</a></li>
+            <li><a href="/ciclo">8 Guias de Ciclo</a></li>
+            <li><a href="/artigos/">Artigos &amp; Guias</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h5>Institucional</h5>
+          <ul class="footer-links">
+            <li><a href="/sobre">Sobre o Meu Ciclo</a></li>
+            <li><a href="/autor/frederico-juliano">Autor</a></li>
+            <li><a href="/politica-editorial">Política Editorial</a></li>
+            <li><a href="/depoimentos">Depoimentos</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h5>Privacidade e Contato</h5>
+          <ul class="footer-links">
+            <li><a href="/politica-de-privacidade">Política de Privacidade</a></li>
+            <li><a href="/termos-de-uso">Termos de Uso</a></li>
+            <li><a href="/exclusao-de-dados">Exclusão de Dados</a></li>
+            <li><a href="mailto:contato@meuciclo.app.br">contato@meuciclo.app.br</a></li>
+            <li><a href="mailto:suporte@meuciclo.app.br">suporte@meuciclo.app.br</a></li>
+          </ul>
         </div>
       </div>
 
-      <div class="footer-col">
-        <h5>Exclusão de Dados</h5>
-        <p style="font-size: 0.85rem; color: var(--slate-400); line-height: 1.5;">
-          Eliminação total e revogação de conta.<br>
-          Arquitetura Local-First (SQLite/Room no aparelho).<br>
-          <a href="/exclusao-de-dados" style="color: var(--gold-light); font-weight: 600;">Exclusão de Conta &amp; Dados</a>
-        </p>
-      </div>
-
-      <div class="footer-col">
-        <h5>Privacidade &amp; Tecnologia</h5>
-        <p style="font-size: 0.85rem; color: var(--slate-400); line-height: 1.5;">
-          Sem anúncios intrusivos. Google Play Billing.<br>
-          <a href="/politica-de-privacidade" style="color: var(--gold-light); font-weight: 600;">Declaração de Privacidade</a><br>
-          <a href="/termos-de-uso" style="color: var(--gold-light); font-weight: 600;">Termos de Uso</a>
-        </p>
-      </div>
-    </div>
-
-    <!-- Barra Discreta de Metadados e Links Obrigatórios (Google Play Compliance) -->
-    <div class="container footer-meta-bar">
-      <div class="footer-meta-copy">
-        &copy; 2026 Meu Ciclo. Todos os direitos reservados.
-      </div>
-      <div class="footer-meta-links">
-        <a href="/sobre">Sobre</a>
-        <span class="meta-sep">|</span>
-        <a href="/autor/frederico-juliano">Autor</a>
-        <span class="meta-sep">|</span>
-        <a href="/politica-editorial">Política Editorial</a>
-        <span class="meta-sep">|</span>
-        <a href="mailto:contato@meuciclo.app.br">Fale Conosco</a>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Meu Ciclo. Todos os direitos reservados.</span>
+        <span>Disponível para Android na Google Play</span>
       </div>
     </div>
   </footer>
 
-  <!-- ========================================================================
-       MODAL DE CONVERSÃO DESKTOP-PARA-MOBILE (QR CODE)
-       ======================================================================== -->
-  <div id="qr-modal" class="qr-modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="qr-modal-title">
-    <div class="qr-modal-card">
-      <button id="qr-modal-close-btn" class="qr-modal-close" aria-label="Fechar modal">&times;</button>
-      
-      <div class="section-tag section-tag-gold" style="margin-bottom: 0.5rem; display: inline-block;">
-        Instale no Smartphone
-      </div>
-      
-      <h3 id="qr-modal-title" style="font-size: 1.35rem; color: var(--brand-navy-950); margin-bottom: 0.4rem; font-weight: 800;">
-        Abra o Meu Ciclo no seu celular
-      </h3>
-      
-      <p style="font-size: 0.88rem; color: var(--slate-600); margin: 0 auto; line-height: 1.45; max-width: 340px;">
-        Aponte a câmera do seu smartphone Android para o QR Code abaixo e inicie seus <strong>7 dias grátis</strong> na Google Play.
-      </p>
+  <!-- BARRA FIXA COMPACTA NO CELULAR (<= 56px) -->
+  <div class="mobile-sticky-cta" aria-label="Acesso rápido ao aplicativo">
+    <div class="mobile-sticky-price">
+      <strong>7 dias grátis</strong>
+      <span>Depois R$ 9,90/mês · Android</span>
+    </div>
+    <a
+      href="https://play.google.com/store/apps/details?id=com.meuciclo.app"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn btn-gold btn-sm"
+    >
+      Começar 7 dias grátis
+    </a>
+  </div>
 
-      <div class="qr-modal-frame">
-        <img src="/qrcode-play.svg" alt="QR Code para download do app Meu Ciclo na Google Play Store - Ciclo de estudos e TAF" width="180" height="180">
-        <div style="font-size: 0.76rem; font-weight: 700; color: #166534; margin-top: 0.65rem; display: flex; align-items: center; gap: 0.35rem;">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-          Compatível com qualquer Android
-        </div>
-      </div>
-
-      <div style="display: flex; flex-direction: column; gap: 0.65rem; margin-top: 0.25rem;">
-        <a id="qr-browser-direct-link" href="https://play.google.com/store/apps/details?id=com.meuciclo.app" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="height: 44px; font-size: 0.85rem; width: 100%; box-sizing: border-box;">
-          Ou abrir Google Play no navegador do PC &rarr;
-        </a>
-        <span style="font-size: 0.75rem; color: var(--slate-500); line-height: 1.3;">
-          Cancelamento em 1 clique direto na Google Play. Sem fidelidade.
-        </span>
-      </div>
+  <!-- LIGHTBOX DE AMPLIAÇÃO DOS PRINTS (FECHADO POR PADRÃO VIA hidden) -->
+  <div id="screen-lightbox" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox-dialog">
+      <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Fechar ampliação">&times;</button>
+      <img id="lightbox-img" src="" alt="">
+      <div id="lightbox-caption" class="lightbox-caption"></div>
     </div>
   </div>
 
-  <!-- ========================================================================
-       JAVASCRIPT LEVE DE INTERATIVIDADE, MENU APPLE & CONVERSÃO
-       ======================================================================== -->
-  <script src="/assets/js/app.js?v=20261229b" defer></script>
+  <script src="/assets/js/app.js?v=20261231" defer></script>
   <!-- Rastreamento de Conversão do Google Analytics 4 (gtag.js) -->
   <script>
     document.addEventListener('click', function(e) {
@@ -1812,7 +1493,7 @@
       const href = target.getAttribute('href') || '';
       const text = target.innerText.trim().replace(/\s+/g, ' ');
 
-      if (href.includes('play.google.com') || text.toUpperCase().includes('GRÁTIS') || text.includes('SALVAR ROTINA')) {
+      if (href.includes('play.google.com') || text.toUpperCase().includes('GRÁTIS') || text.toUpperCase().includes('FAZER ISSO NO APP')) {
         if (typeof gtag === 'function') {
           gtag('event', 'clique_cta_meuciclo', {
             'texto_botao': text,
@@ -1823,6 +1504,5 @@
       }
     });
   </script>
-  <script type="module" src="/js/avaliacoes.js?v=20261229"></script>
 </body>
 </html>

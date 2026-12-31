@@ -55,7 +55,7 @@
       const href = target.getAttribute('href') || '';
       const text = target.innerText.trim().replace(/\s+/g, ' ');
 
-      if (href.includes('play.google.com') || text.toUpperCase().includes('GRÁTIS') || text.includes('SALVAR ROTINA')) {
+      if (href.includes('play.google.com') || text.toUpperCase().includes('GRÁTIS') || text.toUpperCase().includes('FAZER ISSO NO APP')) {
         if (typeof gtag === 'function') {
           gtag('event', 'clique_cta_meuciclo', {
             'texto_botao': text,

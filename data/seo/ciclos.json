@@ -801,9 +801,9 @@
         "tag": "Rotina"
       },
       {
-        "titulo": "Radar 72h — Concursos em Minas Gerais",
+        "titulo": "Concursos abertos — Concursos em Minas Gerais",
         "url": "/radar/minas-gerais",
-        "tag": "Radar 72h"
+        "tag": "Concursos abertos"
       },
       {
         "titulo": "Artigo: Por que releitura e marca-texto sabotam o estudo",
@@ -935,7 +935,7 @@
     "pilares": [
       "Cadastro livre das disciplinas do semestre sem depender de edital de concurso",
       "Revisões espaçadas (D+1, D+7, D+15, D+30) que evitam o esquecimento antes da P1 e P2",
-      "Timer nativo com 3 sons neurais (40 Hz binaural, Ruído Branco e Ruído Marrom) para leitura densa"
+      "Timer nativo com 3 sons de foco (40 Hz binaural, Ruído Branco e Ruído Marrom) para leitura densa"
     ],
     "faqs": [
       {
@@ -1034,13 +1034,13 @@
     "horas_sugeridas_dia": 2,
     "dias_sugeridos_semana": 5,
     "seo_title": "Ciclo de Estudos com 2h Líquidas por Dia: Como Render Mais | Meu Ciclo",
-    "seo_description": "Descubra como montar um ciclo de estudos de alta performance com 2 horas líquidas por dia para quem trabalha e precisa de constância sem burnout.",
+    "seo_description": "Descubra como montar um ciclo de estudos de rotina consistente com 2 horas líquidas por dia para quem trabalha e precisa de constância sem burnout.",
     "h1": "Ciclo de Estudos com 2h Líquidas por Dia",
     "subtitulo": "Trabalha em tempo integral ou tem rotina apertada? Veja como transformar 2 horas líquidas diárias (10h a 14h/semana) em progresso contínuo com blocos cronometrados e revisão espaçada.",
     "disciplinas_base": [],
     "pilares": [
       "2 blocos de 52/17 (1h44 líquidas + revisão curta) ou 4 blocos Pomodoro de 25/5 (1h40 líquidas + questões)",
-      "Dias de repouso configuráveis (sábado/domingo) sem zerar sua ofensiva de constância",
+      "Dias de repouso configuráveis (sábado/domingo) sem zerar sua constância de constância",
       "Foco cirúrgico nos tópicos pendentes do edital e no Pareto 80/20 de erros"
     ],
     "faqs": [
@@ -1080,7 +1080,7 @@
     "slug": "rotina-4h-liquidas",
     "titulo": "Ciclo de Estudos com 4h Líquidas por Dia",
     "nome_curto": "Rotina de 4h Líquidas/Dia",
-    "categoria": "Rotina & Alta Performance",
+    "categoria": "Rotina & rotina consistente",
     "status_dados": "validado",
     "edital_referencia": "Engenharia de Rotina 24h — Metodologia Meu Ciclo",
     "ultima_atualizacao": "2026-12-29",

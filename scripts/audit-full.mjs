@@ -61,6 +61,8 @@ const FORBIDDEN_PRICES = [
   /\b31\/12\b/
 ];
 
+const BANNED_COPY = /engenharia da sua|sem truncamento|central unificada|auditar|não fabrica|simula taxas|alta performance|Isso fica no site|anti-ansiedade|hiperfoco|blindagem mental|cansaço mental|Sons Neurais|intervalos ideais|ápice da retenção|toda a sua aprovação|em tempo real|em 1 clique|Salvar rotina|Ideal 22h|Local-First|SQLite|Room|v5\.0|seu filho|Trilha|Ofensiva|Moedas/gi;
+
 function stripHtml(s) {
   return s.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 }
@@ -166,11 +168,15 @@ for (const file of allHtmlFiles) {
     }
   }
 
-  // 5. Residual obsolete prices
+  // 5. Residual obsolete prices & banned copy
   for (const rx of FORBIDDEN_PRICES) {
     if (rx.test(html)) {
       errors.push(`${file}: possível resíduo de preço/campanha antiga (${rx})`);
     }
+  }
+  const bannedMatches = html.match(BANNED_COPY);
+  if (bannedMatches) {
+    errors.push(`${file}: termo proibido encontrado (${[...new Set(bannedMatches)].join(', ')})`);
   }
 
   // 6. Analytics (GA4 G-61Q5XTYCMX active, zero legacy GTM-WHLK3Q8M), CTA click listener, favicons

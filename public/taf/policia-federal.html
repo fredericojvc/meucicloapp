@@ -145,8 +145,7 @@
           <li><a href="/artigos/" class="nav-link">Artigos</a></li>
           <li>
             <a href="/concursos" class="nav-link" title="Hub Radar de Concursos e Provas (72h)">
-              <span>Radar 72h</span>
-              <span class="nav-pill-radar">NOVO</span>
+              <span>Concursos abertos</span>
             </a>
           </li>
         </ul>
@@ -156,7 +155,7 @@
 
       <div class="nav-actions">
         <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" class="btn btn-gold btn-play" data-play-url="https://play.google.com/store/apps/details?id=com.meuciclo.app">
-          Começar 7 Dias Grátis
+          Começar 7 dias grátis
         </a>
         <button id="apple-menu-toggle" class="apple-menu-btn" aria-label="Abrir Menu de Navegação" aria-expanded="false">
           <span></span>
@@ -187,7 +186,7 @@
       </li>
       <li><a href="/#planos" class="mobile-menu-link">Planos</a></li>
       <li><a href="/artigos/" class="mobile-menu-link">Artigos</a></li>
-      <li><a href="/concursos" class="mobile-menu-link">Radar Concursos &amp; Provas (72h)</a></li>
+      <li><a href="/concursos" class="mobile-menu-link">Radar Concursos abertos (6h)</a></li>
     </ul>
     <div style="margin-top: auto; padding-top: 1.25rem; text-align: center;">
       <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" class="btn btn-gold btn-play" data-play-url="https://play.google.com/store/apps/details?id=com.meuciclo.app" style="width: 100%; height: 50px;">
@@ -361,12 +360,12 @@
         <div class="section-tag section-tag-gold">TREINO, TAF &amp; ESTUDOS NO MESMO APP</div>
         <h2>Acompanhe o TAF Polícia Federal e sua ficha de musculação junto ao ciclo de estudos.</h2>
         <p>
-          No aplicativo Meu Ciclo você registra simulados do TAF com barras de corte em tempo real, organiza fichas de treino A a E com descanso regressivo e integra o preparo físico ao seu cronograma de horas líquidas.
+          No aplicativo Meu Ciclo você registra simulados do TAF com barras de corte atualizado a cada 6 horas, organiza fichas de treino A a E com descanso regressivo e integra o preparo físico ao seu cronograma de horas líquidas.
         </p>
         <a href="https://play.google.com/store/apps/details?id=com.meuciclo.app" class="btn btn-gold btn-play" data-play-url="https://play.google.com/store/apps/details?id=com.meuciclo.app" style="height: 52px; padding: 0 2rem; font-size: 0.98rem;">
           COMEÇAR 7 DIAS GRÁTIS NA GOOGLE PLAY
         </a>
-        <span class="conversion-micro">Teste gratuitamente por 7 dias na Google Play &mdash; cancelamento em 1 clique.</span>
+        <span class="conversion-micro">Teste gratuitamente por 7 dias na Google Play &mdash; cancele quando quiser pela Google Play.</span>
       </section>
     </div>
   </main>
@@ -380,14 +379,14 @@
           <span style="font-weight: 800; color: var(--white); font-size: 1.1rem;">Meu Ciclo</span>
         </div>
         <p style="font-size: 0.85rem; color: var(--slate-400); line-height: 1.5;">
-          A engenharia da sua preparação. Desenvolvido para pessoas de alta performance.
+          Aplicativo Android para organizar seus estudos, revisões, simulados e treinos — feito para quem estuda com rotina apertada.
         </p>
       </div>
 
       <div class="footer-col">
         <h5>Canais &amp; Recursos</h5>
         <div style="display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.88rem;">
-          <div>Radar: <a href="/concursos" style="color: var(--gold-light); font-weight: 600;">Concursos &amp; Provas (72h)</a></div>
+          <div>Radar: <a href="/concursos" style="color: var(--gold-light); font-weight: 600;">Concursos abertos (6h)</a></div>
           <div>Artigos: <a href="/artigos/" style="color: var(--gold-light); font-weight: 600;">Artigos &amp; Guias</a></div>
           <div>Editais: <a href="/editais" style="color: var(--gold-light); font-weight: 600;">25 Editais Verticalizados</a></div>
           <div>TAF: <a href="/taf" style="color: var(--gold-light); font-weight: 600;">20 Índices Oficiais de TAF</a></div>
@@ -401,7 +400,7 @@
         <h5>Exclusão de Dados</h5>
         <p style="font-size: 0.85rem; color: var(--slate-400); line-height: 1.5;">
           Eliminação total e revogação de conta.<br>
-          Arquitetura Local-First (SQLite/Room no aparelho).<br>
+          Dados salvos no seu celular Android, com backup opcional no Google Drive.<br>
           <a href="/exclusao-de-dados" style="color: var(--gold-light); font-weight: 600;">Exclusão de Conta &amp; Dados</a>
         </p>
       </div>
@@ -595,7 +594,7 @@
       if (!target) return;
       const href = target.getAttribute('href') || '';
       const text = target.innerText.trim().replace(/\s+/g, ' ');
-      if (href.includes('play.google.com') || text.toUpperCase().includes('GRÁTIS') || text.includes('SALVAR ROTINA')) {
+      if (href.includes('play.google.com') || text.toUpperCase().includes('GRÁTIS') || text.toUpperCase().includes('FAZER ISSO NO APP')) {
         if (typeof gtag === 'function') {
           gtag('event', 'clique_cta_meuciclo', {
             'texto_botao': text,
